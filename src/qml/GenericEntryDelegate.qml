@@ -157,11 +157,10 @@ AddonDelegates.RoundedItemDelegate {
         acceptedModifiers: Qt.ShiftModifier
 
         onTapped: eventPoint => {
-            const modelIndex = root.listViewObject.model.index(root.index, 0);
-
-            // Have to take a detour through c++ since selecting large sets
-            // in QML is extremely slow
-            root.listViewObject.selectionModel.select(root.listViewObject.model.createSelection(modelIndex.row, root.listViewObject.selectionModel.currentIndex.row), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+            root.listViewObject.ongoingSelection = true;
+            root.listViewObject.selectionModel.addToSelection(root.index, root.listViewObject.ongoingSelectionStartIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+            root.listViewObject.currentIndex = root.index;
+            root.listViewObject.ongoingSelection = false;
         }
     }
 
@@ -174,6 +173,7 @@ AddonDelegates.RoundedItemDelegate {
             const modelIndex = root.listViewObject.model.index(root.index, 0);
 
             root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+            root.listViewObject.currentIndex = root.index;
         }
     }
 
@@ -193,20 +193,34 @@ AddonDelegates.RoundedItemDelegate {
                 const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
                 (item as AddonComponents.ConvergentContextMenu).popup();
             } else if (button == Qt.RightButton && root.enableActions) {
-                // This item is right-clicked, but isn't selected
-                root.listViewObject.selectionForContextMenu = [modelIndex];
+                // This item is right-clicked, but isn't selected, select it now
+                root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listViewObject.currentIndex = root.index;
                 const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
                 (item as AddonComponents.ConvergentContextMenu).popup();
             } else if (button == Qt.LeftButton || button == Qt.NoButton) {
+                root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
                 root.listViewObject.currentIndex = root.index;
-                root.listViewObject.selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.Clear);
                 root.delegateTapped();
             }
         }
 
         onLongPressed: {
-            const modelIndex = root.listViewObject.model.index(root.index, 0);
-            root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+            if (root.enableActions) {
+                // Keep track of (currently) selected items
+                const modelIndex = root.listViewObject.model.index(root.index, 0);
+
+                if (root.listViewObject.selectionModel.isSelected(modelIndex)) {
+                    const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
+                    (item as AddonComponents.ConvergentContextMenu).popup();
+                } else {
+                    // This item is right-clicked, but isn't selected
+                    root.listViewObject.currentIndex = root.index;
+                    root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                    const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
+                    (item as AddonComponents.ConvergentContextMenu).popup();
+                }
+            }
         }
     }
 
@@ -226,7 +240,7 @@ AddonDelegates.RoundedItemDelegate {
                     // reset current selection when moving items
                     var modelIndex = root.listViewObject.model.index(newIndex, 0);
                     root.listViewObject.currentIndex = newIndex;
-                    root.listViewObject.selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                    root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
                 }
             }
         }
@@ -239,6 +253,54 @@ AddonDelegates.RoundedItemDelegate {
             Layout.preferredWidth: size
             Layout.rightMargin: Kirigami.Units.smallSpacing
             fractionalRadius: 1.0 / 8.0
+
+            // Make it possible to select this item by single-tapping the image
+            TapHandler {
+                enabled: root.enableActions
+                acceptedModifiers: Qt.NoModifier
+                // grab exclusive hold of the tap if it's within the image
+                gesturePolicy: TapHandler.WithinBounds
+
+                onTapped: eventPoint => {
+                    const modelIndex = root.listViewObject.model.index(root.index, 0);
+                    root.listViewObject.currentIndex = root.index;
+                    root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                }
+            }
+
+            HoverHandler {
+                id: hoverHandler
+            }
+
+            Item {
+                anchors.fill: parent
+                visible: root.enableActions
+
+                Rectangle {
+                    visible: hoverHandler.hovered
+                    anchors.fill: parent
+                    color: "black"
+                    opacity: 0.4
+                    radius: Math.min(width, height) * img.fractionalRadius
+                }
+
+                Rectangle {
+                    anchors.fill: selectIcon
+                    visible: selectIcon.visible
+                    color: Kirigami.Theme.backgroundColor
+                }
+
+                Kirigami.Icon {
+                    id: selectIcon
+                    visible: root.hovered
+                    anchors.left: parent.left
+                    anchors.top: parent.top
+                    source: root.selected ? "emblem-remove" : "emblem-added"
+                    enabled: hoverHandler.hovered
+                    width: Kirigami.Units.gridUnit
+                    height: width
+                }
+            }
         }
 
         ColumnLayout {

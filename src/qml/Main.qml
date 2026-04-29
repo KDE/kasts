@@ -70,7 +70,6 @@ Kirigami.ApplicationWindow {
     }
     property int lastFeeduid: 0
     property string currentPage: ""
-    property int feedSorting: KastsState.feedSorting
 
     function pushPage(page: string): void {
         if (page === "SettingsView") {
@@ -111,7 +110,6 @@ Kirigami.ApplicationWindow {
 
     Component.onDestruction: {
         KastsState.lastOpenedPage = currentPage;
-        KastsState.feedSorting = feedSorting;
         KastsState.save();
     }
 

@@ -39,7 +39,7 @@ Controls.ItemDelegate {
     required property int cardSize
     required property int cardMargin
 
-    readonly property int feedSorting: (Controls.ApplicationWindow.window as Main) ? (Controls.ApplicationWindow.window as Main).feedSorting : 0 // need to do this check because the window becomes null just before delegate destruction
+    readonly property int feedSorting: listView.model.sortType
     readonly property int countProperty: (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0))
     readonly property int borderWidth: 1
 
@@ -126,16 +126,22 @@ Controls.ItemDelegate {
             } else if (mouse.modifiers & Qt.ShiftModifier) {
                 // Have to take a detour through c++ since selecting large sets
                 // in QML is extremely slow
+                root.listView.ongoingSelection = true;
                 root.listView.selectionModel.select(root.listView.model.createSelection(modelIndex.row, root.listView.selectionModel.currentIndex.row), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
+                root.listView.ongoingSelection = false;
             } else if (mouse.modifiers & Qt.ControlModifier) {
                 root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
             } else if (mouse.button == Qt.LeftButton) {
                 root.listView.currentIndex = root.index;
-                root.listView.selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.Clear);
+                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
                 root.clicked();
             } else if (mouse.button == Qt.RightButton) {
                 // This item is right-clicked, but isn't selected
-                root.listView.selectionForContextMenu = [modelIndex];
+                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
                 root.listView.contextMenu.popup();
             }
         }

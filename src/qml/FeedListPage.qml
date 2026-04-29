@@ -8,6 +8,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick.Layouts
 import QtQuick.Controls as Controls
 import Qt.labs.platform
 import QtQml.Models
@@ -34,6 +35,11 @@ Kirigami.ScrollablePage {
             updateAllFeeds.run();
             refreshing = false;
         }
+    }
+
+    Component.onDestruction: {
+        KastsState.feedSorting = gridView.model.sortType;
+        KastsState.save();
     }
 
     Component {
@@ -67,11 +73,11 @@ Kirigami.ScrollablePage {
                     icon.name: iconName
                     text: name
                     checkable: true
-                    checked: root.Controls.ApplicationWindow.window ? (root.Controls.ApplicationWindow.window as Main).feedSorting === sortType : false
+                    checked: gridView.model.sortType === sortType
                     Controls.ActionGroup.group: sortMenu.sortGroup
 
                     onTriggered: {
-                        (root.Controls.ApplicationWindow.window as Main).feedSorting = sortType;
+                        gridView.model.sortType = sortType;
                     }
                 }
 
@@ -187,7 +193,71 @@ Kirigami.ScrollablePage {
 
     FeedListGridView {
         id: gridView
-        addAction: pageAddAction
-        importAction: pageImportAction
+
+        model: FeedsProxyModel {
+            sortType: KastsState.feedSorting
+        }
+
+        Kirigami.PlaceholderMessage {
+            id: placeholderMessage
+            visible: gridView.count === 0
+            width: Kirigami.Units.gridUnit * 20
+            anchors.centerIn: parent
+            type: gridView.model.searchFilter === "" ? Kirigami.PlaceholderMessage.Actionable : Kirigami.PlaceholderMessage.Informational
+            text: gridView.model.searchFilter === "" ? KI18n.i18nc("@info Placeholder message for empty podcast list", "No podcasts added yet") : KI18n.i18nc("@info Placeholder message for podcast list when no podcast matches the search criteria", "No podcasts found")
+            explanation: gridView.model.searchFilter === "" ? KI18n.i18nc("@info:tipoftheday", "Get started by adding podcasts:") : ""
+
+            readonly property int buttonSize: Math.max(discoverButton.implicitWidth, addButton.implicitWidth, importButton.implicitWidth, syncButton.implicitWidth)
+
+            ColumnLayout {
+                Layout.alignment: Qt.AlignHCenter
+
+                // These actions are also in the toolbar, but duplicating some here
+                // to give them more descriptive names
+                Controls.Button {
+                    id: discoverButton
+                    visible: gridView.model.searchFilter === ""
+                    Layout.preferredWidth: placeholderMessage.buttonSize
+                    Layout.alignment: Qt.AlignHCenter
+                    Layout.topMargin: Kirigami.Units.gridUnit
+                    action: Kirigami.Action {
+                        icon.name: "search"
+                        text: KI18n.i18nc("@action:button", "Search Online")
+                        onTriggered: (root.Controls.ApplicationWindow.window as Main).pushPage("DiscoverPage")
+                    }
+                }
+
+                Controls.Button {
+                    id: addButton
+                    visible: gridView.model.searchFilter === ""
+                    Layout.preferredWidth: placeholderMessage.buttonSize
+                    Layout.alignment: Qt.AlignHCenter
+                    action: pageAddAction
+                }
+
+                Controls.Button {
+                    id: importButton
+                    visible: gridView.model.searchFilter === ""
+                    Layout.preferredWidth: placeholderMessage.buttonSize
+                    Layout.alignment: Qt.AlignHCenter
+                    action: pageImportAction
+                }
+
+                Controls.Button {
+                    id: syncButton
+                    visible: gridView.model.searchFilter === ""
+                    Layout.preferredWidth: placeholderMessage.buttonSize
+                    Layout.alignment: Qt.AlignHCenter
+                    action: Kirigami.Action {
+                        text: KI18n.i18nc("@action:button", "Synchronize")
+                        icon.name: "state-sync"
+                        onTriggered: {
+                            // not using pushPage here in order to open the sync page directly
+                            (root.Controls.ApplicationWindow.window as Main).settingsView.open("Synchronization");
+                        }
+                    }
+                }
+            }
+        }
     }
 }
