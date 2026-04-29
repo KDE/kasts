@@ -213,8 +213,20 @@ AddonDelegates.RoundedItemDelegate {
         }
 
         onLongPressed: {
-            const modelIndex = root.listViewObject.model.index(root.index, 0);
-            root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+            if (root.enableActions) {
+                // Keep track of (currently) selected items
+                const modelIndex = root.listViewObject.model.index(root.index, 0);
+
+                if (root.listViewObject.selectionModel.isSelected(modelIndex)) {
+                    const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
+                    (item as AddonComponents.ConvergentContextMenu).popup();
+                } else {
+                    // This item is right-clicked, but isn't selected
+                    root.listViewObject.selectionForContextMenu = [modelIndex];
+                    const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
+                    (item as AddonComponents.ConvergentContextMenu).popup();
+                }
+            }
         }
     }
 
@@ -261,6 +273,44 @@ AddonDelegates.RoundedItemDelegate {
             Layout.preferredWidth: size
             Layout.rightMargin: Kirigami.Units.smallSpacing
             fractionalRadius: 1.0 / 8.0
+
+            // Make it possible to select this item by single-tapping the image
+            TapHandler {
+                acceptedModifiers: Qt.NoModifier
+                // grab exclusive hold of the tap if it's within the image
+                gesturePolicy: TapHandler.WithinBounds
+
+                onTapped: eventPoint => {
+                    const modelIndex = root.listViewObject.model.index(root.index, 0);
+                    root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                }
+            }
+
+            HoverHandler {
+                id: hoverHandler
+            }
+
+            Item {
+                anchors.fill: parent
+
+                Rectangle {
+                    visible: hoverHandler.hovered
+                    anchors.fill: parent
+                    color: "black"
+                    opacity: 0.4
+                    radius: Math.min(width, height) * img.fractionalRadius
+                }
+
+                Kirigami.Icon {
+                    id: selectIcon
+                    visible: hoverHandler.hovered || root.listViewObject.selectionModel.hasSelection
+                    anchors.left: parent.left
+                    anchors.top: parent.top
+                    source: root.selected ? "emblem-remove" : "emblem-added"
+                    width: Kirigami.Units.gridUnit
+                    height: width
+                }
+            }
         }
 
         ColumnLayout {
