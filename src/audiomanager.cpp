@@ -108,8 +108,8 @@ AudioManager::AudioManager(QObject *parent)
     // we'll send custom seekableChanged signal to work around possible backend glitches
 
     connect(this, &AudioManager::logError, &ErrorLogModel::instance(), &ErrorLogModel::monitorErrorMessages);
-
     connect(this, &AudioManager::positionChanged, this, &AudioManager::savePlayPositionToDB);
+    connect(this, &AudioManager::entryuidChanged, this, &AudioManager::entryDetailsChanged);
 
     connect(&Fetcher::instance(), &Fetcher::entriesUpdated, this, [this](const QList<qint64> &entryuids) {
         if (entryuids.contains(d->m_entryuid)) {
