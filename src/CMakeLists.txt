@@ -141,6 +141,13 @@ qt_add_qml_module(kasts URI org.kde.kasts
         org.kde.config
 )
 
+set(kasts_INCLUDEDIRS
+        ${CMAKE_BINARY_DIR}
+        ${CMAKE_CURRENT_SOURCE_DIR}/models
+        ${CMAKE_CURRENT_SOURCE_DIR}/utils
+        ${CMAKE_CURRENT_SOURCE_DIR}/sync
+)
+
 ecm_qt_declare_logging_category(kasts
     HEADER "audiologging.h"
     IDENTIFIER "kastsAudio"
@@ -268,7 +275,24 @@ ecm_qt_declare_logging_category(kasts
 )
 
 if(ANDROID)
-    target_sources(kasts PRIVATE utils/androidlogging.h)
+    target_sources(kasts
+        PRIVATE
+            android/android-adb-logger.h
+            android/androidplayer.cpp
+            android/androidplayerjni.cpp
+    )
+
+    ecm_qt_declare_logging_category(kasts
+        HEADER "android/androidlogging.h"
+        IDENTIFIER "kastsAndroid"
+        CATEGORY_NAME "org.kde.kasts.android"
+        DEFAULT_SEVERITY Info
+        )
+
+    set(kasts_INCLUDEDIRS
+        ${kasts_INCLUDEDIRS}
+        ${CMAKE_CURRENT_SOURCE_DIR}/android
+    )
 endif()
 
 ecm_add_app_icon(kasts ICONS ${kasts_ICONS_PNG}
@@ -305,10 +329,7 @@ kconfig_target_kcfg_file(kasts
 
 target_include_directories(kasts
     PRIVATE
-        ${CMAKE_BINARY_DIR}
-        ${CMAKE_CURRENT_SOURCE_DIR}/models
-        ${CMAKE_CURRENT_SOURCE_DIR}/utils
-        ${CMAKE_CURRENT_SOURCE_DIR}/sync
+        ${kasts_INCLUDEDIRS}
 )
 
 target_link_libraries(kasts
@@ -352,9 +373,11 @@ if(TARGET KF6::WindowSystem AND NOT WIN32)
 endif()
 
 if(ANDROID)
-    target_link_libraries(kasts PRIVATE
-        OpenSSL::SSL
-        log
+    target_link_libraries(kasts
+        PRIVATE
+            Qt::CorePrivate
+            OpenSSL::SSL
+            log
     )
     if(SQLite3_FOUND)
         target_link_libraries(kasts PRIVATE SQLite::SQLite3)

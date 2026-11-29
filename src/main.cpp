@@ -49,7 +49,8 @@
 #endif
 
 #ifdef Q_OS_ANDROID
-#include "androidlogging.h"
+#include "android/android-adb-logger.h"
+#include "android/androidplayerjni.h"
 #endif
 #include "database.h"
 #include "datamanager.h"
@@ -85,6 +86,7 @@ int main(int argc, char *argv[])
     QIcon::setFallbackSearchPaths(QIcon::fallbackSearchPaths() << QStringLiteral(":icons"));
 
 #ifdef Q_OS_ANDROID
+    AndroidPlayerJni::registerNativeMethods();
     QGuiApplication app(argc, argv);
     qInstallMessageHandler(myMessageHandler);
     QLoggingCategory::setFilterRules(QStringLiteral("org.kde.*=true"));

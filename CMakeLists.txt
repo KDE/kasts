@@ -21,8 +21,8 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-set(QT_MIN_VERSION "6.5.0")
-set(KF_MIN_VERSION "6.12.0")
+set(QT_MIN_VERSION "6.7.0")
+set(KF_MIN_VERSION "6.21.0")
 
 find_package(ECM ${KF_MIN_VERSION} REQUIRED NO_MODULE)
 
@@ -114,7 +114,7 @@ set_package_properties(Qt6Keychain PROPERTIES
 )
 
 if(ANDROID)
-    find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS Svg)
+    find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS CorePrivate Svg)
     find_package(OpenSSL REQUIRED)
     find_package(SQLite3)
     find_package(ZLIB)

@@ -77,6 +77,8 @@ void Mpris2::initDBusService(const QString &playerName)
 
         QDBusConnection::sessionBus().registerObject(QStringLiteral("/org/mpris/MediaPlayer2"), this, QDBusConnection::ExportAdaptors);
     }
+#else
+    Q_UNUSED(playerName)
 #endif
 }
 
@@ -90,6 +92,8 @@ bool Mpris2::unregisterDBusService(const QString &playerName)
     if (success) {
         m_playerName = QLatin1String("");
     }
+#else
+    Q_UNUSED(playerName)
 #endif
     return success;
 }

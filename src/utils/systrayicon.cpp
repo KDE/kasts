@@ -159,6 +159,8 @@ void SystrayIcon::setIconColor(SystrayIcon::IconColor iconColor)
         m_trayIcon->setIcon(QIcon(QStringLiteral(":/icons/kasts-tray-dark")));
         break;
     }
+#else
+    Q_UNUSED(iconColor)
 #endif
 }
 

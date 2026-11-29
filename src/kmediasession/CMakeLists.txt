@@ -105,7 +105,7 @@ ecm_qt_declare_logging_category(KMediaSession
 )
 
 if(ANDROID)
-    target_sources(KMediaSession PRIVATE androidlogging.h)
+    target_sources(KMediaSession PRIVATE android-adb-logger.h)
 else()
     if(NOT WIN32)
         set(KMediaSession_dbus_srcs "")

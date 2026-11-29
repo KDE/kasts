@@ -27,6 +27,10 @@
 #include "utils/entryutils.h"
 #include "utils/networkconnectionmanager.h"
 
+#ifdef Q_OS_ANDROID
+#include "android/androidplayer.h"
+#endif
+
 class AudioManagerPrivate
 {
 private:
@@ -75,6 +79,11 @@ AudioManager::AudioManager(QObject *parent)
 
     // create object that will log playback statistics
     new Statistics(this);
+
+#ifdef Q_OS_ANDROID
+    // platform integration for Android
+    new AndroidPlayer(this);
+#endif
 
     connect(&d->m_player, &KMediaSession::currentBackendChanged, this, &AudioManager::currentBackendChanged);
     connect(&d->m_player, &KMediaSession::mutedChanged, this, &AudioManager::playerMutedChanged);

@@ -30,5 +30,3 @@ int ColorSchemer::indexForCurrentScheme()
 {
     return KColorSchemeManager::instance()->indexForSchemeId(KColorSchemeManager::instance()->activeSchemeId()).row();
 }
-
-#include "moc_colorschemer.cpp"
