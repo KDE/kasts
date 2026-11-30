@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:02+0000\n"
-"PO-Revision-Date: 2026-11-21 08:30+0100\n"
+"PO-Revision-Date: 2026-11-27 09:55+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -1591,18 +1591,16 @@ msgid "Favorite episodes will not be deleted automatically"
 msgstr "Gli episodi preferiti non saranno eliminati automaticamente"
 
 #: qml/Settings/DownloadSettingsPage.qml:226
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Filter episodes by status"
+#, kde-format
 msgctxt "@option:check Option in settings"
 msgid "Delete episodes based on age"
-msgstr "Filtra gli episodi per stato"
+msgstr "Elimina gli episodi in base alla data"
 
 #: qml/Settings/DownloadSettingsPage.qml:237
 #, kde-format
 msgctxt "@label:spinbox related to the autoDeleteOnAge setting"
 msgid "Number of days before downloads are deleted"
-msgstr ""
+msgstr "Numero di giorni prima che gli scaricamenti vengano eliminati"
 
 #: qml/Settings/DownloadSettingsPage.qml:251
 #, kde-format
