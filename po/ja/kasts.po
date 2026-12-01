@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
 "PO-Revision-Date: 2021-05-08 21:05-0700\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -24,19 +24,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr ""
 
-#: audiomanager.cpp:491
+#: audiomanager.cpp:500
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr ""
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:509
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr ""
 
-#: audiomanager.cpp:659
+#: audiomanager.cpp:668
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -140,42 +140,42 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr ""
 
-#: main.cpp:149
+#: main.cpp:151
 #, kde-format
 msgid "Podcast Application"
 msgstr ""
 
-#: main.cpp:151
+#: main.cpp:153
 #, kde-format
 msgid "Adds a new podcast to subscriptions."
 msgstr ""
 
-#: main.cpp:152
+#: main.cpp:154
 #, kde-format
 msgid "Podcast URL"
 msgstr ""
 
-#: main.cpp:157 qml/Main.qml:24
+#: main.cpp:159 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr ""
 
-#: main.cpp:159
+#: main.cpp:161
 #, kde-format
 msgid "Podcast Player"
 msgstr ""
 
-#: main.cpp:161
+#: main.cpp:163
 #, kde-format
 msgid "© 2020–2025 KDE Community"
 msgstr ""
 
-#: main.cpp:162
+#: main.cpp:164
 #, kde-format
 msgid "Tobias Fella"
 msgstr ""
 
-#: main.cpp:163
+#: main.cpp:165
 #, kde-format
 msgid "Bart De Vries"
 msgstr ""

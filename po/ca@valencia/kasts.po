@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
 "PO-Revision-Date: 2026-11-24 09:15+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -30,7 +30,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "antonibella5@yahoo.com"
 
-#: audiomanager.cpp:491
+#: audiomanager.cpp:500
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
@@ -38,7 +38,7 @@ msgstr ""
 "No es permet la transmissió en continu amb una connexió d'ús mesurat per "
 "episodi: %1"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:509
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
@@ -46,7 +46,7 @@ msgstr ""
 "No hi ha cap connexió de xarxa en intentar la transmissió en continu de "
 "l'episodi: %1"
 
-#: audiomanager.cpp:659
+#: audiomanager.cpp:668
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -150,42 +150,42 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "Reproduïu un fitxer multimèdia"
 
-#: main.cpp:149
+#: main.cpp:151
 #, kde-format
 msgid "Podcast Application"
 msgstr "Aplicació de pòdcast"
 
-#: main.cpp:151
+#: main.cpp:153
 #, kde-format
 msgid "Adds a new podcast to subscriptions."
 msgstr "Afig un pòdcast nou a les subscripcions."
 
-#: main.cpp:152
+#: main.cpp:154
 #, kde-format
 msgid "Podcast URL"
 msgstr "URL del pòdcast"
 
-#: main.cpp:157 qml/Main.qml:24
+#: main.cpp:159 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
 
-#: main.cpp:159
+#: main.cpp:161
 #, kde-format
 msgid "Podcast Player"
 msgstr "Reproductor de pòdcast"
 
-#: main.cpp:161
+#: main.cpp:163
 #, kde-format
 msgid "© 2020–2025 KDE Community"
 msgstr "© 2020–2025 La comunitat KDE"
 
-#: main.cpp:162
+#: main.cpp:164
 #, kde-format
 msgid "Tobias Fella"
 msgstr "Tobias Fella"
 
-#: main.cpp:163
+#: main.cpp:165
 #, kde-format
 msgid "Bart De Vries"
 msgstr "Bart De Vries"

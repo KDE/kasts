@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
 "PO-Revision-Date: 2023-06-10 10:20+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -29,7 +29,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "zepires@gmail.com"
 
-#: audiomanager.cpp:491
+#: audiomanager.cpp:500
 #, fuzzy, kde-format
 #| msgid "No connection or streaming on metered connection not allowed"
 msgctxt "@info:status %1 is the episode title"
@@ -38,13 +38,13 @@ msgstr ""
 "Não existe nenhuma ligação ou a transmissão em ligações móveis limitadas não "
 "é permitida"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:509
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr ""
 
-#: audiomanager.cpp:659
+#: audiomanager.cpp:668
 #, fuzzy, kde-format
 #| msgid "Invalid Media File"
 msgctxt "@info:status %1 is the episode title"
@@ -161,43 +161,43 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "A Tocar Música"
 
-#: main.cpp:149
+#: main.cpp:151
 #, kde-format
 msgid "Podcast Application"
 msgstr "Aplicação de 'Podcasts'"
 
-#: main.cpp:151
+#: main.cpp:153
 #, kde-format
 msgid "Adds a new podcast to subscriptions."
 msgstr "Adiciona um novo 'podcast' às subscrições."
 
-#: main.cpp:152
+#: main.cpp:154
 #, kde-format
 msgid "Podcast URL"
 msgstr "URL do 'Podcast'"
 
-#: main.cpp:157 qml/Main.qml:24
+#: main.cpp:159 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
 
-#: main.cpp:159
+#: main.cpp:161
 #, kde-format
 msgid "Podcast Player"
 msgstr "Leitor de 'Podcasts'"
 
-#: main.cpp:161
+#: main.cpp:163
 #, fuzzy, kde-format
 #| msgid "© 2020-2023 KDE Community"
 msgid "© 2020–2025 KDE Community"
 msgstr "© 2020-2023 da Comunidade do KDE"
 
-#: main.cpp:162
+#: main.cpp:164
 #, kde-format
 msgid "Tobias Fella"
 msgstr "Tobias Fella"
 
-#: main.cpp:163
+#: main.cpp:165
 #, kde-format
 msgid "Bart De Vries"
 msgstr "Bart De Vries"

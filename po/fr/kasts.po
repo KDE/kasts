@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:02+0000\n"
-"PO-Revision-Date: 2026-11-08 09:24+0100\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"PO-Revision-Date: 2026-11-28 20:31+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -25,7 +25,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "xavier.besnard@kde.org"
 
-#: audiomanager.cpp:491
+#: audiomanager.cpp:500
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
@@ -33,7 +33,7 @@ msgstr ""
 "Le lecture d'un flux sur une connexion facturée est non autorisé pour cet "
 "épisode : %1"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:509
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
@@ -41,7 +41,7 @@ msgstr ""
 "Aucune connexion réseau lors de la tentative de lecture d'un flux pour "
 "l'épisode : %1"
 
-#: audiomanager.cpp:659
+#: audiomanager.cpp:668
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -145,42 +145,42 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "Média en cours de lecture"
 
-#: main.cpp:149
+#: main.cpp:151
 #, kde-format
 msgid "Podcast Application"
 msgstr "Application pour podcasts"
 
-#: main.cpp:151
+#: main.cpp:153
 #, kde-format
 msgid "Adds a new podcast to subscriptions."
 msgstr "Ajouter un nouveau podcast aux abonnements."
 
-#: main.cpp:152
+#: main.cpp:154
 #, kde-format
 msgid "Podcast URL"
 msgstr "URL du podcast"
 
-#: main.cpp:157 qml/Main.qml:24
+#: main.cpp:159 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
 
-#: main.cpp:159
+#: main.cpp:161
 #, kde-format
 msgid "Podcast Player"
 msgstr "Lecteur de podcasts"
 
-#: main.cpp:161
+#: main.cpp:163
 #, kde-format
 msgid "© 2020–2025 KDE Community"
 msgstr "© 2020 - 2025 La communauté de KDE"
 
-#: main.cpp:162
+#: main.cpp:164
 #, kde-format
 msgid "Tobias Fella"
 msgstr "Tobias Fella"
 
-#: main.cpp:163
+#: main.cpp:165
 #, kde-format
 msgid "Bart De Vries"
 msgstr "Bart De Vries"
@@ -792,7 +792,9 @@ msgid "Last updated: %1"
 msgstr "Dernière mise à jour : %1"
 
 #: qml/FeedDetailsPage.qml:302
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "1 Episode"
+#| msgid_plural "%1 Episodes"
 msgid "1 Episode"
 msgid_plural "%1 Episodes"
 msgstr[0] "Un épisode"
@@ -802,8 +804,8 @@ msgstr[1] "%1 épisodes"
 #, kde-format
 msgid "1 Unplayed"
 msgid_plural "%1 Unplayed"
-msgstr[0] "Un morceau non joué"
-msgstr[1] "%1 morceaux non joués"
+msgstr[0] "Une vidéo non lue"
+msgstr[1] "%1 vidéos non lues"
 
 #: qml/FeedListDelegate.qml:279
 #, kde-format
@@ -1168,7 +1170,10 @@ msgid "Settings"
 msgstr "Configuration"
 
 #: qml/Main.qml:196
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Number of Updated Podcasts"
+#| msgid "Updated %2 of %1 Podcast"
+#| msgid_plural "Updated %2 of %1 Podcasts"
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
 msgid_plural "Updated %2 of %1 Podcasts"
@@ -1176,7 +1181,10 @@ msgstr[0] "%2 mis à jour du podcast %1"
 msgstr[1] "%2 mis à jour des %1 podcasts"
 
 #: qml/Main.qml:220
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Number of Moved Files"
+#| msgid "Moved %2 of %1 File"
+#| msgid_plural "Moved %2 of %1 Files"
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
 msgid_plural "Moved %2 of %1 Files"
@@ -1498,7 +1506,10 @@ msgstr "Jamais"
 #: qml/Settings/DownloadSettingsPage.qml:96
 #: qml/Settings/DownloadSettingsPage.qml:100
 #: qml/Settings/DownloadSettingsPage.qml:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox automatic podcast update interval"
+#| msgid "Every hour"
+#| msgid_plural "Every %1 hours"
 msgctxt "@item:inlistbox automatic podcast update interval"
 msgid "Every hour"
 msgid_plural "Every %1 hours"
@@ -1507,7 +1518,10 @@ msgstr[1] "Toutes les %1 heures"
 
 #: qml/Settings/DownloadSettingsPage.qml:108
 #: qml/Settings/DownloadSettingsPage.qml:112
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inlistbox automatic podcast update interval"
+#| msgid "Every day"
+#| msgid_plural "Every %1 days"
 msgctxt "@item:inlistbox automatic podcast update interval"
 msgid "Every day"
 msgid_plural "Every %1 days"
@@ -2471,7 +2485,10 @@ msgid "(Step %1 of %2) Uploading local subscription updates"
 msgstr "(Étape %1 sur %2) Envoi des mises à jour locales des abonnements"
 
 #: sync/syncjob.cpp:882
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Subscription/Episode sync progress step"
+#| msgid "(Step %3 of %4) Updated %2 of %1 podcast"
+#| msgid_plural "(Step %3 of %4) Updated %2 of %1 podcasts"
 msgctxt "Subscription/Episode sync progress step"
 msgid "(Step %3 of %4) Updated %2 of %1 podcast"
 msgid_plural "(Step %3 of %4) Updated %2 of %1 podcasts"
