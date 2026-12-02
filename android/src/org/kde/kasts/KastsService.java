@@ -48,6 +48,10 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
     private static final int NOTIFICATION_ID = 0xC4515;
     private static final long IDLE_STOP_DELAY_MS = 10000L;
     private static final int COVER_SIZE = 512;
+    // custom action ids to distinguish between bluetooth and notification events
+    public static final String ACTION_NOTIFICATION_REWIND = "org.kde.kasts.ACTION_NOTIFICATION_REWIND";
+    public static final String ACTION_NOTIFICATION_FAST_FORWARD = "org.kde.kasts.ACTION_NOTIFICATION_FAST_FORWARD";
+    public static final String ACTION_NOTIFICATION_SKIP_TO_NEXT = "org.kde.kasts.ACTION_NOTIFICATION_SKIP_TO_NEXT";
 
     private MediaSessionCompat mediaSession = null;
     private KastsAudioFocusHandler audioFocusHandler = null;
@@ -58,17 +62,17 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
     final private MediaMetadataCompat.Builder mediaMetadataBuilder = new MediaMetadataCompat.Builder();
     final private PlaybackStateCompat.Builder playbackStateBuilder = new PlaybackStateCompat.Builder()
                 .addCustomAction(new PlaybackStateCompat.CustomAction.Builder(
-                        "ACTION_REWIND",
+                        ACTION_NOTIFICATION_REWIND,
                         "Rewind",
                         R.drawable.ic_rewind
                 ).build())
                 .addCustomAction(new PlaybackStateCompat.CustomAction.Builder(
-                        "ACTION_FAST_FORWARD",
+                        ACTION_NOTIFICATION_FAST_FORWARD,
                         "Fast Forward",
                         R.drawable.ic_forward
                 ).build())
                 .addCustomAction(new PlaybackStateCompat.CustomAction.Builder(
-                        "ACTION_SKIP_TO_NEXT",
+                        ACTION_NOTIFICATION_SKIP_TO_NEXT,
                         "Next",
                         R.drawable.ic_next
                 ).build());
@@ -94,7 +98,7 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
     {
         // Since we can't have skip, fast forward or rewind defined as
         // PlaybackStateCompat.ACTIONs; we need a custom onMediaButtonEvent
-        // handler for these.  We make those redirect to their proper methods
+        // handler to handle media buttons from e.g. bluetooth headsets
         @Override
         public boolean onMediaButtonEvent(Intent mediaButtonEvent) {
           if (Intent.ACTION_MEDIA_BUTTON.equals(mediaButtonEvent.getAction())) {
@@ -109,6 +113,9 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
                       return true;
                   } else if (keyEvent.getKeyCode() == KeyEvent.KEYCODE_MEDIA_NEXT) {
                       onSkipToNext();
+                      return true;
+                  } else if (keyEvent.getKeyCode() == KeyEvent.KEYCODE_MEDIA_PREVIOUS) {
+                      onSkipToPrevious();
                       return true;
                   }
               }
@@ -139,12 +146,14 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
 
         @Override
         public void onSkipToNext() {
-            Player.next();
+            // deliberately fast forwarding instead of skipping
+            Player.fastForward();
         }
 
         @Override
         public void onSkipToPrevious() {
-            Player.previous();
+            // deliberately rewinding instead of skipping backwards
+            Player.rewind();
         }
 
         @Override
@@ -162,13 +171,15 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
             Player.stop();
         }
 
+        // For newer android versions: capture the custom rewind, ff,
+        // next buttons from the notification
         @Override
         public void onCustomAction(String action, Bundle extras) {
-            if ("ACTION_REWIND".equals(action)) {
+            if (ACTION_NOTIFICATION_REWIND.equals(action)) {
                 Player.rewind();
-            } else if ("ACTION_FAST_FORWARD".equals(action)) {
+            } else if (ACTION_NOTIFICATION_FAST_FORWARD.equals(action)) {
                 Player.fastForward();
-            } else if ("ACTION_SKIP_TO_NEXT".equals(action)) {
+            } else if (ACTION_NOTIFICATION_SKIP_TO_NEXT.equals(action)) {
                 Player.next();
             }
 
@@ -194,15 +205,35 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
     public int onStartCommand(Intent intent, int flags, int startId)
     {
         if (intent != null) {
-            if (Intent.ACTION_MEDIA_BUTTON.equals(intent.getAction())) { // for eg a button on your bluetooth headphones
+            String action = intent.getAction();
+
+            // Since we can't have skip, fast forward or rewind defined as
+            // PlaybackStateCompat.ACTIONs; we need a custom handler for these.
+            // We make those redirect to their proper methods
+            if (ACTION_NOTIFICATION_REWIND.equals(action)) {
+                Player.rewind();
+                return START_STICKY;
+            }
+            if (ACTION_NOTIFICATION_FAST_FORWARD.equals(action)) {
+                Player.fastForward();
+                return START_STICKY;
+            }
+            if (ACTION_NOTIFICATION_SKIP_TO_NEXT.equals(action)) {
+                Player.next();
+                return START_STICKY;
+            }
+
+            if (Intent.ACTION_MEDIA_BUTTON.equals(action)) { // for eg a button on your bluetooth headphones
                 pendingForegroundStart = true;
                 mainHandler.removeCallbacks(stopIfIdle);
                 mainHandler.postDelayed(stopIfIdle, IDLE_STOP_DELAY_MS);
             }
+
             ComponentName componentName = intent.getComponent();
             if (componentName != null && componentName.getClassName().equals(this.getClass().getName())) {
                 refreshNotification();
             }
+
             MediaButtonReceiver.handleIntent(mediaSession, intent);
         }
         return START_NOT_STICKY;
@@ -352,8 +383,36 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
             return notificationBuilder.build();
         }
 
-        notificationBuilder.addAction(R.drawable.ic_rewind, "Rewind",
-                        MediaButtonReceiver.buildMediaButtonPendingIntent(this, PlaybackStateCompat.ACTION_REWIND));
+        // Custom intents to be able to distinguish between notification button
+        // actions and media buttons (e.g. bluetooth)
+        Intent rewindIntent = new Intent(this, KastsService.class);
+        rewindIntent.setAction(ACTION_NOTIFICATION_REWIND);
+        PendingIntent pendingRewindIntent = PendingIntent.getService(
+                this,
+                0,
+                rewindIntent,
+                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT
+        );
+
+        Intent fastForwardIntent = new Intent(this, KastsService.class);
+        fastForwardIntent.setAction(ACTION_NOTIFICATION_FAST_FORWARD);
+        PendingIntent pendingFastForwardIntent = PendingIntent.getService(
+                this,
+                0,
+                fastForwardIntent,
+                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT
+        );
+
+        Intent nextIntent = new Intent(this, KastsService.class);
+        nextIntent.setAction(ACTION_NOTIFICATION_SKIP_TO_NEXT);
+        PendingIntent pendingNextIntent = PendingIntent.getService(
+                this,
+                0,
+                nextIntent,
+                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT
+        );
+
+        notificationBuilder.addAction(R.drawable.ic_rewind, "Rewind", pendingRewindIntent);
 
         if (Player.playbackState == Player.PlaybackState.PlayingState) {
             notificationBuilder.addAction(R.drawable.ic_pause, "Pause",
@@ -363,11 +422,9 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
                     MediaButtonReceiver.buildMediaButtonPendingIntent(this, PlaybackStateCompat.ACTION_PLAY));
         }
 
-        notificationBuilder.addAction(R.drawable.ic_forward, "Fast Forward",
-                MediaButtonReceiver.buildMediaButtonPendingIntent(this, PlaybackStateCompat.ACTION_FAST_FORWARD));
+        notificationBuilder.addAction(R.drawable.ic_forward, "Fast Forward", pendingFastForwardIntent);
 
-        notificationBuilder.addAction(R.drawable.ic_next, "Next",
-                MediaButtonReceiver.buildMediaButtonPendingIntent(this, PlaybackStateCompat.ACTION_SKIP_TO_NEXT));
+        notificationBuilder.addAction(R.drawable.ic_next, "Next", pendingNextIntent);
 
         final Bitmap cover = coverBitmap();
         if (cover != null) {

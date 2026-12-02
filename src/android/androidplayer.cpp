@@ -78,11 +78,6 @@ void AndroidPlayer::playerStatusChanged()
 
 void AndroidPlayer::pushMetadata()
 {
-    const auto status = m_manageAudioPlayer->status();
-    if (status != KMediaSession::LoadedMedia && status != KMediaSession::BufferedMedia) {
-        return;
-    }
-
     QVariantMap metadata;
 
     metadata[QStringLiteral("title")] = m_manageAudioPlayer->entryTitle();

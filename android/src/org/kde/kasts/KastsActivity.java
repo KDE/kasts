@@ -13,6 +13,7 @@ import android.content.Intent;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
+import android.view.KeyEvent;
 
 import org.qtproject.qt.android.bindings.QtActivity;
 
@@ -29,6 +30,34 @@ public class KastsActivity extends QtActivity
         KastsService.createNotificationChannel(this);
         startService(new Intent(this, KastsService.class));
 
+        Log.d(TAG, "Activity created");
+    }
+
+    @Override
+    protected void onPause()
+    {
+        super.onPause();
+        Log.d(TAG, "Activity paused");
+    }
+
+    @Override
+    protected void onResume()
+    {
+        super.onResume();
+        Log.d(TAG, "Activity resumed");
+    }
+
+    @Override
+    protected void onStop()
+    {
+        super.onStop();
+        Log.d(TAG, "Activity stopped");
+    }
+
+    @Override
+    protected void onStart()
+    {
+        super.onStart();
         Log.d(TAG, "Activity started");
     }
 
@@ -39,6 +68,26 @@ public class KastsActivity extends QtActivity
 
         super.onDestroy();
 
-        Log.d(TAG, "Activity stopped");
+        Log.d(TAG, "Activity destroyed");
+    }
+
+    // Make sure to not eat media key events when the activity is in the
+    // foreground
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent event) {
+        int keyCode = event.getKeyCode();
+            if (keyCode == KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_PLAY
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_PAUSE
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_REWIND
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_FAST_FORWARD
+                    || keyCode == KeyEvent.KEYCODE_HEADSETHOOK
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_NEXT
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_PREVIOUS
+                    || keyCode == KeyEvent.KEYCODE_MEDIA_STOP) {
+            return false;
+        }
+        return super.dispatchKeyEvent(event);
     }
 }
