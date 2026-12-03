@@ -192,11 +192,11 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
         super.onCreate();
 
         audioFocusHandler = new KastsAudioFocusHandler(this);
+        audioFocusHandler.onPlaybackStateChanged(Player.playbackState);
         Player.setPropertyChangedListener(this);
 
         mediaSession = new MediaSessionCompat(this, TAG);
         mediaSession.setCallback(mediaSessionCallback);
-        updateMediaSession();
 
         Log.d(TAG, "Service started");
     }
@@ -232,6 +232,13 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
             ComponentName componentName = intent.getComponent();
             if (componentName != null && componentName.getClassName().equals(this.getClass().getName())) {
                 refreshNotification();
+                // Load the cover bitmap off the main thread, then update metadata & notification
+                // this is needed because the album art provider runs in a blocking
+                // way which is not allowed on the main thread
+                new Thread(() -> {
+                    updateMediaSession();
+                    mainHandler.post(this::refreshNotification);
+                }).start();
             }
 
             MediaButtonReceiver.handleIntent(mediaSession, intent);
@@ -333,6 +340,7 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
 
         if (cachedCover == null || !url.equals(cachedCoverUrl)) {
             cachedCoverUrl = url;
+            // NOTE: contentThumbnail can not be run on the main thread
             cachedCover = CoverImageProvider.contentThumbnail(this, url, COVER_SIZE, COVER_SIZE);
             cachedCoverColorValid = false;
         }
@@ -449,6 +457,7 @@ public class KastsService extends Service implements QtSignalListener<Boolean> {
             return null;
         }
 
+        // Do we need to also set METADATA_KEY_ALBUM_ART on top of METADATA_KEY_ART??
         return mediaMetadataBuilder
                 .putBitmap(MediaMetadataCompat.METADATA_KEY_ART, coverBitmap())
                 .putText(MediaMetadataCompat.METADATA_KEY_ALBUM, Player.metadata.albumName)

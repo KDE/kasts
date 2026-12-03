@@ -10,6 +10,7 @@ package org.kde.kasts;
 
 import android.annotation.SuppressLint;
 import android.content.Intent;
+import android.content.Context;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
@@ -21,16 +22,27 @@ import org.qtproject.qt.android.bindings.QtActivity;
 public class KastsActivity extends QtActivity
 {
     private static final String TAG = "org.kde.kasts.KastsActivity";
+    private static Context appContext = null;
 
     @Override
     public void onCreate(Bundle savedInstanceState)
     {
         super.onCreate(savedInstanceState);
 
+        appContext = getApplicationContext();
         KastsService.createNotificationChannel(this);
-        startService(new Intent(this, KastsService.class));
 
         Log.d(TAG, "Activity created");
+    }
+
+    @Override
+    protected void onStart()
+    {
+        super.onStart();
+
+        startService(new Intent(this, KastsService.class));
+
+        Log.d(TAG, "Activity started");
     }
 
     @Override
@@ -52,13 +64,6 @@ public class KastsActivity extends QtActivity
     {
         super.onStop();
         Log.d(TAG, "Activity stopped");
-    }
-
-    @Override
-    protected void onStart()
-    {
-        super.onStart();
-        Log.d(TAG, "Activity started");
     }
 
     @Override
@@ -89,5 +94,10 @@ public class KastsActivity extends QtActivity
             return false;
         }
         return super.dispatchKeyEvent(event);
+    }
+
+    public static Context getAppContext()
+    {
+        return appContext;
     }
 }

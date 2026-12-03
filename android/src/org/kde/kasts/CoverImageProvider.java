@@ -31,7 +31,14 @@ public final class CoverImageProvider
                     .apply(new RequestOptions().centerCrop())
                     .submit(width > 0 ? width : 50 , height > 0 ? height : 50)
                     .get();
+        } catch (IllegalArgumentException e) {
+            // we seem to be running on the main thread; return null to avoid
+            // caching the pixel in KastsService
+            Log.w(TAG, "contentThumbnail called on main thread for " + contentUri);
+            return null;
         } catch (Throwable tr) {
+            // we can't seem to get or load the image; setting an empty pixel
+            // to avoid retrying to fetch the image over and over again
             return Bitmap.createBitmap(1, 1, Bitmap.Config.ARGB_8888);
         }
     }
