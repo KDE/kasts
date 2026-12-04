@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 00:59+0000\n"
-"PO-Revision-Date: 2026-11-12 08:55+0400\n"
+"PO-Revision-Date: 2026-12-03 14:33+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -1488,12 +1488,10 @@ msgid "Maximum number of parallel episode downloads"
 msgstr "أقصى عدد حلقات يمكن تنزيلها بالتوازي"
 
 #: qml/Settings/DownloadSettingsPage.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related automated podcast updates"
-#| msgid "Automated actions"
+#, kde-format
 msgctxt "@title Form header for settings related to automated podcast updates"
 msgid "Automated feed actions"
-msgstr "إجراءات آلية"
+msgstr "إجراءات التلقيم الآلية"
 
 #: qml/Settings/DownloadSettingsPage.qml:68
 #, kde-format
@@ -1559,12 +1557,10 @@ msgstr ""
 "تحديث"
 
 #: qml/Settings/DownloadSettingsPage.qml:138
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related automated podcast updates"
-#| msgid "Automated actions"
+#, kde-format
 msgctxt "@title Form header for settings related to automated episode updates"
 msgid "Automated new episode actions"
-msgstr "إجراءات آلية"
+msgstr "إجراءات الحلقات الجديدة الآلية"
 
 #: qml/Settings/DownloadSettingsPage.qml:148
 #, kde-format
@@ -1582,7 +1578,7 @@ msgstr "تنزيل الحلقات الجديدة آليّا"
 #, kde-format
 msgctxt "@title Form header for settings related to automated episode removal"
 msgid "Automated episode removal"
-msgstr ""
+msgstr "إزالة الحلقات الآلية"
 
 #: qml/Settings/DownloadSettingsPage.qml:183
 #, kde-format
@@ -1609,32 +1605,28 @@ msgid "Delete at next startup"
 msgstr "حذف في بدء التشغيل القادم"
 
 #: qml/Settings/DownloadSettingsPage.qml:212
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@option:check Option in settings"
 msgid "Keep favorite episodes"
-msgstr "الحلقات غير المشغلة"
+msgstr "أبقِ الحلقات المفضلة"
 
 #: qml/Settings/DownloadSettingsPage.qml:213
 #, kde-format
 msgctxt "@info Description related to the keepFavorites setting"
 msgid "Favorite episodes will not be deleted automatically"
-msgstr ""
+msgstr "لن تُحذف الحلقات المفضلة آليًا"
 
 #: qml/Settings/DownloadSettingsPage.qml:226
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Filter episodes by status"
+#, kde-format
 msgctxt "@option:check Option in settings"
 msgid "Delete episodes based on age"
-msgstr "رشح الحلقات بالحالة"
+msgstr "احذف الحلقات حسب العمر"
 
 #: qml/Settings/DownloadSettingsPage.qml:237
 #, kde-format
 msgctxt "@label:spinbox related to the autoDeleteOnAge setting"
 msgid "Number of days before downloads are deleted"
-msgstr ""
+msgstr "عدد الأيام قبل حذف التنزيلات"
 
 #: qml/Settings/DownloadSettingsPage.qml:251
 #, kde-format
