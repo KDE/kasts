@@ -328,7 +328,7 @@ Kirigami.ApplicationWindow {
         target: root
 
         function onClosing(close: CloseEvent): void {
-            if (SystrayIcon.available && SettingsManager.showTrayIcon && SettingsManager.minimizeToTray) {
+            if ((SystrayIcon.available && SettingsManager.showTrayIcon && SettingsManager.minimizeToTray) || Qt.platform.os == "android") {
                 close.accepted = false;
                 root.hide();
             } else {
