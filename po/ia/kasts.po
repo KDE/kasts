@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 03:13+0000\n"
-"PO-Revision-Date: 2026-10-30 12:32+0100\n"
+"PO-Revision-Date: 2026-12-04 16:03+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -379,23 +379,19 @@ msgstr "Titulo de Podcast : Z→ A"
 #, kde-format
 msgctxt "@label:chooser Choice of search providers"
 msgid "iTunes"
-msgstr ""
+msgstr "iTunes"
 
 #: models/itunessearchmodel.cpp:57
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox Placeholder text for episode search field"
-#| msgid "Search episodes…"
+#, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search iTunes…"
-msgstr "Cerca episodios..."
+msgstr "Cerca in iTunes…"
 
 #: models/podcastindexsearchmodel.cpp:55
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of fields to search for string"
-#| msgid "Podcast title"
+#, kde-format
 msgctxt "@label:chooser Choice of search providers"
 msgid "Podcastindex"
-msgstr "Titulo de Podcast"
+msgstr "Indice de Podcast (podcastindex)"
 
 #: models/podcastindexsearchmodel.cpp:60
 #, kde-format
@@ -414,8 +410,7 @@ msgid "Url:"
 msgstr "Url:"
 
 #: qml/ChapterDialog.qml:24
-#, fuzzy, kde-format
-#| msgid "Chapters"
+#, kde-format
 msgctxt "@title of dialog box showing a list of chapters"
 msgid "Chapters"
 msgstr "Capitulos"
@@ -524,8 +519,7 @@ msgid "Show more"
 msgstr "Monstra  plus"
 
 #: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
-#, fuzzy, kde-format
-#| msgid "Chapters"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "Capitulos"
@@ -561,12 +555,10 @@ msgid "Discover"
 msgstr "Discover (Discoperi)"
 
 #: qml/DiscoverPage.qml:93
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Select Sync Provider"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
-msgstr "Selectiona Fornitor de Synchronisation"
+msgstr "Selectiona Fornitor de Recercar"
 
 #: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
 #, kde-format
@@ -1127,8 +1119,7 @@ msgstr[0] "Dele Discargamento"
 msgstr[1] "Dele Discargamentos"
 
 #: qml/GenericEntryListView.qml:399
-#, fuzzy, kde-format
-#| msgid "Cancel Download"
+#, kde-format
 msgctxt "context menu action"
 msgid "Cancel Download"
 msgid_plural "Cancel Downloads"
@@ -1591,7 +1582,7 @@ msgstr "Rete"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Network access delay (in seconds)"
-msgstr ""
+msgstr "Retardo de accesso de rete (in secundas)"
 
 #: qml/Settings/NetworkSettingsPage.qml:37
 #, kde-format
@@ -1600,6 +1591,8 @@ msgid ""
 "Time to wait after app startup before trying to access the network.\n"
 "This can help in containerized environments."
 msgstr ""
+"Tempore de attender post  un initio de  app ante essayar a acceder al rete.\n"
+"Isto pote adjutar in ambientes  \"containerizate\"."
 
 #: qml/Settings/NetworkSettingsPage.qml:54
 #, kde-format
