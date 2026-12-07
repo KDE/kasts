@@ -8,6 +8,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
 import org.kde.config as KConfig
@@ -63,9 +64,9 @@ Kirigami.ApplicationWindow {
     readonly property int miniplayerSize: Kirigami.Units.gridUnit * 3 + Kirigami.Units.gridUnit / 6
     readonly property int bottomMessageSpacing: {
         if (Kirigami.Settings.isMobile) {
-            return Kirigami.Units.largeSpacing + (AudioManager.entryuid > 0 ? ((footerLoader.item as FooterBar).contentY == 0 ? miniplayerSize : 0) : 0);
+            return (AudioManager.entryuid > 0 ? ((footerLoader.item as FooterBar).contentY == 0 ? miniplayerSize : 0) : 0);
         } else {
-            return Kirigami.Units.largeSpacing;
+            return 0;
         }
     }
     property int lastFeeduid: 0
@@ -156,7 +157,7 @@ Kirigami.ApplicationWindow {
 
     // create space at the bottom to show miniplayer without it hiding stuff
     // underneath
-    pageStack.anchors.bottomMargin: (AudioManager.entryuid > 0 && Kirigami.Settings.isMobile) ? miniplayerSize + 1 + (bottomToolbarLoader.active ? 0 : root.SafeArea.margins.bottom) : 0
+    pageStack.anchors.bottomMargin: footerNotifications.height + ((AudioManager.entryuid > 0 && Kirigami.Settings.isMobile) ? miniplayerSize + 1 + (bottomToolbarLoader.active ? 0 : root.SafeArea.margins.bottom) : 0)
 
     Loader {
         id: footerLoader
@@ -188,80 +189,97 @@ Kirigami.ApplicationWindow {
         }
     }
 
-    // Notification that shows the progress of feed updates
-    // It mimicks the behaviour of an InlineMessage, because InlineMessage does
-    // not allow to add a BusyIndicator
-    UpdateNotification {
-        id: _updateNotification
-        text: KI18n.i18ncp("Number of Updated Podcasts", "Updated %2 of %1 Podcast", "Updated %2 of %1 Podcasts", Fetcher.updateTotal, Fetcher.updateProgress)
+    ColumnLayout {
+        id: footerNotifications
+        anchors {
+            bottom: parent.bottom
+            right: parent.right
+            left: parent.left
+            bottomMargin: root.bottomMessageSpacing
+        }
+        spacing: 0
 
-        showAbortButton: true
-
-        function abortAction(): void {
-            Fetcher.cancelFetching();
+        // This InlineMessage is used for displaying error messages
+        ErrorNotification {
+            id: _errorNotification
+            Layout.fillWidth: true
         }
 
-        Connections {
-            target: Fetcher
-            function onUpdatingChanged(): void {
-                if (Fetcher.updating) {
-                    _updateNotification.open();
-                } else {
-                    _updateNotification.close();
+        // Notification that shows the progress of feed updates
+        // It mimicks the behaviour of an InlineMessage, because InlineMessage does
+        // not allow to add a BusyIndicator
+        UpdateNotification {
+            id: _updateNotification
+            Layout.fillWidth: true
+            text: KI18n.i18ncp("Number of Updated Podcasts", "Updated %2 of %1 Podcast", "Updated %2 of %1 Podcasts", Fetcher.updateTotal, Fetcher.updateProgress)
+            showAbortButton: true
+
+            function abortAction(): void {
+                Fetcher.cancelFetching();
+            }
+
+            Connections {
+                target: Fetcher
+                function onUpdatingChanged(): void {
+                    if (Fetcher.updating) {
+                        _updateNotification.open();
+                    } else {
+                        _updateNotification.close();
+                    }
+                }
+            }
+        }
+
+        // Notification to show progress of copying enclosure and images to new location
+        UpdateNotification {
+            id: moveStorageNotification
+            Layout.fillWidth: true
+            text: KI18n.i18ncp("Number of Moved Files", "Moved %2 of %1 File", "Moved %2 of %1 Files", StorageManager.storageMoveTotal, StorageManager.storageMoveProgress)
+            showAbortButton: true
+
+            function abortAction(): void {
+                StorageManager.cancelStorageMove();
+            }
+
+            Connections {
+                target: StorageManager
+                function onStorageMoveStarted(): void {
+                    moveStorageNotification.open();
+                }
+                function onStorageMoveFinished(): void {
+                    moveStorageNotification.close();
+                }
+            }
+        }
+
+        // Notification that shows the progress of feed and episode syncing
+        UpdateNotification {
+            id: _updateSyncNotification
+            Layout.fillWidth: true
+            text: Sync.syncProgressText
+            showAbortButton: true
+
+            function abortAction(): void {
+                Sync.abortSync();
+            }
+
+            Connections {
+                target: Sync
+                function onSyncProgressChanged(): void {
+                    if (Sync.syncStatus != SyncUtils.NoSync && Sync.syncProgress === 0) {
+                        _updateSyncNotification.open();
+                    } else if (Sync.syncStatus === SyncUtils.NoSync) {
+                        _updateSyncNotification.close();
+                    }
                 }
             }
         }
     }
+
     property UpdateNotification updateNotification: _updateNotification
 
-    // Notification to show progress of copying enclosure and images to new location
-    UpdateNotification {
-        id: moveStorageNotification
-        text: KI18n.i18ncp("Number of Moved Files", "Moved %2 of %1 File", "Moved %2 of %1 Files", StorageManager.storageMoveTotal, StorageManager.storageMoveProgress)
-        showAbortButton: true
-
-        function abortAction(): void {
-            StorageManager.cancelStorageMove();
-        }
-
-        Connections {
-            target: StorageManager
-            function onStorageMoveStarted(): void {
-                moveStorageNotification.open();
-            }
-            function onStorageMoveFinished(): void {
-                moveStorageNotification.close();
-            }
-        }
-    }
-
-    // Notification that shows the progress of feed and episode syncing
-    UpdateNotification {
-        id: _updateSyncNotification
-        text: Sync.syncProgressText
-        showAbortButton: true
-
-        function abortAction(): void {
-            Sync.abortSync();
-        }
-
-        Connections {
-            target: Sync
-            function onSyncProgressChanged(): void {
-                if (Sync.syncStatus != SyncUtils.NoSync && Sync.syncProgress === 0) {
-                    _updateSyncNotification.open();
-                } else if (Sync.syncStatus === SyncUtils.NoSync) {
-                    _updateSyncNotification.close();
-                }
-            }
-        }
-    }
     property UpdateNotification updateSyncNotification: _updateSyncNotification
 
-    // This InlineMessage is used for displaying error messages
-    ErrorNotification {
-        id: _errorNotification
-    }
     property ErrorNotification errorNotification: _errorNotification
 
     // overlay with log of all errors that have happened

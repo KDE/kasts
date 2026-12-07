@@ -23,21 +23,14 @@ Rectangle {
 
     required property string text
     property bool showAbortButton: false
+    property int position: Kirigami.InlineMessage.Position.Footer
 
     z: 2
-
-    anchors {
-        bottom: parent.bottom
-        left: parent.left
-        right: parent.right
-        margins: Kirigami.Settings.isMobile ? Kirigami.Units.largeSpacing : Kirigami.Units.gridUnit * 4
-        bottomMargin: (root.Controls.ApplicationWindow.window as Main).bottomMessageSpacing + ((root.Controls.ApplicationWindow.window as Main).errorNotification.visible ? (root.Controls.ApplicationWindow.window as Main).errorNotification.height + Kirigami.Units.largeSpacing : 0)
-    }
 
     color: Kirigami.Theme.activeTextColor
 
     implicitWidth: feedUpdateCountLabel.implicitWidth + 3 * Kirigami.Units.largeSpacing + indicator.implicitWidth + (showAbortButton ? abortButton.implicitWidth + Kirigami.Units.largeSpacing : 0)
-    implicitHeight: Math.max(Math.max(indicator.implicitHeight, feedUpdateCountLabel.implicitHeight), showAbortButton ? abortButton.implicitHeight + Kirigami.Units.largeSpacing : 0)
+    implicitHeight: visible ? Math.max(Math.max(indicator.implicitHeight, feedUpdateCountLabel.implicitHeight), showAbortButton ? abortButton.implicitHeight + Kirigami.Units.largeSpacing : 0) : 0
 
     visible: opacity > 0
     opacity: 0
@@ -48,7 +41,10 @@ Rectangle {
         id: bgFillRect
 
         anchors.fill: parent
-        anchors.margins: 1
+        anchors.bottomMargin: root.position === Kirigami.InlineMessage.Position.Footer ? 0 : 1
+        anchors.topMargin: root.position === Kirigami.InlineMessage.Position.Header ? 0 : 1
+        anchors.leftMargin: root.position === Kirigami.InlineMessage.Position.Inline ? 1 : 0
+        anchors.rightMargin: anchors.leftMargin
 
         color: Kirigami.Theme.backgroundColor
 

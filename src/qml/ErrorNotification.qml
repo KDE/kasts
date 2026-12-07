@@ -14,14 +14,9 @@ import org.kde.kasts
 
 Kirigami.InlineMessage {
     id: root
-    anchors {
-        bottom: parent.bottom
-        right: parent.right
-        left: parent.left
-        margins: Kirigami.Settings.isMobile ? Kirigami.Units.largeSpacing : Kirigami.Units.gridUnit * 4
-        bottomMargin: (root.Controls.ApplicationWindow.window as Main).bottomMessageSpacing
-    }
+
     type: Kirigami.MessageType.Error
+    position: Kirigami.InlineMessage.Position.Footer
     showCloseButton: true
     clip: true
 
