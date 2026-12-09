@@ -125,8 +125,7 @@ GridView {
         function onModelAboutToBeReset(): void {
             root.selectionForContextMenu = [];
             root.selectionModel.clear();
-            root.selectionModel.setCurrentIndex(root.model.index(0, 0), ItemSelectionModel.Current); // Only set current item; don't select it
-            root.currentIndex = 0;
+            root.currentIndex = -1;
         }
     }
 
@@ -136,59 +135,61 @@ GridView {
             return;
         }
         switch (event.key) {
+        case Qt.Key_Escape:
+            root.selectionModel.clearSelection();
+            return;
         case Qt.Key_Left:
+            root.forceActiveFocus();
             selectRelative(-1, event.modifiers == Qt.ShiftModifier);
             return;
         case Qt.Key_Right:
+            root.forceActiveFocus();
             selectRelative(1, event.modifiers == Qt.ShiftModifier);
             return;
         case Qt.Key_Up:
+            root.forceActiveFocus();
             selectRelative(-columns, event.modifiers == Qt.ShiftModifier);
             return;
         case Qt.Key_Down:
+            root.forceActiveFocus();
             selectRelative(columns, event.modifiers == Qt.ShiftModifier);
             return;
         case Qt.Key_PageUp:
             if (!atYBeginning) {
-                if ((contentY - root.height) < 0) {
-                    contentY = 0;
-                } else {
-                    contentY -= root.height;
-                }
-                returnToBounds();
+                root.forceActiveFocus();
+                const targetIndex = Math.min(Math.max(0, indexAt(0, contentY + 1)), count - 1);
+                currentIndex = (currentIndex > -1) ? targetIndex : -1;
+                positionViewAtIndex(targetIndex, ListView.End);
+                event.accepted = true;
             }
             return;
         case Qt.Key_PageDown:
             if (!atYEnd) {
-                if ((contentY + root.height) > contentHeight - height) {
-                    contentY = contentHeight - height;
-                } else {
-                    contentY += root.height;
-                }
-                returnToBounds();
+                root.forceActiveFocus();
+                const targetIndex = Math.min(Math.max(0, indexAt(0, contentY + height - 1)), count - 1);
+                currentIndex = (currentIndex > -1) ? targetIndex : -1;
+                positionViewAtIndex(targetIndex, ListView.Beginning);
+                event.accepted = true;
             }
             return;
         case Qt.Key_Home:
             if (!atYBeginning) {
-                contentY = 0;
-                returnToBounds();
+                root.forceActiveFocus();
+                currentIndex = currentIndex > -1 ? 0 : -1;
+                positionViewAtBeginning();
+                event.accepted = true;
             }
             return;
         case Qt.Key_End:
             if (!atYEnd) {
-                contentY = contentHeight - height;
-                returnToBounds();
+                root.forceActiveFocus();
+                currentIndex = currentIndex > -1 ? count - 1 : -1;
+                positionViewAtEnd();
+                event.accepted = true;
             }
             return;
         default:
             break;
-        }
-    }
-
-    onActiveFocusChanged: {
-        if (activeFocus && !selectionModel.hasSelection) {
-            selectionModel.clear();
-            selectionModel.setCurrentIndex(model.index(0, 0), ItemSelectionModel.Current); // Only set current item; don't select it
         }
     }
 
@@ -198,12 +199,12 @@ GridView {
             nextRow = root.currentIndex;
         }
         if (nextRow >= root.count) {
-            nextRow = root.currentIndex;
+            nextRow = root.count - 1;
         }
         if (append) {
             root.selectionModel.select(root.model.createSelection(nextRow, root.selectionModel.currentIndex.row), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
         } else {
-            root.selectionModel.setCurrentIndex(model.index(nextRow, 0), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+            root.selectionModel.setCurrentIndex(model.index(nextRow, 0), ItemSelectionModel.Clear);
         }
     }
 
