@@ -34,23 +34,35 @@ Controls.ItemDelegate {
     required property bool refreshing
     required property var model
 
-    required property QtObject listView
+    required property FeedListGridView listView
     required property int index
     required property int cardSize
     required property int cardMargin
-    required property int row
 
     readonly property int feedSorting: (Controls.ApplicationWindow.window as Main) ? (Controls.ApplicationWindow.window as Main).feedSorting : 0 // need to do this check because the window becomes null just before delegate destruction
-    readonly property var countProperty: (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0))
+    readonly property int countProperty: (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0))
     readonly property int borderWidth: 1
+
+    readonly property bool selected: {
+        // using these parameters in this function to have the selection updated
+        // when they change; i.e. create a binding
+        void feeduid; // needed when layout changes
+        void listView.selectionModel.selection; // needed when the selection changes
+        void index; // needed when the delegate moves
+        return listView.selectionModel.rowIntersectsSelection(index);
+    }
+    readonly property color activeBackgroundColor: Qt.lighter(Kirigami.Theme.highlightColor, 1.3)
+
+    highlighted: selected
     implicitWidth: root.cardSize + 2 * root.cardMargin
     implicitHeight: root.cardSize + 2 * root.cardMargin
 
-    property bool selected: false
-    property bool isCurrentItem: false // to restore currentItem when model is resorted
-    property string currentItemUrl: ""
-    property var activeBackgroundColor: Qt.lighter(Kirigami.Theme.highlightColor, 1.3)
-    highlighted: selected
+    Accessible.role: Accessible.Button
+    Accessible.name: name
+    Accessible.onPressAction: {
+        clicked();
+    }
+    Keys.onReturnPressed: clicked()
 
     function openPodcast(): void {
         (Controls.ApplicationWindow.window as Main).lastFeeduid = root.feeduid;
@@ -60,29 +72,6 @@ Controls.ItemDelegate {
         appPageStack.push(Qt.createComponent("org.kde.kasts", "FeedDetailsPage"), {
             feed: DataManager.getFeed(feeduid)
         });
-    }
-
-    Accessible.role: Accessible.Button
-    Accessible.name: name
-    Accessible.onPressAction: {
-        clicked();
-    }
-    Keys.onReturnPressed: clicked()
-
-    // We need to update the "selected" status:
-    // - if the selected indexes changes
-    // - if our delegate moves
-    // - if the model moves and the delegate stays in the same place
-    function updateIsSelected(): void {
-        selected = (root.listView as FeedListGridView).selectionModel.rowIntersectsSelection(row);
-    }
-
-    onRowChanged: {
-        updateIsSelected();
-    }
-
-    Component.onCompleted: {
-        updateIsSelected();
     }
 
     background: Rectangle {
@@ -99,7 +88,7 @@ Controls.ItemDelegate {
                 property bool indicateActiveFocus: root.pressed || Kirigami.Settings.tabletMode || root.activeFocus || (root.ListView.view ? root.ListView.view.activeFocus : false)
                 anchors.fill: parent
                 visible: !Kirigami.Settings.tabletMode && root.hoverEnabled
-                color: root.activeBackgroundColor
+                color: root.hovered && !indicateActiveFocus ? Kirigami.ColorUtils.tintWithAlpha(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, 0.30) : root.activeBackgroundColor
                 opacity: (root.hovered || root.highlighted || root.activeFocus) && !root.pressed ? 0.5 : 0
             }
         }
@@ -130,63 +119,30 @@ Controls.ItemDelegate {
         acceptedButtons: Qt.LeftButton | Qt.RightButton
         onClicked: mouse => {
             // Keep track of (currently) selected items
-            var modelIndex = ((root.listView as FeedListGridView).model as FeedsProxyModel).index(root.index, 0);
+            const modelIndex = root.listView.model.index(root.index, 0);
 
-            if ((root.listView as FeedListGridView).selectionModel.isSelected(modelIndex) && mouse.button == Qt.RightButton) {
-                (root.listView as FeedListGridView).contextMenu.popup();
+            if (root.listView.selectionModel.isSelected(modelIndex) && mouse.button == Qt.RightButton) {
+                root.listView.contextMenu.popup();
             } else if (mouse.modifiers & Qt.ShiftModifier) {
                 // Have to take a detour through c++ since selecting large sets
                 // in QML is extremely slow
-                (root.listView as FeedListGridView).selectionModel.select((root.listView as FeedListGridView).model.createSelection(modelIndex.row, (root.listView as FeedListGridView).selectionModel.currentIndex.row), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listView.selectionModel.select(root.listView.model.createSelection(modelIndex.row, root.listView.selectionModel.currentIndex.row), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
             } else if (mouse.modifiers & Qt.ControlModifier) {
-                (root.listView as FeedListGridView).selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
             } else if (mouse.button == Qt.LeftButton) {
-                (root.listView as FeedListGridView).currentIndex = root.index;
-                (root.listView as FeedListGridView).selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
+                root.listView.selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.Clear);
                 root.clicked();
             } else if (mouse.button == Qt.RightButton) {
                 // This item is right-clicked, but isn't selected
-                (root.listView as FeedListGridView).selectionForContextMenu = [modelIndex];
-                (root.listView as FeedListGridView).contextMenu.popup();
+                root.listView.selectionForContextMenu = [modelIndex];
+                root.listView.contextMenu.popup();
             }
         }
 
         onPressAndHold: {
-            var modelIndex = ((root.listView as FeedListGridView).model as FeedsProxyModel).index(root.index, 0);
-            (root.listView as FeedListGridView).selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
-        }
-
-        Connections {
-            target: (root.listView as FeedListGridView).selectionModel
-            function onSelectionChanged(): void {
-                root.updateIsSelected();
-            }
-        }
-
-        Connections {
-            target: (root.listView as FeedListGridView).model as FeedsProxyModel
-            function onLayoutAboutToBeChanged(): void {
-                if (root.GridView.view.currentItem === root) {
-                    root.isCurrentItem = true;
-                    root.currentItemUrl = root.url;
-                } else {
-                    root.isCurrentItem = false;
-                    root.currentItemUrl = "";
-                }
-            }
-            function onLayoutChanged(): void {
-                root.updateIsSelected();
-                if (root.isCurrentItem) {
-                    // yet another hack because "index" is still giving the old
-                    // value here; so we have to manually find the new index.
-                    const mymodel = ((root.listView as FeedListGridView).model as FeedsProxyModel);
-                    for (let i = 0; i < mymodel.rowCount(); i++) {
-                        if (mymodel.data(mymodel.index(i, 0), FeedsModel.UrlRole) == root.currentItemUrl) {
-                            (root.listView as FeedListGridView).currentIndex = i;
-                        }
-                    }
-                }
-            }
+            var modelIndex = (root.listView.model as FeedsProxyModel).index(root.index, 0);
+            root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
         }
 
         ImageWithFallback {

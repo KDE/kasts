@@ -51,24 +51,32 @@ AddonDelegates.RoundedItemDelegate {
     required property int size
     required property int downloadSize
 
+    required property GenericEntryListView listViewObject
+
     readonly property bool enableActions: entryuid > 0
     readonly property Main mainWindow: root.Controls.ApplicationWindow.window as Main
+    readonly property bool selected: {
+        // using these parameters in this function to have the selection updated
+        // when they change; i.e. create a binding
+        void entryuid; // needed when layout changes
+        void listViewObject.selectionModel.selection; // needed when the selection changes
+        void index; // needed when the delegate moves
+        return listViewObject.selectionModel.rowIntersectsSelection(root.index);
+    }
+
+    readonly property bool showRemoveFromQueueButton: enableActions && !hasEnclosure && queueStatus
+    readonly property bool showDownloadButton: enableActions && hasEnclosure && (!downloadFilterActive || enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded) && (enclosureStatus === DataTypes.EnclosureStatus.Downloadable || enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded) && (!NetworkConnectionManager.streamingAllowed || !SettingsManager.prioritizeStreaming || downloadFilterActive) && !(AudioManager.entryuid === entryuid && AudioManager.playbackState === KMediaSession.PlayingState)
+    readonly property bool showCancelDownloadButton: enableActions && hasEnclosure && (enclosureStatus === DataTypes.EnclosureStatus.Downloading || enclosureStatus == DataTypes.EnclosureStatus.Queued)
+    readonly property bool showDeleteDownloadButton: enableActions && downloadFilterActive && hasEnclosure && (enclosureStatus === DataTypes.EnclosureStatus.Downloaded || enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded)
+    readonly property bool showAddToQueueButton: enableActions && !downloadFilterActive && !queueStatus && hasEnclosure && enclosureStatus === DataTypes.EnclosureStatus.Downloaded
+    readonly property bool showPlayButton: enableActions && !downloadFilterActive && queueStatus && hasEnclosure && (enclosureStatus === DataTypes.EnclosureStatus.Downloaded) && (AudioManager.entryuid !== entryuid || AudioManager.playbackState !== KMediaSession.PlayingState)
+    readonly property bool showStreamingPlayButton: enableActions && !downloadFilterActive && hasEnclosure && (enclosureStatus !== DataTypes.EnclosureStatus.Downloaded && enclosureStatus !== DataTypes.EnclosureStatus.Downloading && enclosureStatus !== DataTypes.EnclosureStatus.Queued && NetworkConnectionManager.streamingAllowed && SettingsManager.prioritizeStreaming) && (AudioManager.entryuid !== entryuid || AudioManager.playbackState !== KMediaSession.PlayingState)
+    readonly property bool showPauseButton: enableActions && !downloadFilterActive && queueStatus && hasEnclosure && (AudioManager.entryuid === entryuid && AudioManager.playbackState === KMediaSession.PlayingState)
 
     property bool isQueue: false
     property bool downloadFilterActive: ListView.view && ListView.view.model && ListView.view.model.filterType === AbstractEpisodeProxyModel.DownloadedFilter
     property bool showFeedImage: !SettingsManager.showEpisodeImage
     property bool showFeedTitle: SettingsManager.showPodcastTitle
-    property GenericEntryListView listViewObject: undefined
-    property bool selected: false
-
-    property bool showRemoveFromQueueButton: enableActions && !hasEnclosure && queueStatus
-    property bool showDownloadButton: enableActions && hasEnclosure && (!downloadFilterActive || enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded) && (enclosureStatus === DataTypes.EnclosureStatus.Downloadable || enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded) && (!NetworkConnectionManager.streamingAllowed || !SettingsManager.prioritizeStreaming || downloadFilterActive) && !(AudioManager.entryuid === entryuid && AudioManager.playbackState === KMediaSession.PlayingState)
-    property bool showCancelDownloadButton: enableActions && hasEnclosure && (enclosureStatus === DataTypes.EnclosureStatus.Downloading || enclosureStatus == DataTypes.EnclosureStatus.Queued)
-    property bool showDeleteDownloadButton: enableActions && downloadFilterActive && hasEnclosure && (enclosureStatus === DataTypes.EnclosureStatus.Downloaded || enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded)
-    property bool showAddToQueueButton: enableActions && !downloadFilterActive && !queueStatus && hasEnclosure && enclosureStatus === DataTypes.EnclosureStatus.Downloaded
-    property bool showPlayButton: enableActions && !downloadFilterActive && queueStatus && hasEnclosure && (enclosureStatus === DataTypes.EnclosureStatus.Downloaded) && (AudioManager.entryuid !== entryuid || AudioManager.playbackState !== KMediaSession.PlayingState)
-    property bool showStreamingPlayButton: enableActions && !downloadFilterActive && hasEnclosure && (enclosureStatus !== DataTypes.EnclosureStatus.Downloaded && enclosureStatus !== DataTypes.EnclosureStatus.Downloading && enclosureStatus !== DataTypes.EnclosureStatus.Queued && NetworkConnectionManager.streamingAllowed && SettingsManager.prioritizeStreaming) && (AudioManager.entryuid !== entryuid || AudioManager.playbackState !== KMediaSession.PlayingState)
-    property bool showPauseButton: enableActions && !downloadFilterActive && queueStatus && hasEnclosure && (AudioManager.entryuid === entryuid && AudioManager.playbackState === KMediaSession.PlayingState)
 
     component IconOnlyButton: Controls.ToolButton {
         display: Controls.ToolButton.IconOnly
@@ -99,22 +107,6 @@ AddonDelegates.RoundedItemDelegate {
 
     Keys.onReturnPressed: {
         delegateTapped();
-    }
-
-    // We need to update the "selected" status:
-    // - if the selected indexes changes
-    // - if our delegate moves
-    // - if the model moves and the delegate stays in the same place
-    function updateIsSelected(): void {
-        selected = listViewObject.selectionModel.rowIntersectsSelection(root.index);
-    }
-
-    onIndexChanged: {
-        updateIsSelected();
-    }
-
-    Component.onCompleted: {
-        updateIsSelected();
     }
 
     function openEntryPage(): void {
@@ -207,7 +199,7 @@ AddonDelegates.RoundedItemDelegate {
                 (item as AddonComponents.ConvergentContextMenu).popup();
             } else if (button == Qt.LeftButton || button == Qt.NoButton) {
                 root.listViewObject.currentIndex = root.index;
-                root.listViewObject.selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listViewObject.selectionModel.setCurrentIndex(modelIndex, ItemSelectionModel.Clear);
                 root.delegateTapped();
             }
         }
@@ -219,20 +211,6 @@ AddonDelegates.RoundedItemDelegate {
     }
 
     contentItem: RowLayout {
-        Connections {
-            target: root.listViewObject.selectionModel
-            function onSelectionChanged(): void {
-                root.updateIsSelected();
-            }
-        }
-
-        Connections {
-            target: root.listViewObject.model
-            function onLayoutChanged(): void {
-                root.updateIsSelected();
-            }
-        }
-
         Loader {
             sourceComponent: dragHandleComponent
             active: root.isQueue
