@@ -12,6 +12,7 @@ import QtQuick.Controls as Controls
 import QtQml.Models
 
 import org.kde.kirigami as Kirigami
+import org.kde.kirigamiaddons.components as Addons
 import org.kde.ki18n
 
 import org.kde.kasts
@@ -167,18 +168,13 @@ GridView {
         text: KI18n.i18ncp("@action:intoolbar", "Remove Podcast", "Remove Podcasts", root.selectionModel.selectedIndexes.length)
         visible: root.selectionModel.hasSelection
         onTriggered: {
-            // First get an array of pointers to the feeds to be deleted
-            // because the selected QModelIndexes will no longer be valid
-            // after we start deleting feeds.
             var feeds = [];
+            const mainWindow = (root.Controls.ApplicationWindow.window as Main);
             for (let i in root.selectionModel.selectedIndexes) {
                 feeds[i] = root.model.data(root.selectionModel.selectedIndexes[i], FeedsModel.FeeduidRole);
-            }
-            var appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
-            for (let i in feeds) {
-                if ((root.Controls.ApplicationWindow.window as Main).lastFeeduid === feeds[i]) {
-                    while (appPageStack.depth > 1) {
-                        appPageStack.pop();
+                if (mainWindow.lastFeeduid === feeds[i]) {
+                    while (mainWindow.pageStack.depth > 1) {
+                        mainWindow.pageStack.pop();
                     }
                 }
             }
@@ -200,20 +196,12 @@ GridView {
         }
     }
 
-    property list<Kirigami.Action> contextualActionList: [feedDetailsAction, deleteFeedAction, selectAllAction, selectNoneAction]
+    readonly property list<Kirigami.Action> contextualActionList: [feedDetailsAction, deleteFeedAction, selectAllAction, selectNoneAction]
 
-    property Controls.Menu contextMenu: Controls.Menu {
+    readonly property Component contextMenu: Component {
         id: contextMenu
-
-        Controls.MenuItem {
-            action: root.feedDetailsAction
-            visible: (root.selectionModel.selectedIndexes.length == 1)
-            height: visible ? implicitHeight : 0 // workaround for qqc2-breeze-style
-        }
-        Controls.MenuItem {
-            action: root.deleteFeedAction
-            visible: true
-            height: visible ? implicitHeight : 0 // workaround for qqc2-breeze-style
+        Addons.ConvergentContextMenu {
+            actions: [root.feedDetailsAction, root.deleteFeedAction]
         }
     }
 }
