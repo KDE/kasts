@@ -10,6 +10,7 @@ import QtQuick.Controls as Controls
 import QtQml.Models
 
 import org.kde.kirigami as Kirigami
+import org.kde.kirigamiaddons.components as AddonComponents
 import org.kde.ki18n
 
 import org.kde.kasts
@@ -56,6 +57,12 @@ Controls.ItemDelegate {
     highlighted: selected
     implicitWidth: root.cardSize + 2 * root.cardMargin
     implicitHeight: root.cardSize + 2 * root.cardMargin
+
+    onClicked: openPodcast()
+
+    Controls.ToolTip.visible: hovered
+    Controls.ToolTip.text: name
+    Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
 
     Accessible.role: Accessible.Button
     Accessible.name: name
@@ -122,7 +129,8 @@ Controls.ItemDelegate {
             const modelIndex = root.listView.model.index(root.index, 0);
 
             if (root.listView.selectionModel.isSelected(modelIndex) && mouse.button == Qt.RightButton) {
-                root.listView.contextMenu.popup();
+                const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
+                (item as AddonComponents.ConvergentContextMenu).popup();
             } else if (mouse.modifiers & Qt.ShiftModifier) {
                 // Have to take a detour through c++ since selecting large sets
                 // in QML is extremely slow
@@ -142,7 +150,8 @@ Controls.ItemDelegate {
                 // This item is right-clicked, but isn't selected
                 root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
                 root.listView.currentIndex = root.index;
-                root.listView.contextMenu.popup();
+                const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
+                (item as AddonComponents.ConvergentContextMenu).popup();
             }
         }
 
@@ -199,47 +208,13 @@ Controls.ItemDelegate {
             flat: true
             icon.name: "overflow-menu"
             icon.color: "white"
-            onClicked: actionOverlay.open()
-        }
-    }
-
-    onClicked: openPodcast()
-
-    Controls.ToolTip.visible: hovered
-    Controls.ToolTip.text: name
-    Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
-
-    Kirigami.MenuDialog {
-        id: actionOverlay
-        // parent: applicationWindow().overlay
-        showCloseButton: true
-
-        title: root.name
-
-        actions: [
-            Kirigami.Action {
-                onTriggered: {
-                    var appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
-                    while (appPageStack.depth > 1)
-                        appPageStack.pop();
-                    appPageStack.push(Qt.createComponent("org.kde.kasts", "FeedDetailsPage"), {
-                        feed: DataManager.getFeed(root.feeduid)
-                    });
-                }
-                icon.name: "documentinfo"
-                text: KI18n.i18n("Podcast Details")
-            },
-            Kirigami.Action {
-                onTriggered: {
-                    var appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
-                    if (root.feeduid === (root.Controls.ApplicationWindow.window as Main).lastFeeduid)
-                        while (appPageStack.depth > 1)
-                            appPageStack.pop();
-                    DataManager.removeFeeds([root.feeduid]);
-                }
-                icon.name: "delete"
-                text: KI18n.i18n("Remove Podcast")
+            onClicked: {
+                const modelIndex = root.listView.model.index(root.index, 0);
+                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
+                const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
+                (item as AddonComponents.ConvergentContextMenu).popup();
             }
-        ]
+        }
     }
 }
