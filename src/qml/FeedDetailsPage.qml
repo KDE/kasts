@@ -82,17 +82,37 @@ Kirigami.ScrollablePage {
         }
     }
 
-    header: Loader {
-        anchors.right: parent.right
-        anchors.left: parent.left
+    header: ColumnLayout {
+        spacing: 0
 
-        active: searchActionButton.checked
-        visible: active
+        Loader {
+            Layout.fillWidth: true
 
-        sourceComponent: SearchBar {
-            proxyModel: root.entriesModel
-            parentKey: searchActionButton
-            placeholderText: KI18n.i18nc("@label:textbox Placeholder text for episode search field", "Search episodes…")
+            active: searchActionButton.checked
+            visible: active
+
+            sourceComponent: SearchBar {
+                proxyModel: root.entriesModel
+                parentKey: searchActionButton
+                placeholderText: KI18n.i18nc("@label:textbox Placeholder text for episode search field", "Search episodes…")
+            }
+        }
+
+        Kirigami.InlineMessage {
+            Layout.fillWidth: true
+
+            position: Kirigami.InlineMessage.Header
+            type: Kirigami.MessageType.Positive
+            visible: entryList.selectionMode === true
+            text: KI18n.i18nc("@info:status", "Selection Mode: Click on items to select or deselect them.")
+
+            actions: [
+                Kirigami.Action {
+                    icon.name: "dialog-close"
+                    text: KI18n.i18nc("@action:button to exit selection mode", "Exit")
+                    onTriggered: entryList.selectionMode = false
+                }
+            ]
         }
     }
 

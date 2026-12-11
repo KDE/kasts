@@ -27,6 +27,7 @@ ListView {
         model: root.model
     }
 
+    property bool selectionMode: false
     property bool ongoingSelection: false // to keep track of an ongoing shift-selection
     property int ongoingSelectionStartIndex: -1
     currentIndex: -1
@@ -39,8 +40,6 @@ ListView {
             ongoingSelectionStartIndex = currentIndex;
         }
     }
-
-    topMargin: Math.round(Kirigami.Units.smallSpacing / 2)
 
     // Section headers; currently only shown when filtering for downloads
     section {
@@ -65,7 +64,12 @@ ListView {
         }
         switch (event.key) {
         case Qt.Key_Escape:
-            root.selectionModel.clearSelection();
+            if (root.selectionMode) {
+                root.selectionMode = false;
+                event.accepted = true;
+            } else {
+                root.selectionModel.clearSelection();
+            }
             return;
         case Qt.Key_Up:
             selectRelative(-1, event.modifiers == Qt.ShiftModifier);
@@ -130,7 +134,9 @@ ListView {
         if (append) {
             root.selectionModel.addToSelection(nextRow, root.ongoingSelectionStartIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
         } else {
-            root.selectionModel.select(root.model.index(nextRow, 0), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+            if (!root.selectionMode) {
+                root.selectionModel.select(root.model.index(nextRow, 0), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+            }
         }
     }
 
@@ -394,12 +400,22 @@ ListView {
         }
     }
 
-    readonly property list<Kirigami.Action> defaultActionList: [sortAction, filterAction, addToQueueAction, removeFromQueueAction, markPlayedAction, markNotPlayedAction, markNewAction, markNotNewAction, markFavoriteAction, markNotFavoriteAction, downloadEnclosureAction, cancelDownloadAction, deleteEnclosureAction, streamAction, selectAllAction, selectNoneAction]
+    property Kirigami.Action selectModeAction: Kirigami.Action {
+        icon.name: "edit-select"
+        text: KI18n.i18nc("@action:intoolbar", "Enter Selection Mode")
+        displayHint: Kirigami.DisplayHint.AlwaysHide
+        visible: root.enableActions && !root.selectionMode
+        onTriggered: {
+            root.selectionMode = true;
+        }
+    }
+
+    readonly property list<Kirigami.Action> defaultActionList: [sortAction, filterAction, addToQueueAction, removeFromQueueAction, markPlayedAction, markNotPlayedAction, markNewAction, markNotNewAction, markFavoriteAction, markNotFavoriteAction, downloadEnclosureAction, cancelDownloadAction, deleteEnclosureAction, streamAction, selectAllAction, selectNoneAction, selectModeAction]
 
     readonly property Component contextMenu: Component {
         id: contextMenu
         Addons.ConvergentContextMenu {
-            actions: [root.addToQueueAction, root.removeFromQueueAction, root.markPlayedAction, root.markNotPlayedAction, root.markNewAction, root.markNotNewAction, root.markFavoriteAction, root.markNotFavoriteAction, root.downloadEnclosureAction, root.cancelDownloadAction, root.deleteEnclosureAction, root.streamAction]
+            actions: [root.addToQueueAction, root.removeFromQueueAction, root.markPlayedAction, root.markNotPlayedAction, root.markNewAction, root.markNotNewAction, root.markFavoriteAction, root.markNotFavoriteAction, root.downloadEnclosureAction, root.cancelDownloadAction, root.deleteEnclosureAction, root.streamAction, root.selectModeAction]
         }
     }
 }
