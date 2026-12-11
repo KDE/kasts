@@ -116,48 +116,72 @@ Controls.ItemDelegate {
         }
     }
 
-    contentItem: MouseArea {
-        id: mouseArea
+    contentItem: FocusScope {
+        id: mainContent
         anchors.fill: parent
         anchors.margins: root.cardMargin + root.borderWidth
         implicitWidth: root.cardSize - 2 * root.borderWidth
         implicitHeight: root.cardSize - 2 * root.borderWidth
 
-        acceptedButtons: Qt.LeftButton | Qt.RightButton
-        onClicked: mouse => {
-            // Keep track of (currently) selected items
-            const modelIndex = root.listView.model.index(root.index, 0);
+        TapHandler {
+            id: shiftHandler
 
-            if (root.listView.selectionModel.isSelected(modelIndex) && mouse.button == Qt.RightButton) {
-                const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
-                (item as AddonComponents.ConvergentContextMenu).popup();
-            } else if (mouse.modifiers & Qt.ShiftModifier) {
-                // Have to take a detour through c++ since selecting large sets
-                // in QML is extremely slow
+            acceptedModifiers: Qt.ShiftModifier
+
+            onTapped: eventPoint => {
+                const modelIndex = root.listView.model.index(root.index, 0);
+
                 root.listView.ongoingSelection = true;
                 root.listView.selectionModel.select(root.listView.model.createSelection(modelIndex.row, root.listView.selectionModel.currentIndex.row), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
                 root.listView.currentIndex = root.index;
                 root.listView.ongoingSelection = false;
-            } else if (mouse.modifiers & Qt.ControlModifier) {
-                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
-                root.listView.currentIndex = root.index;
-            } else if (mouse.button == Qt.LeftButton) {
-                root.listView.currentIndex = root.index;
-                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
-                root.listView.currentIndex = root.index;
-                root.clicked();
-            } else if (mouse.button == Qt.RightButton) {
-                // This item is right-clicked, but isn't selected
-                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
-                root.listView.currentIndex = root.index;
-                const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
-                (item as AddonComponents.ConvergentContextMenu).popup();
             }
         }
 
-        onPressAndHold: {
-            var modelIndex = (root.listView.model as FeedsProxyModel).index(root.index, 0);
-            root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+        TapHandler {
+            id: controlHandler
+
+            acceptedModifiers: Qt.ControlModifier
+
+            onTapped: eventPoint => {
+                const modelIndex = root.listView.model.index(root.index, 0);
+
+                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                root.listView.currentIndex = root.index;
+            }
+        }
+
+        TapHandler {
+            id: tapHandler
+
+            acceptedModifiers: Qt.NoModifier
+            acceptedButtons: Qt.LeftButton | Qt.RightButton
+            exclusiveSignals: Kirigami.Settings.isMobile ? (TapHandler.SingleTap | TapHandler.DoubleTap) : TapHandler.NotExclusive
+
+            onSingleTapped: (eventPoint, button) => {
+                // Keep track of (currently) selected items
+                const modelIndex = root.listView.model.index(root.index, 0);
+
+                if (root.listView.selectionModel.isSelected(modelIndex) && button == Qt.RightButton) {
+                    const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
+                    (item as AddonComponents.ConvergentContextMenu).popup();
+                } else if (button == Qt.RightButton) {
+                    // This item is right-clicked, but isn't selected
+                    root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                    root.listView.currentIndex = root.index;
+                    const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
+                    (item as AddonComponents.ConvergentContextMenu).popup();
+                } else if (button == Qt.LeftButton || button == Qt.NoButton) {
+                    root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                    root.listView.currentIndex = root.index;
+                    root.clicked();
+                }
+            }
+
+            onLongPressed: {
+                var modelIndex = (root.listView.model as FeedsProxyModel).index(root.index, 0);
+                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+            }
         }
 
         ImageWithFallback {
@@ -214,6 +238,51 @@ Controls.ItemDelegate {
                 root.listView.currentIndex = root.index;
                 const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
                 (item as AddonComponents.ConvergentContextMenu).popup();
+            }
+        }
+
+        // Make it possible to select this item by single-tapping the image
+
+        Rectangle {
+            visible: hoverHandler.hovered
+            anchors.fill: parent
+            color: "black"
+            opacity: 0.4
+            radius: img.absoluteRadius
+        }
+
+        Rectangle {
+            anchors.fill: selectIcon
+            visible: selectIcon.visible
+            color: Kirigami.Theme.backgroundColor
+            radius: actionsRectangle.radius
+        }
+
+        Kirigami.Icon {
+            id: selectIcon
+            anchors.left: img.left
+            anchors.top: img.top
+            anchors.margins: 0
+            visible: root.hovered
+            source: root.selected ? "emblem-remove" : "emblem-added"
+            enabled: hoverHandler.hovered
+            width: actionsRectangle.width
+            height: width
+
+            HoverHandler {
+                id: hoverHandler
+            }
+
+            TapHandler {
+                acceptedModifiers: Qt.NoModifier
+                // grab exclusive hold of the tap if it's within the image
+                gesturePolicy: TapHandler.WithinBounds
+
+                onTapped: eventPoint => {
+                    const modelIndex = root.listView.model.index(root.index, 0);
+                    root.listView.currentIndex = root.index;
+                    root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                }
             }
         }
     }
