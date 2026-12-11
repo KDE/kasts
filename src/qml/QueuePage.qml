@@ -7,6 +7,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick.Layouts
 import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
@@ -50,32 +51,52 @@ Kirigami.ScrollablePage {
 
     actions: pageActions
 
-    header: Controls.Control {
-        anchors.right: parent.right
-        anchors.left: parent.left
+    header: ColumnLayout {
+        spacing: 0
 
-        padding: Kirigami.Units.largeSpacing
+        Controls.Control {
+            Layout.fillWidth: true
 
-        Kirigami.Theme.colorSet: Kirigami.Theme.Window
-        Kirigami.Theme.inherit: false
+            padding: Kirigami.Units.largeSpacing
 
-        background: Rectangle {
-            color: Kirigami.Theme.backgroundColor
+            Kirigami.Theme.colorSet: Kirigami.Theme.Window
+            Kirigami.Theme.inherit: false
 
-            Kirigami.Separator {
-                anchors {
-                    left: parent.left
-                    bottom: parent.bottom
-                    right: parent.right
+            background: Rectangle {
+                color: Kirigami.Theme.backgroundColor
+
+                Kirigami.Separator {
+                    anchors {
+                        left: parent.left
+                        bottom: parent.bottom
+                        right: parent.right
+                    }
                 }
+            }
+
+            contentItem: Controls.Label {
+                anchors.fill: parent
+                horizontalAlignment: Text.AlignHCenter
+                verticalAlignment: Text.AlignVCenter
+                text: KI18n.i18ncp("@info:progress", "1 Episode", "%1 Episodes", QueueModel.rowCount()) + "  ·  " + KI18n.i18nc("@info:progress", "Time Left") + ": " + Format.formatDuration(QueueModel.timeLeft, FormatTypes.HideSeconds | FormatTypes.InitialDuration)
             }
         }
 
-        contentItem: Controls.Label {
-            anchors.fill: parent
-            horizontalAlignment: Text.AlignHCenter
-            verticalAlignment: Text.AlignVCenter
-            text: KI18n.i18ncp("@info:progress", "1 Episode", "%1 Episodes", QueueModel.rowCount()) + "  ·  " + KI18n.i18nc("@info:progress", "Time Left") + ": " + Format.formatDuration(QueueModel.timeLeft, FormatTypes.HideSeconds | FormatTypes.InitialDuration)
+        Kirigami.InlineMessage {
+            Layout.fillWidth: true
+
+            position: Kirigami.InlineMessage.Header
+            type: Kirigami.MessageType.Positive
+            visible: queueList.selectionMode === true
+            text: KI18n.i18nc("@info:status", "Selection Mode: Click on items to select or deselect them.")
+
+            actions: [
+                Kirigami.Action {
+                    icon.name: "dialog-close"
+                    text: KI18n.i18nc("@action:button to exit selection mode", "Exit")
+                    onTriggered: queueList.selectionMode = false
+                }
+            ]
         }
     }
 

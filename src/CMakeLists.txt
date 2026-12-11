@@ -413,6 +413,7 @@ if(ANDROID)
         process-stop
         edit-delete-remove
         edit-clear-all
+        edit-select
         edit-select-all
         edit-select-none
         edit-copy
@@ -439,6 +440,7 @@ if(ANDROID)
         preferences-desktop-theme-global
         dialog-ok
         dialog-cancel
+        dialog-close
         computer
         computer-laptop
         network-server-database

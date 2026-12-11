@@ -130,25 +130,32 @@ AddonDelegates.RoundedItemDelegate {
     }
 
     function delegateTapped(): void {
-        // only mark pure rss feeds as read + not new;
-        // podcasts should only be marked read once they have been listened to, and only
-        // marked as non-new once they've been downloaded
-        if (enableActions && !hasEnclosure) {
-            DataManager.bulkMarkRead(true, [entryuid]);
-            DataManager.bulkMarkNew(false, [entryuid]);
-        }
-        if (enableActions && (isQueue || downloadFilterActive)) {
-            const pageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
-            if (pageStack.get(0)?.lastEntry > -1) {
-                pageStack.get(0).lastEntry = entryuid;
+        const modelIndex = root.listViewObject.model.index(root.index, 0);
+        const flags = (root.listViewObject.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
+        root.listViewObject.selectionModel.select(modelIndex, flags);
+        root.listViewObject.currentIndex = root.index;
+
+        if (!root.listViewObject.selectionMode) {
+            // only mark pure rss feeds as read + not new;
+            // podcasts should only be marked read once they have been listened to, and only
+            // marked as non-new once they've been downloaded
+            if (enableActions && !hasEnclosure) {
+                DataManager.bulkMarkRead(true, [entryuid]);
+                DataManager.bulkMarkNew(false, [entryuid]);
             }
-        }
+            if (enableActions && (isQueue || downloadFilterActive)) {
+                const pageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
+                if (pageStack.get(0)?.lastEntry > -1) {
+                    pageStack.get(0).lastEntry = entryuid;
+                }
+            }
 
-        if (mainWindow.pageStack.depth > ((mainWindow.currentPage === "FeedListPage" || mainWindow.currentPage === "DiscoverPage") ? 2 : 1)) {
-            mainWindow.pageStack.pop();
-        }
+            if (mainWindow.pageStack.depth > ((mainWindow.currentPage === "FeedListPage" || mainWindow.currentPage === "DiscoverPage") ? 2 : 1)) {
+                mainWindow.pageStack.pop();
+            }
 
-        openEntryPage();
+            openEntryPage();
+        }
     }
 
     TapHandler {
@@ -188,19 +195,18 @@ AddonDelegates.RoundedItemDelegate {
 
             // Keep track of (currently) selected items
             const modelIndex = root.listViewObject.model.index(root.index, 0);
+            const flags = (root.listViewObject.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
 
             if (root.listViewObject.selectionModel.isSelected(modelIndex) && button == Qt.RightButton && root.enableActions) {
                 const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
                 (item as AddonComponents.ConvergentContextMenu).popup();
             } else if (button == Qt.RightButton && root.enableActions) {
                 // This item is right-clicked, but isn't selected, select it now
-                root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                root.listViewObject.selectionModel.select(modelIndex, flags);
                 root.listViewObject.currentIndex = root.index;
                 const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
                 (item as AddonComponents.ConvergentContextMenu).popup();
             } else if (button == Qt.LeftButton || button == Qt.NoButton) {
-                root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
-                root.listViewObject.currentIndex = root.index;
                 root.delegateTapped();
             }
         }
@@ -209,17 +215,15 @@ AddonDelegates.RoundedItemDelegate {
             if (root.enableActions) {
                 // Keep track of (currently) selected items
                 const modelIndex = root.listViewObject.model.index(root.index, 0);
+                const flags = (root.listViewObject.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
 
-                if (root.listViewObject.selectionModel.isSelected(modelIndex)) {
-                    const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
-                    (item as AddonComponents.ConvergentContextMenu).popup();
-                } else {
+                if (!root.listViewObject.selectionModel.isSelected(modelIndex)) {
                     // This item is right-clicked, but isn't selected
                     root.listViewObject.currentIndex = root.index;
-                    root.listViewObject.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
-                    const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
-                    (item as AddonComponents.ConvergentContextMenu).popup();
+                    root.listViewObject.selectionModel.select(modelIndex, flags);
                 }
+                const item = root.listViewObject.contextMenu.createObject(root.Controls.Overlay.overlay);
+                (item as AddonComponents.ConvergentContextMenu).popup();
             }
         }
     }
@@ -296,7 +300,7 @@ AddonDelegates.RoundedItemDelegate {
                     anchors.left: parent.left
                     anchors.top: parent.top
                     source: root.selected ? "emblem-remove" : "emblem-added"
-                    enabled: hoverHandler.hovered
+                    enabled: hoverHandler.hovered || root.listViewObject.selectionMode
                     width: Kirigami.Units.gridUnit
                     height: width
                 }

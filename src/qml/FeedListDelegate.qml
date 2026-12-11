@@ -52,13 +52,21 @@ Controls.ItemDelegate {
         void index; // needed when the delegate moves
         return listView.selectionModel.rowIntersectsSelection(index);
     }
-    readonly property color activeBackgroundColor: Qt.lighter(Kirigami.Theme.highlightColor, 1.3)
 
     highlighted: selected
     implicitWidth: root.cardSize + 2 * root.cardMargin
     implicitHeight: root.cardSize + 2 * root.cardMargin
 
-    onClicked: openPodcast()
+    onClicked: {
+        const modelIndex = root.listView.model.index(root.index, 0);
+        const flags = (root.listView.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
+        root.listView.selectionModel.select(modelIndex, flags);
+        root.listView.currentIndex = root.index;
+
+        if (!root.listView.selectionMode) {
+            openPodcast();
+        }
+    }
 
     Controls.ToolTip.visible: hovered
     Controls.ToolTip.text: name
@@ -84,19 +92,25 @@ Controls.ItemDelegate {
     background: Rectangle {
         // Background for highlighted / hovered / active items
         anchors.fill: parent
+        color: "transparent"
 
         Rectangle {
             id: background
             anchors.fill: parent
-            color: root.checked || root.highlighted ? root.activeBackgroundColor : Kirigami.Theme.backgroundColor
+            anchors.margins: Kirigami.Units.smallSpacing * 0.5
+            radius: Kirigami.Units.smallSpacing
+            readonly property bool isCurrent: root.listView.currentIndex === root.index
+            color: root.highlighted ? Kirigami.ColorUtils.tintWithAlpha(Kirigami.Theme.backgroundColor, Kirigami.Theme.highlightColor, isCurrent ? 0.7 : 0.5) : isCurrent ? Kirigami.Theme.activeBackgroundColor : Kirigami.Theme.backgroundColor
+            border.color: root.listView.currentIndex === root.index ? Kirigami.Theme.highlightColor : color
+            border.width: root.borderWidth
 
             Rectangle {
-                id: internal
-                property bool indicateActiveFocus: root.pressed || Kirigami.Settings.tabletMode || root.activeFocus || (root.ListView.view ? root.ListView.view.activeFocus : false)
+                id: hoverBackground
                 anchors.fill: parent
+                radius: Kirigami.Units.smallSpacing
                 visible: !Kirigami.Settings.tabletMode && root.hoverEnabled
-                color: root.hovered && !indicateActiveFocus ? Kirigami.ColorUtils.tintWithAlpha(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, 0.30) : root.activeBackgroundColor
-                opacity: (root.hovered || root.highlighted || root.activeFocus) && !root.pressed ? 0.5 : 0
+                color: Kirigami.ColorUtils.tintWithAlpha(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, 0.30)
+                opacity: (root.hovered) ? 0.5 : 0
             }
         }
 
@@ -109,7 +123,7 @@ Controls.ItemDelegate {
 
             shadow.size: root.cardMargin
             shadow.color: Qt.rgba(0.0, 0.0, 0.0, 0.25)
-            shadow.yOffset: root.borderWidth * 2
+            shadow.yOffset: root.borderWidth * 3
 
             border.width: root.borderWidth
             border.color: Qt.tint(Kirigami.Theme.textColor, Qt.rgba(color.r, color.g, color.b, 0.6))
@@ -161,26 +175,33 @@ Controls.ItemDelegate {
             onSingleTapped: (eventPoint, button) => {
                 // Keep track of (currently) selected items
                 const modelIndex = root.listView.model.index(root.index, 0);
+                const flags = (root.listView.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
 
                 if (root.listView.selectionModel.isSelected(modelIndex) && button == Qt.RightButton) {
                     const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
                     (item as AddonComponents.ConvergentContextMenu).popup();
                 } else if (button == Qt.RightButton) {
                     // This item is right-clicked, but isn't selected
-                    root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
+                    root.listView.selectionModel.select(modelIndex, flags);
                     root.listView.currentIndex = root.index;
                     const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
                     (item as AddonComponents.ConvergentContextMenu).popup();
                 } else if (button == Qt.LeftButton || button == Qt.NoButton) {
-                    root.listView.selectionModel.select(modelIndex, ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
-                    root.listView.currentIndex = root.index;
                     root.clicked();
                 }
             }
 
             onLongPressed: {
-                var modelIndex = (root.listView.model as FeedsProxyModel).index(root.index, 0);
-                root.listView.selectionModel.select(modelIndex, ItemSelectionModel.Toggle | ItemSelectionModel.Rows);
+                const modelIndex = root.listView.model.index(root.index, 0);
+                const flags = (root.listView.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
+
+                if (!root.listView.selectionModel.isSelected(modelIndex)) {
+                    // This item is right-clicked, but isn't selected
+                    root.listView.selectionModel.select(modelIndex, flags);
+                    root.listView.currentIndex = root.index;
+                }
+                const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
+                (item as AddonComponents.ConvergentContextMenu).popup();
             }
         }
 
@@ -201,7 +222,7 @@ Controls.ItemDelegate {
             anchors.right: img.right
             width: Math.max(actionsButton.width, countLabel.width)
             height: actionsButton.height
-            color: root.activeBackgroundColor
+            color: Qt.lighter(Kirigami.Theme.highlightColor, 1.3)
             radius: Kirigami.Units.smallSpacing - 2 * root.borderWidth
         }
 
@@ -265,7 +286,7 @@ Controls.ItemDelegate {
             anchors.margins: 0
             visible: root.hovered
             source: root.selected ? "emblem-remove" : "emblem-added"
-            enabled: hoverHandler.hovered
+            enabled: hoverHandler.hovered || root.listView.selectionMode
             width: actionsRectangle.width
             height: width
 

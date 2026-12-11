@@ -22,7 +22,7 @@ GridView {
     clip: true
 
     property int minimumCardSize: Kirigami.Units.gridUnit * 8
-    property int cardMargin: Kirigami.Units.largeSpacing
+    property int cardMargin: Kirigami.Units.largeSpacing * 1.5
     // In order to account for the scrollbar popping up and creating a
     // binding loop, we calculate the number of columns and card width based
     // on the total width of the page itself rather than the width left for
@@ -46,6 +46,7 @@ GridView {
         model: root.model
     }
 
+    property bool selectionMode: false
     property bool ongoingSelection: false // to keep track of an ongoing shift-selection
     property int ongoingSelectionStartIndex: -1
     currentIndex: -1
@@ -66,7 +67,12 @@ GridView {
         }
         switch (event.key) {
         case Qt.Key_Escape:
-            root.selectionModel.clearSelection();
+            if (root.selectionMode) {
+                root.selectionMode = false;
+                event.accepted = true;
+            } else {
+                root.selectionModel.clearSelection();
+            }
             return;
         case Qt.Key_Left:
             selectRelative(-1, event.modifiers == Qt.ShiftModifier);
@@ -132,12 +138,18 @@ GridView {
         // the currentIndex when arrow keys are used.  The update of
         // currentIndex only happens after this function has been called.
         root.ongoingSelection = append;
-        var nextRow = Math.min(Math.max((root.currentIndex) + delta, 0), root.count - 1);
+
+        var nextRow = root.currentIndex + delta;
+        if (nextRow < 0 || nextRow > count - 1) {
+            nextRow = root.currentIndex;
+        }
 
         if (append) {
             root.selectionModel.select(root.model.createSelection(nextRow, root.ongoingSelectionStartIndex), ItemSelectionModel.ClearAndSelect | ItemSelectionModel.Rows);
         } else {
-            root.selectionModel.select(root.model.index(nextRow, 0), ItemSelectionModel.ClearAndSelect);
+            if (!root.selectionMode) {
+                root.selectionModel.select(root.model.index(nextRow, 0), ItemSelectionModel.ClearAndSelect);
+            }
         }
     }
 
@@ -196,12 +208,22 @@ GridView {
         }
     }
 
-    readonly property list<Kirigami.Action> contextualActionList: [feedDetailsAction, deleteFeedAction, selectAllAction, selectNoneAction]
+    property Kirigami.Action selectModeAction: Kirigami.Action {
+        icon.name: "edit-select"
+        text: KI18n.i18nc("@action:intoolbar", "Enter Selection Mode")
+        displayHint: Kirigami.DisplayHint.AlwaysHide
+        visible: !root.selectionMode
+        onTriggered: {
+            root.selectionMode = true;
+        }
+    }
+
+    readonly property list<Kirigami.Action> contextualActionList: [feedDetailsAction, deleteFeedAction, selectAllAction, selectNoneAction, selectModeAction]
 
     readonly property Component contextMenu: Component {
         id: contextMenu
         Addons.ConvergentContextMenu {
-            actions: [root.feedDetailsAction, root.deleteFeedAction]
+            actions: [root.feedDetailsAction, root.deleteFeedAction, root.selectModeAction]
         }
     }
 }
