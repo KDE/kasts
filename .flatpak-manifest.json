@@ -86,19 +86,6 @@
             ]
         },
         {
-            "name": "kirigami-addons",
-            "buildsystem": "cmake-ninja",
-            "sources": [
-                {
-                    "type": "git",
-                    "url": "https://invent.kde.org/libraries/kirigami-addons.git"
-                }
-            ],
-            "config-opts": [
-                "-DBUILD_TESTING=OFF"
-            ]
-        },
-        {
             "name": "kasts",
             "buildsystem": "cmake-ninja",
             "post-install": [

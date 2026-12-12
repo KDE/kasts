@@ -82,7 +82,7 @@ qt_add_resources(kasts "icons"
         ../icons/kasts-tray-dark.svg
 )
 
-qt_add_qml_module(kasts URI org.kde.kasts
+ecm_add_qml_module(kasts URI org.kde.kasts
     QML_FILES
         qml/Main.qml
         qml/FeedListPage.qml
@@ -139,8 +139,9 @@ qt_add_qml_module(kasts URI org.kde.kasts
         org.kde.kmediasession
         QtCore
         QtQuick
-    IMPORTS
+        org.kde.kirigami
         org.kde.config
+        org.kde.ki18n
 )
 
 set(kasts_INCLUDEDIRS
@@ -345,6 +346,7 @@ target_link_libraries(kasts
         Qt::Xml
         Qt::Network
         KF6::Kirigami
+        KF6::KirigamiPlatform
         KF6::Syndication
         KF6::CoreAddons
         KF6::ConfigGui
