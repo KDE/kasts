@@ -28,4 +28,5 @@ Dependencies:
 
 Options:
   require-passing-tests-on: [ 'Linux', 'FreeBSD', 'Windows' ]
-  enable-lsan: True
+  run-qmllint: true
+  enable-lsan: true
