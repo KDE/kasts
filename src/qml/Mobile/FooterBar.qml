@@ -90,7 +90,7 @@ Flickable {
         toOpen.stop();
         toClose.stop();
     }
-    onFlickStarted: resetToBoundsOnFlick()
+    onFlickEnded: resetToBoundsOnFlick()
     onMovementEnded: resetToBoundsOnFlick()
     onHeightChanged: resetToBoundsOnResize()
 
