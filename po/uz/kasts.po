@@ -1,0 +1,2586 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kasts\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"PO-Revision-Date: 2026-12-12 12:38+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: audiomanager.cpp:500
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "Streaming on metered connection not allowed for episode: %1"
+msgstr "Tariflangan ulanişda epizodni strim qilişga ruxsat berilmagan: %1"
+
+#: audiomanager.cpp:509
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "No network connection while attempting to stream episode: %1"
+msgstr "Epizodni strim qilişga urinişda tarmoq ulanişi yöq: %1"
+
+#: audiomanager.cpp:668
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "Invalid Media for episode: %1"
+msgstr "Epizod uçun yaroqsiz media: %1"
+
+#: database.cpp:941 utils/updatefeedjob.cpp:1134
+#, kde-format
+msgctxt ""
+"Database error message combining the error description (%1) and the DB query "
+"string (%2)"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: fetcher.cpp:227
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Error downloading media: %1"
+msgstr "Mediani yuklab olişda xatolik: %1"
+
+#: kmediasession/example-app/qml/Main.qml:20
+#, kde-format
+msgid "Example KMediaSession Player"
+msgstr "Namuna KMediaSession pleyeri"
+
+#: kmediasession/example-app/qml/Main.qml:74
+#, kde-format
+msgid "Select File…"
+msgstr "Faylni tanlaş…"
+
+#: kmediasession/example-app/qml/Main.qml:80
+#, kde-format
+msgid "Select Media File"
+msgstr "Media faylini tanlaş"
+
+#: kmediasession/example-app/qml/Main.qml:87
+#, kde-format
+msgid "OR"
+msgstr "YOKI"
+
+#: kmediasession/example-app/qml/Main.qml:95
+#, kde-format
+msgid "Open"
+msgstr "Oçiş"
+
+#: kmediasession/example-app/qml/Main.qml:103 qml/ChapterListDelegate.qml:47
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:446
+#, kde-format
+msgid "Play"
+msgstr "Ijro etiş"
+
+#: kmediasession/example-app/qml/Main.qml:111
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:469
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: kmediasession/example-app/qml/Main.qml:119 qml/SleepTimerDialog.qml:45
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: kmediasession/example-app/qml/Main.qml:149
+#, kde-format
+msgid "Mute"
+msgstr "Ovozni öçiriş"
+
+#: kmediasession/example-app/qml/Main.qml:187
+#, kde-format
+msgid "Title: %1"
+msgstr "Nomi: %1"
+
+#: kmediasession/example-app/qml/Main.qml:190
+#, kde-format
+msgid "Artist: %1"
+msgstr "Ijroçi: %1"
+
+#: kmediasession/example-app/qml/Main.qml:193
+#, kde-format
+msgid "Album: %1"
+msgstr "Albom: %1"
+
+#: kmediasession/example-app/qml/Main.qml:204
+#, kde-format
+msgid "Media status: %1"
+msgstr "Media holati: %1"
+
+#: kmediasession/example-app/qml/Main.qml:207
+#, kde-format
+msgid "Playback status: %1"
+msgstr "Ijro holati: %1"
+
+#: kmediasession/example-app/qml/Main.qml:210
+#, kde-format
+msgid "Error: %1"
+msgstr "Xato: %1"
+
+#: kmediasession/powermanagement/powermanagementinterface.cpp:188
+#: kmediasession/powermanagement/powermanagementinterface.cpp:214
+#, kde-format
+msgctxt "Explanation for sleep inhibit during media playback"
+msgid "Playing Media"
+msgstr "Media ijro etilmoqda"
+
+#: main.cpp:151
+#, kde-format
+msgid "Podcast Application"
+msgstr "Podkast ilovasi"
+
+#: main.cpp:153
+#, kde-format
+msgid "Adds a new podcast to subscriptions."
+msgstr "Obunalarga yangi podkast qöşadi."
+
+#: main.cpp:154
+#, kde-format
+msgid "Podcast URL"
+msgstr "Podkast URL manzili"
+
+#: main.cpp:159 qml/Main.qml:24
+#, kde-format
+msgid "Kasts"
+msgstr "Kasts"
+
+#: main.cpp:161
+#, kde-format
+msgid "Podcast Player"
+msgstr "Podkast pleyeri"
+
+#: main.cpp:163
+#, kde-format
+msgid "© 2020–2025 KDE Community"
+msgstr "© 2020–2025 KDE hamjamiyati"
+
+#: main.cpp:164
+#, kde-format
+msgid "Tobias Fella"
+msgstr "Tobias Fella"
+
+#: main.cpp:165
+#, kde-format
+msgid "Bart De Vries"
+msgstr "Bart De Vries"
+
+#: models/abstractepisodeproxymodel.cpp:178
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "No filter"
+msgstr "Filtr yöq"
+
+#: models/abstractepisodeproxymodel.cpp:180
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Played episodes"
+msgstr "Tinglangan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:182
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Unplayed episodes"
+msgstr "Tinglanmagan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:184
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes marked as \"New\""
+msgstr "«Yangi» deb belgilangan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:186
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes not marked as \"New\""
+msgstr "«Yangi» deb belgilanmagan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:188
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes marked as Favorite"
+msgstr "Sevimli deb belgilangan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:190
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes not marked as Favorite"
+msgstr "Sevimli deb belgilanmagan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:192
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Downloaded episodes"
+msgstr "Yuklab olingan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Not downloaded episodes"
+msgstr "Yuklab olinmagan epizodlar"
+
+#: models/abstractepisodeproxymodel.cpp:204
+#, kde-format
+msgctxt "@label:chooser Choice of fields to search for string"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: models/abstractepisodeproxymodel.cpp:206
+#, kde-format
+msgctxt "@label:chooser Choice of fields to search for string"
+msgid "Description"
+msgstr "Tavsif"
+
+#: models/abstractepisodeproxymodel.cpp:208
+#, kde-format
+msgctxt "@label:chooser Choice of fields to search for string"
+msgid "Podcast title"
+msgstr "Podkast nomi"
+
+#: models/abstractepisodeproxymodel.cpp:218
+#, kde-format
+msgctxt "@label:chooser Sort episodes by decreasing date"
+msgid "Date: newer first"
+msgstr "Sana: avval yangilari"
+
+#: models/abstractepisodeproxymodel.cpp:220
+#, kde-format
+msgctxt "@label:chooser Sort episodes by increasing date"
+msgid "Date: older first"
+msgstr "Sana: avval eskilari"
+
+#: models/chaptermodel.cpp:200
+#, kde-format
+msgctxt "@info"
+msgid "Unnamed chapter"
+msgstr "Nomsiz bob"
+
+#: models/errorlogmodel.cpp:112
+#, kde-format
+msgid "Podcast update error"
+msgstr "Podkastni yangilaşda xatolik"
+
+#: models/errorlogmodel.cpp:114
+#, kde-format
+msgid "Media download error"
+msgstr "Mediani yuklab olişda xatolik"
+
+#: models/errorlogmodel.cpp:116
+#, kde-format
+msgid "Update not allowed on metered connection"
+msgstr "Tariflangan ulanişda yangilaşga ruxsat berilmagan"
+
+#: models/errorlogmodel.cpp:118
+#, kde-format
+msgid "Invalid media file"
+msgstr "Yaroqsiz media fayli"
+
+#: models/errorlogmodel.cpp:120
+#, kde-format
+msgid "Nothing found"
+msgstr "Heç narsa topilmadi"
+
+#: models/errorlogmodel.cpp:122
+#, kde-format
+msgid "Error moving storage path"
+msgstr "Saqlaş yölini köçirişda xatolik"
+
+#: models/errorlogmodel.cpp:124
+#, kde-format
+msgid "Error syncing feed and/or episode status"
+msgstr "Tasma va/yoki epizod holatini sinxronlaşda xatolik"
+
+#: models/errorlogmodel.cpp:126
+#, kde-format
+msgid "Streaming not allowed on metered connection"
+msgstr "Tariflangan ulanişda strim qilişga ruxsat berilmagan"
+
+#: models/errorlogmodel.cpp:128
+#, kde-format
+msgid "No network connection"
+msgstr "Tarmoq ulanişi yöq"
+
+#: models/errorlogmodel.cpp:130
+#, kde-format
+msgid "Database error"
+msgstr "Maʼlumotlar bazasi xatoligi"
+
+#: models/feedsproxymodel.cpp:120
+#, kde-format
+msgctxt ""
+"@label:chooser Sort podcasts by decreasing number of unplayed episodes"
+msgid "Unplayed count: descending"
+msgstr "Tinglanmaganlar soni: kamayiş tartibida"
+
+#: models/feedsproxymodel.cpp:122
+#, kde-format
+msgctxt ""
+"@label:chooser Sort podcasts by increasing number of unplayed episodes"
+msgid "Unplayed count: ascending"
+msgstr "Tinglanmaganlar soni: ösiş tartibida"
+
+#: models/feedsproxymodel.cpp:124
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by decreasing number of new episodes"
+msgid "New count: descending"
+msgstr "Yangilari soni: kamayiş tartibida"
+
+#: models/feedsproxymodel.cpp:126
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by increasing number of new episodes"
+msgid "New count: ascending"
+msgstr "Yangilari soni: ösiş tartibida"
+
+#: models/feedsproxymodel.cpp:128
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by decreasing number of favorites"
+msgid "Favorite count: descending"
+msgstr "Sevimlilar soni: kamayiş tartibida"
+
+#: models/feedsproxymodel.cpp:130
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by increasing number of favorites"
+msgid "Favorite count: ascending"
+msgstr "Sevimlilar soni: ösiş tartibida"
+
+#: models/feedsproxymodel.cpp:132
+#, kde-format
+msgctxt "@label:chooser Sort podcasts titles alphabetically"
+msgid "Podcast title: A → Z"
+msgstr "Podkast nomi: A → Z"
+
+#: models/feedsproxymodel.cpp:134
+#, kde-format
+msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
+msgid "Podcast title: Z → A"
+msgstr "Podkast nomi: Z → A"
+
+#: models/itunessearchmodel.cpp:52
+#, kde-format
+msgctxt "@label:chooser Choice of search providers"
+msgid "iTunes"
+msgstr "iTunes"
+
+#: models/itunessearchmodel.cpp:57
+#, kde-format
+msgctxt "@label:textbox Placeholder text for search field"
+msgid "Search iTunes…"
+msgstr "iTunesʼdan qidiriş…"
+
+#: models/podcastindexsearchmodel.cpp:55
+#, kde-format
+msgctxt "@label:chooser Choice of search providers"
+msgid "Podcastindex"
+msgstr "Podcastindex"
+
+#: models/podcastindexsearchmodel.cpp:60
+#, kde-format
+msgctxt "@label:textbox Placeholder text for search field"
+msgid "Search podcastindex.org…"
+msgstr "podcastindex.orgʼdan qidiriş…"
+
+#: qml/AddFeedSheet.qml:22
+#, kde-format
+msgid "Add New Podcast"
+msgstr "Yangi podkast qöşiş"
+
+#: qml/AddFeedSheet.qml:55
+#, kde-format
+msgid "Url:"
+msgstr "URL:"
+
+#: qml/ChapterDialog.qml:24
+#, kde-format
+msgctxt "@title of dialog box showing a list of chapters"
+msgid "Chapters"
+msgstr "Boblar"
+
+#: qml/ConnectionCheckAction.qml:21
+#, kde-format
+msgctxt "@info:status"
+msgid "Podcast updates are currently not allowed on metered connections"
+msgstr ""
+"Hozirda tariflangan ulanişlarda podkastlarni yangilaşga ruxsat berilmagan"
+
+#: qml/ConnectionCheckAction.qml:56
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Option"
+msgstr "Parametrni tanlang"
+
+#: qml/ConnectionCheckAction.qml:56
+#, kde-format
+msgctxt "@title:window"
+msgid "Network not reachable"
+msgstr "Tarmoqqa ulanib bölmadi"
+
+#: qml/ConnectionCheckAction.qml:67
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"It seems the network cannot be reached. If this is incorrect, this check can "
+"be disabled through: Settings > Network."
+msgstr ""
+"Tarmoqqa ulanib bölmayotganga öxşaydi. Agar bu notöğri bölsa, uşbu "
+"tekşiruvni quyidagi joydan öçiriş mumkin: Sozlamalar > Tarmoq."
+
+#: qml/ConnectionCheckAction.qml:85
+#, kde-format
+msgid "Don't Allow"
+msgstr "Ruxsat bermaslik"
+
+#: qml/ConnectionCheckAction.qml:99
+#, kde-format
+msgid "Allow Once"
+msgstr "Bir marta ruxsat beriş"
+
+#: qml/ConnectionCheckAction.qml:113
+#, kde-format
+msgid "Always Allow"
+msgstr "Har doim ruxsat beriş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:131
+#, kde-format
+msgid "Seek backward"
+msgstr "Orqaga suriş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:150
+#, kde-format
+msgid "Seek forward"
+msgstr "Oldinga suriş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:159
+#, kde-format
+msgid "Skip forward"
+msgstr "Oldinga ötkaşiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:179
+#, kde-format
+msgid "Playback rate:"
+msgstr "Ijro tezligi:"
+
+#: qml/Desktop/DesktopPlayerControls.qml:234
+#, kde-format
+msgctxt "@action:button"
+msgid "Show chapter list"
+msgstr "Boblar röyxatini körsatiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Show episode info"
+msgstr "Epizod maʼlumotini körsatiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:256
+#, kde-format
+msgctxt "@action:button"
+msgid "Open sleep timer settings"
+msgstr "Uyqu taymeri sozlamalarini oçiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Mobile/MobilePlayerControls.qml:352
+#, kde-format
+msgctxt "@action:button"
+msgid "Open volume settings"
+msgstr "Ovoz balandligi sozlamalarini oçiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Mobile/MobilePlayerControls.qml:382
+#, kde-format
+msgctxt "@action:button"
+msgid "Toggle mute"
+msgstr "Ovozni öçiriş/yoqiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:318
+#, kde-format
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "Köproq körsatiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Chapters"
+msgstr "Boblar"
+
+#: qml/Desktop/DesktopPlayerControls.qml:355
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Info"
+msgstr "Maʼlumotni körsatiş"
+
+#: qml/Desktop/DesktopPlayerControls.qml:365
+#, kde-format
+msgctxt "@action:button"
+msgid "Sleep Timer"
+msgstr "Uyqu taymeri"
+
+#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Mobile/MobilePlayerControls.qml:188
+#, kde-format
+msgid "No Episode Title"
+msgstr "Epizod sarlavhasi yöq"
+
+#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Mobile/MobilePlayerControls.qml:198
+#, kde-format
+msgid "No episode loaded"
+msgstr "Epizod yuklanmagan"
+
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:88 qml/KastsGlobalDrawer.qml:87
+#, kde-format
+msgctxt "@title of page allowing to search for new podcasts online"
+msgid "Discover"
+msgstr "Kaşf etiş"
+
+#: qml/DiscoverPage.qml:93
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Select Search Provider"
+msgstr "Qidiruv provayderini tanlaş"
+
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
+#, kde-format
+msgid "Subscribe"
+msgstr "Obuna böliş"
+
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
+#, kde-format
+msgid "Subscribed"
+msgstr "Obuna bölingan"
+
+#: qml/EntryPage.qml:41
+#, kde-format
+msgctxt "@title"
+msgid "Episode Details"
+msgstr "Epizod tafsilotlari"
+
+#: qml/EntryPage.qml:87
+#, kde-format
+msgctxt "@action:intoolbar Button to open an episode URL in browser"
+msgid "Open in Browser"
+msgstr "Brauzerda oçiş"
+
+#: qml/EntryPage.qml:95
+#, kde-format
+msgctxt "@action:intoolbar Button to start episode download"
+msgid "Download"
+msgstr "Yuklab oliş"
+
+#: qml/EntryPage.qml:104
+#, kde-format
+msgctxt "@action:intoolbar Button to cancel ongoing download of episode"
+msgid "Cancel Download"
+msgstr "Yuklab olişni bekor qiliş"
+
+#: qml/EntryPage.qml:112
+#, kde-format
+msgctxt "@action:intoolbar Button to pause the playback of the episode"
+msgid "Pause"
+msgstr "Pauza"
+
+#: qml/EntryPage.qml:120
+#, kde-format
+msgctxt "@action:intoolbar Button to start playback of the episode"
+msgid "Play"
+msgstr "Ijro etiş"
+
+#: qml/EntryPage.qml:129
+#, kde-format
+msgctxt ""
+"@action:intoolbar Action to start playback by streaming the episode rather "
+"than downloading it first"
+msgid "Stream"
+msgstr "Strim qiliş"
+
+#: qml/EntryPage.qml:147
+#, kde-format
+msgctxt "@action:intoolbar Button to add an episode to the play queue"
+msgid "Add to Queue"
+msgstr "Navbatga qöşiş"
+
+#: qml/EntryPage.qml:147
+#, kde-format
+msgctxt "@action:intoolbar Button to remove an episode from the play queue"
+msgid "Remove from Queue"
+msgstr "Navbatdan olib taşlaş"
+
+#: qml/EntryPage.qml:163
+#, kde-format
+msgctxt "@action:intoolbar Button to remove the downloaded episode audio file"
+msgid "Delete Download"
+msgstr "Yuklanmani öçiriş"
+
+#: qml/EntryPage.qml:171
+#, kde-format
+msgctxt ""
+"@action:intoolbar Button to reset the play position of an episode to the "
+"start"
+msgid "Reset Play Position"
+msgstr "Ijro joylaşuvini tiklaş"
+
+#: qml/EntryPage.qml:177
+#, kde-format
+msgctxt "@action:intoolbar Button to mark eposide as not played"
+msgid "Mark as Unplayed"
+msgstr "Tinglanmagan deb belgilaş"
+
+#: qml/EntryPage.qml:177
+#, kde-format
+msgctxt "@action:intoolbar Button to mark episode as played"
+msgid "Mark as Played"
+msgstr "Tinglangan deb belgilaş"
+
+#: qml/EntryPage.qml:185
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove \"New\" Label"
+msgstr "«Yangi» yorliğini olib taşlaş"
+
+#: qml/EntryPage.qml:185
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Label as \"New\""
+msgstr "«Yangi» deb belgilaş"
+
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:370
+#, kde-format
+msgctxt ""
+"@action:intoolbar Button to remove the \"favorite\" property of a podcast "
+"episode"
+msgid "Remove from Favorites"
+msgstr "Sevimlilardan olib taşlaş"
+
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:360
+#, kde-format
+msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
+msgid "Add to Favorites"
+msgstr "Sevimlilarga qöşiş"
+
+#: qml/EntryPage.qml:202
+#, kde-format
+msgctxt "@action:intoolbar Button to open the podcast URL in browser"
+msgid "Open Podcast"
+msgstr "Podkastni oçiş"
+
+#: qml/EntryPage.qml:208
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Episode Download URL"
+msgstr "Epizodni yuklab oliş URL manzilini nusxalaş"
+
+#: qml/EntryPage.qml:214
+#, kde-format
+msgctxt "@info:status"
+msgid "Link Copied"
+msgstr "Havola nusxalandi"
+
+#: qml/EpisodeListPage.qml:20 qml/KastsGlobalDrawer.qml:107
+#: qml/Mobile/BottomToolbar.qml:43
+#, kde-format
+msgctxt "@title of page with list of podcast episodes"
+msgid "Episodes"
+msgstr "Epizodlar"
+
+#: qml/EpisodeListPage.qml:44
+#, kde-format
+msgid "Refresh All Podcasts"
+msgstr "Barça podkastlarni yangilaş"
+
+#: qml/EpisodeListPage.qml:50 qml/FeedDetailsPage.qml:74
+#: qml/FeedListPage.qml:121
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: qml/EpisodeListPage.qml:78 qml/FeedDetailsPage.qml:95
+#, kde-format
+msgctxt "@label:textbox Placeholder text for episode search field"
+msgid "Search episodes…"
+msgstr "Epizodlarni qidiriş…"
+
+#: qml/EpisodeListPage.qml:93 qml/FeedDetailsPage.qml:322
+#, kde-format
+msgid "No episodes available"
+msgstr "Mavjud epizodlar yöq"
+
+#: qml/ErrorList.qml:30
+#, kde-format
+msgid "No errors logged"
+msgstr "Heç qanday xato qayd etilmagan"
+
+#: qml/ErrorListOverlay.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Error Log"
+msgstr "Xatolar jurnali"
+
+#: qml/ErrorListOverlay.qml:25
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear All Errors"
+msgstr "Barça xatolarni tozalaş"
+
+#: qml/ErrorNotification.qml:31
+#, kde-format
+msgid "Show Error Log"
+msgstr "Xatolar jurnalini körsatiş"
+
+#: qml/FeedDetailsPage.qml:32 qml/FeedListDelegate.qml:268
+#, kde-format
+msgid "Podcast Details"
+msgstr "Podkast tafsilotlari"
+
+#: qml/FeedDetailsPage.qml:130
+#, kde-format
+msgctxt "by <author(s)>"
+msgid "by %1"
+msgstr "muallif: %1"
+
+#: qml/FeedDetailsPage.qml:161
+#, kde-format
+msgid "Refresh Podcast"
+msgstr "Podkastni yangilaş"
+
+#: qml/FeedDetailsPage.qml:180
+#, kde-format
+msgid "Show Details"
+msgstr "Tafsilotlarni körsatiş"
+
+#: qml/FeedDetailsPage.qml:243
+#, kde-format
+msgid "Podcast URL:"
+msgstr "Podkast URL manzili:"
+
+#: qml/FeedDetailsPage.qml:263
+#, kde-format
+msgid "Weblink:"
+msgstr "Veb-havola:"
+
+#: qml/FeedDetailsPage.qml:282
+#, kde-format
+msgid "Subscribed since: %1"
+msgstr "Obuna bölgan sana: %1"
+
+#: qml/FeedDetailsPage.qml:292
+#, kde-format
+msgid "Last updated: %1"
+msgstr "Oxirgi yangilaniş: %1"
+
+#: qml/FeedDetailsPage.qml:302
+#, kde-format
+msgid "1 Episode"
+msgid_plural "%1 Episodes"
+msgstr[0] "1 ta epizod"
+msgstr[1] "%1 ta epizod"
+
+#: qml/FeedDetailsPage.qml:302
+#, kde-format
+msgid "1 Unplayed"
+msgid_plural "%1 Unplayed"
+msgstr[0] "1 ta tinglanmagan"
+msgstr[1] "%1 ta tinglanmagan"
+
+#: qml/FeedListDelegate.qml:279
+#, kde-format
+msgid "Remove Podcast"
+msgstr "Podkastni olib taşlaş"
+
+#: qml/FeedListGridView.qml:34
+#, kde-format
+msgctxt "@info Placeholder message for empty podcast list"
+msgid "No podcasts added yet"
+msgstr "Hali podkastlar qöşilmagan"
+
+#: qml/FeedListGridView.qml:34
+#, kde-format
+msgctxt ""
+"@info Placeholder message for podcast list when no podcast matches the "
+"search criteria"
+msgid "No podcasts found"
+msgstr "Heç qanday podkast topilmadi"
+
+#: qml/FeedListGridView.qml:35
+#, kde-format
+msgctxt "@info:tipoftheday"
+msgid "Get started by adding podcasts:"
+msgstr "Boşlaş uçun podkastlar qöşing:"
+
+#: qml/FeedListGridView.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Online"
+msgstr "Onlayn qidiriş"
+
+#: qml/FeedListGridView.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Synchronize"
+msgstr "Sinxronlaş"
+
+#: qml/FeedListGridView.qml:214
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Select All"
+msgstr "Barçasini tanlaş"
+
+#: qml/FeedListGridView.qml:224
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Deselect All"
+msgstr "Tanlovni bekor qiliş"
+
+#: qml/FeedListGridView.qml:234
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Podkastni olib taşlaş"
+msgstr[1] "Podkastlarni olib taşlaş"
+
+#: qml/FeedListGridView.qml:258
+#, kde-format
+msgctxt "@action:intoolbar Open view with more podcast details"
+msgid "Podcast Details"
+msgstr "Podkast tafsilotlari"
+
+#: qml/FeedListPage.qml:23 qml/KastsGlobalDrawer.qml:97
+#: qml/Mobile/BottomToolbar.qml:35
+#, kde-format
+msgctxt "@title of page with list of podcast subscriptions"
+msgid "Subscriptions"
+msgstr "Obunalar"
+
+#: qml/FeedListPage.qml:95 qml/QueuePage.qml:39
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Refresh All Podcasts"
+msgstr "Barça podkastlarni yangilaş"
+
+#: qml/FeedListPage.qml:101
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Add Podcast…"
+msgstr "Podkast qöşiş…"
+
+#: qml/FeedListPage.qml:110
+#, kde-format
+msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
+msgid "Sort"
+msgstr "Saralaş"
+
+#: qml/FeedListPage.qml:112
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select how to sort subscriptions"
+msgstr "Obunalarni qanday saralaşni tanlang"
+
+#: qml/FeedListPage.qml:126
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Import Podcasts…"
+msgstr "Podkastlarni import qiliş…"
+
+#: qml/FeedListPage.qml:132
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Export Podcasts…"
+msgstr "Podkastlarni eksport qiliş…"
+
+#: qml/FeedListPage.qml:159
+#, kde-format
+msgctxt "@label:textbox Placeholder text for search field"
+msgid "Search subscriptions…"
+msgstr "Obunalarni qidiriş…"
+
+#: qml/FeedListPage.qml:169
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Podcasts"
+msgstr "Podkastlarni import qiliş"
+
+#: qml/FeedListPage.qml:171 qml/FeedListPage.qml:179
+#, kde-format
+msgctxt "@label:listbox File filter option in file dialog"
+msgid "OPML Files (*.opml)"
+msgstr "OPML fayllari (*.opml)"
+
+#: qml/FeedListPage.qml:171
+#, kde-format
+msgctxt "@label:listbox File filter option in file dialog"
+msgid "XML Files (*.xml)"
+msgstr "XML fayllari (*.xml)"
+
+#: qml/FeedListPage.qml:171 qml/FeedListPage.qml:179
+#, kde-format
+msgctxt "@label:listbox File filter option in file dialog"
+msgid "All Files (*)"
+msgstr "Barça fayllar (*)"
+
+#: qml/FeedListPage.qml:177
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Podcasts"
+msgstr "Podkastlarni eksport qiliş"
+
+#: qml/FilterInlineMessage.qml:34
+#, kde-format
+msgctxt "@action:button Reset filters active on ListView"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: qml/FilterInlineMessage.qml:43
+#, kde-format
+msgctxt "@info:status Name of the filter which is active on the ListView"
+msgid "Active filter: %1"
+msgstr "Faol filtr: %1"
+
+#: qml/GenericEntryDelegate.qml:279
+#, kde-format
+msgid "Played"
+msgstr "Tinglangan"
+
+#: qml/GenericEntryDelegate.qml:279
+#, kde-format
+msgid "Read"
+msgstr "Öqilgan"
+
+#: qml/GenericEntryDelegate.qml:285
+#, kde-format
+msgid "New"
+msgstr "Yangi"
+
+#: qml/GenericEntryDelegate.qml:323
+#, kde-format
+msgctxt ""
+"@info:tooltip Tooltip for an icon that can be displayed on an episode list "
+"item"
+msgid ""
+"This episode has been removed from the podcast RSS feed by the podcast "
+"author(s). Downloading and/or streaming this episode might be broken."
+msgstr ""
+"Uşbu epizod podkast muallif(lar)i tomonidan podkast RSS tasmasidan olib "
+"taşlangan. Bu epizodni yuklab oliş va/yoki strim qiliş işlamasligi mumkin."
+
+#: qml/GenericEntryDelegate.qml:406 qml/GenericEntryListView.qml:311
+#, kde-format
+msgid "Remove from Queue"
+msgstr "Navbatdan olib taşlaş"
+
+#: qml/GenericEntryDelegate.qml:415 qml/GenericEntryListView.qml:380
+#, kde-format
+msgid "Download"
+msgstr "Yuklab oliş"
+
+#: qml/GenericEntryDelegate.qml:425
+#, kde-format
+msgid "Cancel Download"
+msgstr "Yuklab olişni bekor qiliş"
+
+#: qml/GenericEntryDelegate.qml:432
+#, kde-format
+msgid "Delete Download"
+msgstr "Yuklanmani öçiriş"
+
+#: qml/GenericEntryDelegate.qml:439 qml/GenericEntryListView.qml:300
+#, kde-format
+msgid "Add to Queue"
+msgstr "Navbatga qöşiş"
+
+#: qml/GenericEntryDelegate.qml:456 qml/GenericEntryListView.qml:408
+#, kde-format
+msgctxt ""
+"@action:inmenu Action to start playback by streaming the episode rather than "
+"downloading it first"
+msgid "Stream"
+msgstr "Strim qiliş"
+
+#: qml/GenericEntryListView.qml:51
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: qml/GenericEntryListView.qml:51
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Incomplete Downloads"
+msgstr "Tugallanmagan yuklanmalar"
+
+#: qml/GenericEntryListView.qml:51
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Downloaded"
+msgstr "Yuklab olingan"
+
+#: qml/GenericEntryListView.qml:51
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Queued"
+msgstr "Navbatda"
+
+#: qml/GenericEntryListView.qml:51
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Not Downloaded"
+msgstr "Yuklab olinmagan"
+
+#: qml/GenericEntryListView.qml:51
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Episodes without Media Files"
+msgstr "Media fayllarisiz epizodlar"
+
+#: qml/GenericEntryListView.qml:215
+#, kde-format
+msgctxt "@action:intoolbar Open menu with options to sort episodes"
+msgid "Sort"
+msgstr "Saralaş"
+
+#: qml/GenericEntryListView.qml:217
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select how to sort episodes"
+msgstr "Epizodlarni qanday saralaşni tanlang"
+
+#: qml/GenericEntryListView.qml:271
+#, kde-format
+msgctxt ""
+"@action:intoolbar Button to open menu to filter episodes based on their "
+"status (played, new, etc.)"
+msgid "Filter"
+msgstr "Filtr"
+
+#: qml/GenericEntryListView.qml:272
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Filter episodes by status"
+msgstr "Epizodlarni holati böyiça filtrlaş"
+
+#: qml/GenericEntryListView.qml:281
+#, kde-format
+msgid "Select All"
+msgstr "Barçasini tanlaş"
+
+#: qml/GenericEntryListView.qml:291
+#, kde-format
+msgid "Deselect All"
+msgstr "Tanlovni bekor qiliş"
+
+#: qml/GenericEntryListView.qml:322
+#, kde-format
+msgid "Mark as Played"
+msgstr "Tinglangan deb belgilaş"
+
+#: qml/GenericEntryListView.qml:331
+#, kde-format
+msgid "Mark as Unplayed"
+msgstr "Tinglanmagan deb belgilaş"
+
+#: qml/GenericEntryListView.qml:340
+#, kde-format
+msgid "Label as \"New\""
+msgstr "«Yangi» deb belgilaş"
+
+#: qml/GenericEntryListView.qml:350
+#, kde-format
+msgid "Remove \"New\" Label"
+msgstr "«Yangi» yorliğini olib taşlaş"
+
+#: qml/GenericEntryListView.qml:390
+#, kde-format
+msgctxt "context menu action"
+msgid "Delete Download"
+msgid_plural "Delete Downloads"
+msgstr[0] "Yuklanmani öçiriş"
+msgstr[1] "Yuklanmalarni öçiriş"
+
+#: qml/GenericEntryListView.qml:399
+#, kde-format
+msgctxt "context menu action"
+msgid "Cancel Download"
+msgid_plural "Cancel Downloads"
+msgstr[0] "Yuklab olişni bekor qiliş"
+msgstr[1] "Yuklab olişlarni bekor qiliş"
+
+#: qml/GlobalSearchField.qml:123
+#, kde-format
+msgctxt "@info Placeholder text in search box"
+msgid "No search results"
+msgstr "Qidiruv natijalari yöq"
+
+#: qml/GlobalSearchField.qml:129 qml/SearchBar.qml:61
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Advanced Search Options"
+msgstr "Kengaytirilgan qidiruv parametrlari"
+
+#: qml/GlobalSearchField.qml:163 qml/SearchBar.qml:122
+#, kde-format
+msgctxt "@title:menu"
+msgid "Search Preferences"
+msgstr "Qidiruv parametrlari"
+
+#: qml/GlobalSearchField.qml:167 qml/SearchBar.qml:126
+#, kde-format
+msgctxt "@title:group Group of fields in which can be searched"
+msgid "Search in:"
+msgstr "Qidiriş joyi:"
+
+#: qml/KastsGlobalDrawer.qml:77 qml/Mobile/BottomToolbar.qml:27
+#: qml/QueuePage.qml:20
+#, kde-format
+msgctxt ""
+"@title of page showing the list queued items; this is the noun 'the queue', "
+"not the verb"
+msgid "Queue"
+msgstr "Navbat"
+
+#: qml/KastsGlobalDrawer.qml:126 qml/Mobile/BottomToolbar.qml:51
+#, kde-format
+msgctxt "@title of dialog with app settings"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/Main.qml:196
+#, kde-format
+msgctxt "Number of Updated Podcasts"
+msgid "Updated %2 of %1 Podcast"
+msgid_plural "Updated %2 of %1 Podcasts"
+msgstr[0] "%1 ta podkastdan %2 tasi yangilandi"
+msgstr[1] "%1 ta podkastdan %2 tasi yangilandi"
+
+#: qml/Main.qml:220
+#, kde-format
+msgctxt "Number of Moved Files"
+msgid "Moved %2 of %1 File"
+msgid_plural "Moved %2 of %1 Files"
+msgstr[0] "%1 ta fayldan %2 tasi köçirildi"
+msgstr[1] "%1 ta fayldan %2 tasi köçirildi"
+
+#: qml/Main.qml:275
+#, kde-format
+msgctxt "@info:status"
+msgid "Podcast downloads are currently not allowed on metered connections"
+msgstr ""
+"Hozirda tariflangan ulanişlarda podkastlarni yuklab olişga ruxsat berilmagan"
+
+#: qml/Mobile/MobilePlayerControls.qml:36
+#, kde-format
+msgid "No Episode Loaded"
+msgstr "Epizod yuklanmagan"
+
+#: qml/Mobile/MobilePlayerControls.qml:158
+#, kde-format
+msgid "No Title"
+msgstr "Sarlavha yöq"
+
+#: qml/Mobile/MobilePlayerControls.qml:166
+#, kde-format
+msgid "No podcast title"
+msgstr "Podkast sarlavhasi yöq"
+
+#: qml/Mobile/MobilePlayerControls.qml:229
+#, kde-format
+msgid "No chapters found"
+msgstr "Boblar topilmadi"
+
+#: qml/PlaybackRateCustomizerDialog.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Playback Rate Presets"
+msgstr "Ijro tezligi andozalari"
+
+#: qml/PlaybackRateCustomizerDialog.qml:59
+#, kde-format
+msgctxt "@info Label for controls to add new playback rate preset"
+msgid "New Preset:"
+msgstr "Yangi andoza:"
+
+#: qml/PlaybackRateCustomizerDialog.qml:71
+#, kde-format
+msgctxt "@action:button Add new playback rate value to list"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: qml/PlaybackRateCustomizerDialog.qml:74
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add new playback rate value to list"
+msgstr "Röyxatga yangi ijro tezligi qiymatini qöşiş"
+
+#: qml/PlaybackRateCustomizerDialog.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease playback rate"
+msgstr "Ijro tezligini pasaytiş"
+
+#: qml/PlaybackRateCustomizerDialog.qml:128
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase playback rate"
+msgstr "Ijro tezligini oşiriş"
+
+#: qml/PlaybackRateCustomizerDialog.qml:133
+#, kde-format
+msgctxt "@title:group List of custom playback rates"
+msgid "Current Presets:"
+msgstr "Joriy andozalar:"
+
+#: qml/PlaybackRateMenu.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Playback Rate"
+msgstr "Ijro tezligini tanlaş"
+
+#: qml/PlaybackRateMenu.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Customize"
+msgstr "Moslaştiriş"
+
+#: qml/QueuePage.qml:78
+#, kde-format
+msgctxt "@info:progress"
+msgid "1 Episode"
+msgid_plural "%1 Episodes"
+msgstr[0] "1 ta epizod"
+msgstr[1] "%1 ta epizod"
+
+#: qml/QueuePage.qml:78
+#, kde-format
+msgctxt "@info:progress"
+msgid "Time Left"
+msgstr "Qolgan vaqt"
+
+#: qml/QueuePage.qml:93
+#, kde-format
+msgctxt "@info"
+msgid "Queue is empty"
+msgstr "Navbat böş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:21
+#, kde-format
+msgctxt "@title Form header for settings"
+msgid "Appearance and theming"
+msgstr "Köriniş va mavzular"
+
+#: qml/Settings/AppearanceSettingsPage.qml:30
+#, kde-format
+msgctxt ""
+"@label:listbox Label for selecting the type of GUI for the app (desktop, "
+"mobile or auto)"
+msgid "Optimize interface for mobile/desktop usage"
+msgstr "Interfeysni mobil/iş stoli foydalanişi uçun optimallaştiriş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:31
+#, kde-format
+msgctxt "@label"
+msgid "This will require a restart of the app to take effect"
+msgstr "Bu özgariş kuçga kirişi uçun ilovani qayta işga tuşiriş kerak"
+
+#: qml/Settings/AppearanceSettingsPage.qml:38
+#, kde-format
+msgctxt "Label for the GUI mode selection"
+msgid "Auto"
+msgstr "Avto"
+
+#: qml/Settings/AppearanceSettingsPage.qml:42
+#, kde-format
+msgctxt "Label for the GUI mode selection"
+msgid "Desktop"
+msgstr "Iş stoli"
+
+#: qml/Settings/AppearanceSettingsPage.qml:46
+#, kde-format
+msgctxt "Label for the GUI mode selection"
+msgid "Mobile"
+msgstr "Mobil"
+
+#: qml/Settings/AppearanceSettingsPage.qml:62
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color theme"
+msgstr "Rang mavzusi"
+
+#: qml/Settings/AppearanceSettingsPage.qml:72
+#, kde-format
+msgctxt "@title Form header for settings"
+msgid "Subscription information"
+msgstr "Obuna maʼlumotlari"
+
+#: qml/Settings/AppearanceSettingsPage.qml:81
+#, kde-format
+msgctxt "@option:check"
+msgid "Always show podcast titles in subscription view"
+msgstr "Obunalar körinişida podkast sarlavhalarini har doim körsatiş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:91
+#, kde-format
+msgctxt "@title Form header for settings"
+msgid "Episode information"
+msgstr "Epizod maʼlumotlari"
+
+#: qml/Settings/AppearanceSettingsPage.qml:100
+#, kde-format
+msgctxt "@option:check"
+msgid "Show episode image instead of podcast image in lists"
+msgstr "Röyxatlarda podkast rasmi örniga epizod rasmini körsatiş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:110
+#, kde-format
+msgctxt "@option:check"
+msgid "Show podcast titles in episode lists"
+msgstr "Epizodlar röyxatida podkast sarlavhalarini körsatiş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:123
+#, kde-format
+msgctxt ""
+"@option:check Label for setting whether the total episode time is shown or a "
+"countdown of the remaining play time"
+msgid "Show time left instead of total episode time"
+msgstr "Umumiy epizod vaqti örniga qolgan vaqtni körsatiş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:134
+#, kde-format
+msgctxt "@option:check"
+msgid "Adjust time left based on current playback speed"
+msgstr "Qolgan vaqtni joriy ijro tezligiga qarab moslaştiriş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:143
+#, kde-format
+msgctxt "@title Title header for settings related to the tray icon"
+msgid "Tray icon"
+msgstr "Tizim patnisi belgiçasi"
+
+#: qml/Settings/AppearanceSettingsPage.qml:156
+#, kde-format
+msgctxt "@option:check"
+msgid "Show icon in system tray"
+msgstr "Belgiçani tizim patnisida körsatiş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:168
+#, kde-format
+msgctxt "@option:check"
+msgid "Minimize to tray instead of closing"
+msgstr "Yopiş örniga patnisga kiçraytiriş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:180
+#, kde-format
+msgctxt "@option:check"
+msgid "Minimize to tray on startup"
+msgstr "Işga tuşganda patnisga kiçraytiriş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:192
+#, kde-format
+msgctxt "@label:listbox Label for selecting the color of the tray icon"
+msgid "Tray icon type"
+msgstr "Patnis belgiçasi turi"
+
+#: qml/Settings/AppearanceSettingsPage.qml:199
+#, kde-format
+msgctxt "Label describing style of tray icon"
+msgid "Colorful"
+msgstr "Rangli"
+
+#: qml/Settings/AppearanceSettingsPage.qml:203
+#, kde-format
+msgctxt "Label describing style of tray icon"
+msgid "Light"
+msgstr "Yoruğ"
+
+#: qml/Settings/AppearanceSettingsPage.qml:207
+#, kde-format
+msgctxt "Label describing style of tray icon"
+msgid "Dark"
+msgstr "Qorongği"
+
+#: qml/Settings/AppearanceSettingsPage.qml:220
+#, kde-format
+msgctxt "@title Form header for settings related to text/fonts"
+msgid "Text"
+msgstr "Matn"
+
+#: qml/Settings/AppearanceSettingsPage.qml:230
+#, kde-format
+msgctxt "@option:check"
+msgid "Use system default"
+msgstr "Tizim standartidan foydalaniş"
+
+#: qml/Settings/AppearanceSettingsPage.qml:245
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Font size"
+msgstr "Şrift ölçami"
+
+#: qml/Settings/DownloadSettingsPage.qml:22
+#, kde-format
+msgctxt "@title Form header for download related settings"
+msgid "Episode download preferences"
+msgstr "Epizodni yuklab oliş parametrlari"
+
+#: qml/Settings/DownloadSettingsPage.qml:31
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer streaming over downloading"
+msgstr "Yuklab olişdan köra strim qilişni afzal köriş"
+
+#: qml/Settings/DownloadSettingsPage.qml:32
+#, kde-format
+msgctxt "@info Extra information related to checkbox"
+msgid "Episode lists will show streaming buttons instead of download buttons"
+msgstr ""
+"Epizodlar röyxatida yuklab oliş tugmalari örniga strim tugmalari körsatiladi"
+
+#: qml/Settings/DownloadSettingsPage.qml:43
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum number of parallel episode downloads"
+msgstr "Bir vaqtda yuklab olinadigan parallel epizodlar maksimal soni"
+
+#: qml/Settings/DownloadSettingsPage.qml:58
+#, kde-format
+msgctxt "@title Form header for settings related to automated podcast updates"
+msgid "Automated feed actions"
+msgstr "Avtomatik tasma amallari"
+
+#: qml/Settings/DownloadSettingsPage.qml:68
+#, kde-format
+msgctxt "@option:check"
+msgid "Fetch podcast updates on startup"
+msgstr "Işga tuşganda podkast yangilanişlarini oliş"
+
+#: qml/Settings/DownloadSettingsPage.qml:79
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Periodically retrieve podcast feeds"
+msgstr "Podkast tasmalarini davriy ravişda oliş"
+
+#: qml/Settings/DownloadSettingsPage.qml:84
+#, kde-format
+msgctxt "@item:inlistbox automatic podcast update interval"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: qml/Settings/DownloadSettingsPage.qml:88
+#: qml/Settings/DownloadSettingsPage.qml:92
+#: qml/Settings/DownloadSettingsPage.qml:96
+#: qml/Settings/DownloadSettingsPage.qml:100
+#: qml/Settings/DownloadSettingsPage.qml:104
+#, kde-format
+msgctxt "@item:inlistbox automatic podcast update interval"
+msgid "Every hour"
+msgid_plural "Every %1 hours"
+msgstr[0] "Har soatda"
+msgstr[1] "Har %1 soatda"
+
+#: qml/Settings/DownloadSettingsPage.qml:108
+#: qml/Settings/DownloadSettingsPage.qml:112
+#, kde-format
+msgctxt "@item:inlistbox automatic podcast update interval"
+msgid "Every day"
+msgid_plural "Every %1 days"
+msgstr[0] "Har kuni"
+msgstr[1] "Har %1 kunda"
+
+#: qml/Settings/DownloadSettingsPage.qml:128
+#, kde-format
+msgctxt "@option:check"
+msgid "Force full subscription processing on each refresh"
+msgstr "Har bir yangilanişda töliq obuna qayta işlaşini majburlaş"
+
+#: qml/Settings/DownloadSettingsPage.qml:129
+#, kde-format
+msgctxt "@info related to a force update subscriptions setting"
+msgid ""
+"When disabled (default), subscriptions are processed only if the "
+"subscription feed has changed since last update"
+msgstr ""
+"Öçirilganda (standart), obunalar faqat oxirgi yangilanişdan beri obuna "
+"tasmasi özgaran bölsa qayta işlanadi"
+
+#: qml/Settings/DownloadSettingsPage.qml:138
+#, kde-format
+msgctxt "@title Form header for settings related to automated episode updates"
+msgid "Automated new episode actions"
+msgstr "Yangi epizodlar uçun avtomatik amallar"
+
+#: qml/Settings/DownloadSettingsPage.qml:148
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatically queue new episodes"
+msgstr "Yangi epizodlarni avtomatik navbatga qöşiş"
+
+#: qml/Settings/DownloadSettingsPage.qml:163
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatically download new episodes"
+msgstr "Yangi epizodlarni avtomatik yuklab oliş"
+
+#: qml/Settings/DownloadSettingsPage.qml:174
+#, kde-format
+msgctxt "@title Form header for settings related to automated episode removal"
+msgid "Automated episode removal"
+msgstr "Epizodlarni avtomatik olib taşlaş"
+
+#: qml/Settings/DownloadSettingsPage.qml:183
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Played episode behavior"
+msgstr "Tinglangan epizod xatti-harakati"
+
+#: qml/Settings/DownloadSettingsPage.qml:188
+#, kde-format
+msgctxt "@item:inlistbox What to do with played episodes"
+msgid "Do not delete"
+msgstr "Öçirilmasin"
+
+#: qml/Settings/DownloadSettingsPage.qml:192
+#, kde-format
+msgctxt "@item:inlistbox What to do with played episodes"
+msgid "Delete immediately"
+msgstr "Darhol öçirilsin"
+
+#: qml/Settings/DownloadSettingsPage.qml:196
+#, kde-format
+msgctxt "@item:inlistbox What to do with played episodes"
+msgid "Delete at next startup"
+msgstr "Keyingi işga tuşişda öçirilsin"
+
+#: qml/Settings/DownloadSettingsPage.qml:212
+#, kde-format
+msgctxt "@option:check Option in settings"
+msgid "Keep favorite episodes"
+msgstr "Sevimli epizodlarni saqlab qoliş"
+
+#: qml/Settings/DownloadSettingsPage.qml:213
+#, kde-format
+msgctxt "@info Description related to the keepFavorites setting"
+msgid "Favorite episodes will not be deleted automatically"
+msgstr "Sevimli epizodlar avtomatik öçirilmaydi"
+
+#: qml/Settings/DownloadSettingsPage.qml:226
+#, kde-format
+msgctxt "@option:check Option in settings"
+msgid "Delete episodes based on age"
+msgstr "Epizodlarni yoşiga qarab öçiriş"
+
+#: qml/Settings/DownloadSettingsPage.qml:237
+#, kde-format
+msgctxt "@label:spinbox related to the autoDeleteOnAge setting"
+msgid "Number of days before downloads are deleted"
+msgstr "Yuklanmalar öçirilguniga qadar bölgan kunlar soni"
+
+#: qml/Settings/DownloadSettingsPage.qml:251
+#, kde-format
+msgctxt "@title Form header for settings triggered by adding new podcasts"
+msgid "When adding new podcasts"
+msgstr "Yangi podkastlar qöşilayotganda"
+
+#: qml/Settings/DownloadSettingsPage.qml:260
+#, kde-format
+msgctxt "@option:radio"
+msgid "Mark all episodes as played"
+msgstr "Barça epizodlarni tinglangan deb belgilaş"
+
+#: qml/Settings/DownloadSettingsPage.qml:270
+#, kde-format
+msgctxt "@option:radio"
+msgid "Mark most recent episodes as unplayed"
+msgstr "Eng sönggi epizodlarni tinglanmagan deb belgilaş"
+
+#: qml/Settings/DownloadSettingsPage.qml:292
+#, kde-format
+msgctxt "@option:radio"
+msgid "Mark all episodes as unplayed"
+msgstr "Barça epizodlarni tinglanmagan deb belgilaş"
+
+#: qml/Settings/ErrorListPage.qml:19 qml/Settings/SettingsView.qml:53
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Error Log"
+msgstr "Xatolar jurnali"
+
+#: qml/Settings/ErrorListPage.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear All"
+msgstr "Barçasini tozalaş"
+
+#: qml/Settings/NetworkSettingsPage.qml:28
+#, kde-format
+msgctxt "@title Form header for settings related to network connections"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: qml/Settings/NetworkSettingsPage.qml:36
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Network access delay (in seconds)"
+msgstr "Tarmoqqa kiriş keçikişi (soniyada)"
+
+#: qml/Settings/NetworkSettingsPage.qml:37
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Time to wait after app startup before trying to access the network.\n"
+"This can help in containerized environments."
+msgstr ""
+"Ilova işga tuşgandan söng tarmoqqa kirişga urinişdan oldin kutiş vaqti.\n"
+"Bu konteynerli muhitlarda yordam berişi mumkin."
+
+#: qml/Settings/NetworkSettingsPage.qml:54
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable network connection checks"
+msgstr "Tarmoq ulanişini tekşirişni yoqiş"
+
+#: qml/Settings/NetworkSettingsPage.qml:64
+#, kde-format
+msgctxt "@title Form header for settings related to metered connections"
+msgid "On metered connections"
+msgstr "Tariflangan ulanişlarda"
+
+#: qml/Settings/NetworkSettingsPage.qml:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow podcast updates"
+msgstr "Podkast yangilanişlariga ruxsat beriş"
+
+#: qml/Settings/NetworkSettingsPage.qml:85
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow episode downloads"
+msgstr "Epizodlarni yuklab olişga ruxsat beriş"
+
+#: qml/Settings/NetworkSettingsPage.qml:96
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow image downloads"
+msgstr "Rasmlarni yuklab olişga ruxsat beriş"
+
+#: qml/Settings/NetworkSettingsPage.qml:107
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow streaming"
+msgstr "Strim qilişga ruxsat beriş"
+
+#: qml/Settings/NetworkSettingsPage.qml:116
+#, kde-format
+msgctxt "@title Form header for settings related to network proxies"
+msgid "Network Proxy"
+msgstr "Tarmoq proksisi"
+
+#: qml/Settings/NetworkSettingsPage.qml:121
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "System Default"
+msgstr "Tizim standarti"
+
+#: qml/Settings/NetworkSettingsPage.qml:130
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "No Proxy"
+msgstr "Proksi yöq"
+
+#: qml/Settings/NetworkSettingsPage.qml:139
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "HTTP"
+msgstr "HTTP"
+
+#: qml/Settings/NetworkSettingsPage.qml:148
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "Socks5"
+msgstr "Socks5"
+
+#: qml/Settings/NetworkSettingsPage.qml:163
+#, kde-format
+msgctxt "@label:textbox Hostname for proxy config"
+msgid "Host"
+msgstr "Xost"
+
+#: qml/Settings/NetworkSettingsPage.qml:174
+#, kde-format
+msgctxt "@label:spinbox Port for proxy config"
+msgid "Port"
+msgstr "Port"
+
+#: qml/Settings/NetworkSettingsPage.qml:189
+#, kde-format
+msgctxt "@label:textbox Username for proxy config"
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: qml/Settings/NetworkSettingsPage.qml:200
+#, kde-format
+msgctxt "@label:textbox Password for proxy config"
+msgid "Password"
+msgstr "Parol"
+
+#: qml/Settings/NetworkSettingsPage.qml:214
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: qml/Settings/NetworkSettingsPage.qml:234
+#, kde-format
+msgctxt "@info:status Warning message related to app proxy settings"
+msgid ""
+"Your system level or app level proxy settings might be ignored by the audio "
+"backend when streaming audio. The settings should still be honored by all "
+"other network related actions, including downloading episodes."
+msgstr ""
+"Audio strim qilinayotganda tizim yoki ilova darajasidagi proksi sozlamalari "
+"audio backend tomonidan eʼtiborsiz qoldirilişi mumkin. Sozlamalar barça "
+"boşqa tarmoq amallari, jumladan epizodlarni yuklab olişda hamon inobatga "
+"olinişi kerak."
+
+#: qml/Settings/PlaybackSettingsPage.qml:22
+#, kde-format
+msgctxt "@title Form header for settings related to playback"
+msgid "Playback settings"
+msgstr "Ijro sozlamalari"
+
+#: qml/Settings/PlaybackSettingsPage.qml:31
+#, kde-format
+msgctxt "@label:listbox Label for setting to select audio playback backend"
+msgid "Select audio backend"
+msgstr "Audio ijro backendini tanlaş"
+
+#: qml/Settings/PlaybackSettingsPage.qml:63
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Skip forward interval (in seconds)"
+msgstr "Oldinga ötkaşiş oraliği (soniyada)"
+
+#: qml/Settings/PlaybackSettingsPage.qml:76
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Skip backward interval (in seconds)"
+msgstr "Orqaga ötkaşiş oraliği (soniyada)"
+
+#: qml/Settings/PlaybackSettingsPage.qml:90
+#, kde-format
+msgctxt "@title Form header for settings related to the queue"
+msgid "Queue settings"
+msgstr "Navbat sozlamalari"
+
+#: qml/Settings/PlaybackSettingsPage.qml:100
+#, kde-format
+msgctxt "@option:check"
+msgid "Continue playing next episode after current one finishes"
+msgstr "Joriy epizod tugagandan söng keyingi epizodni ijro etişda davom etiş"
+
+#: qml/Settings/PlaybackSettingsPage.qml:115
+#, kde-format
+msgctxt "@option:check"
+msgid "Reset play position after an episode is played"
+msgstr "Epizod tinglangandan söng ijro joylaşuvini tiklaş"
+
+#: qml/Settings/PlaybackSettingsPage.qml:126
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Mark episodes as played when the given time is remaining (in seconds)"
+msgstr ""
+"Belgilangan vaqt qolganda epizodlarni tinglangan deb belgilaş (soniyada)"
+
+#: qml/Settings/SettingsView.qml:17
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Appearance"
+msgstr "Köriniş"
+
+#: qml/Settings/SettingsView.qml:23
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Playback"
+msgstr "Ijro"
+
+#: qml/Settings/SettingsView.qml:29
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Downloads"
+msgstr "Yuklanmalar"
+
+#: qml/Settings/SettingsView.qml:35
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: qml/Settings/SettingsView.qml:41
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Storage"
+msgstr "Saqlaş"
+
+#: qml/Settings/SettingsView.qml:47
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Synchronization"
+msgstr "Sinxronizatsiya"
+
+#: qml/Settings/SettingsView.qml:59
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "About Kasts"
+msgstr "Kasts haqida"
+
+#: qml/Settings/SettingsView.qml:62 qml/Settings/SettingsView.qml:69
+#, kde-format
+msgctxt "@title:group"
+msgid "About"
+msgstr "Haqida"
+
+#: qml/Settings/SettingsView.qml:66
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "About KDE"
+msgstr "KDE haqida"
+
+#: qml/Settings/StorageSettingsPage.qml:23
+#, kde-format
+msgctxt "@title Form header for settings related to storage paths"
+msgid "Storage path"
+msgstr "Saqlaş yöli"
+
+#: qml/Settings/StorageSettingsPage.qml:34
+#, kde-format
+msgctxt "@option:check"
+msgid "Use default path"
+msgstr "Standart yöldan foydalaniş"
+
+#: qml/Settings/StorageSettingsPage.qml:50
+#, kde-format
+msgctxt "@label showing path used for local storage"
+msgid "Storage path"
+msgstr "Saqlaş yöli"
+
+#: qml/Settings/StorageSettingsPage.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Select folder…"
+msgstr "Jildni tanlaş…"
+
+#: qml/Settings/StorageSettingsPage.qml:63
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Select Storage Path"
+msgstr "Saqlaş yölini tanlaş"
+
+#: qml/Settings/StorageSettingsPage.qml:70
+#, kde-format
+msgctxt ""
+"@title Form header for section showing information about local storage"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: qml/Settings/StorageSettingsPage.qml:77
+#, kde-format
+msgctxt "@label showing the storage space used by local podcast downloads"
+msgid "Podcast downloads"
+msgstr "Podkast yuklanmalari"
+
+#: qml/Settings/StorageSettingsPage.qml:78
+#: qml/Settings/StorageSettingsPage.qml:85
+#, kde-format
+msgctxt "@label Using <amount of bytes> of disk space"
+msgid "Using %1 of disk space"
+msgstr "Disk joyidan %1 işlatilmoqda"
+
+#: qml/Settings/StorageSettingsPage.qml:84
+#, kde-format
+msgctxt "@label showing the storage space used by the image cache"
+msgid "Image cache"
+msgstr "Rasm keşi"
+
+#: qml/Settings/StorageSettingsPage.qml:89
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear Cache"
+msgstr "Keşni tozalaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:37
+#, kde-format
+msgctxt "@label"
+msgid "Account"
+msgstr "Hisob"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:38
+#, kde-format
+msgctxt ""
+"@info:status Shows which sync account and sync server the user is logged into"
+msgid "Logged into account “%1” on server “%2”"
+msgstr "“%2” serveridagi “%1” hisobiga kirilgan"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:38
+#, kde-format
+msgctxt "@info:status"
+msgid "Syncing disabled"
+msgstr "Sinxronlaş öçirilgan"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Logout"
+msgstr "Çiqiş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Login"
+msgstr "Kiriş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:52
+#, kde-format
+msgctxt "@label"
+msgid "Sync manually"
+msgstr "Qölda sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Sync Now"
+msgstr "Hozir sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:67
+#, kde-format
+msgctxt "@info:status"
+msgid "Last full sync with server"
+msgstr "Server bilan oxirgi töliq sinxronizatsiya"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:75
+#, kde-format
+msgctxt "@info:status"
+msgid "Last quick upload to sync server"
+msgstr "Sinxronizatsiya serveriga oxirgi tezkor yuklaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:81
+#, kde-format
+msgctxt "@title Form header for settings related to automatic syncing"
+msgid "Automatic syncing"
+msgstr "Avtomatik sinxronizatsiya"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:91
+#, kde-format
+msgctxt "@option:check"
+msgid "Do full sync on startup"
+msgstr "Işga tuşganda töliq sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:101
+#, kde-format
+msgctxt "@option:check"
+msgid "Do full sync when fetching podcasts"
+msgstr "Podkastlarni olişda töliq sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:111
+#, kde-format
+msgctxt "@option:check"
+msgid "Upload episode play positions on play/pause toggle"
+msgstr "Ijro/pauza almaştirilganda epizod ijro joylaşuvlarini yuklaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:120
+#, kde-format
+msgctxt "@title Form header for advanced settings related to syncing"
+msgid "Advanced options"
+msgstr "Qöşimça parametrlar"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:129
+#, kde-format
+msgctxt "@label"
+msgid "Fetch all episode states from server"
+msgstr "Barça epizod holatlarini serverdan oliş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:132
+#, kde-format
+msgctxt "@action:button"
+msgid "Fetch"
+msgstr "Oliş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:144
+#, kde-format
+msgctxt "@label"
+msgid "Push all local episode states to server"
+msgstr "Barça mahalliy epizod holatlarini serverga yuboriş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:148
+#, kde-format
+msgctxt "@action:button"
+msgid "Push"
+msgstr "Yuboriş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:186
+#, kde-format
+msgctxt "@label"
+msgid "Push all local episode states to server?"
+msgstr "Barça mahalliy epizod holatlari serverga yuborilsinmi?"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:210
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Please note that pushing the playback state of all local episodes to the "
+"server might take a very long time and/or might overload the server. Also "
+"note that this action will overwrite all existing episode states on the "
+"server.\n"
+"\n"
+"Continue?"
+msgstr ""
+"Eʼtibor bering, barça mahalliy epizodlarning ijro holatini serverga yuboriş "
+"juda köp vaqt olişi va/yoki serverni ortiqça yuklaşi mumkin. Şuningdek, uşbu "
+"amal serverdagi barça mavjud epizod holatlarini ustidan yozib yuboradi.\n"
+"\n"
+"Davom etilsinmi?"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:234
+#, kde-format
+msgctxt "@label"
+msgid "Select Sync Provider"
+msgstr "Sinxronizatsiya provayderini tanlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:242
+#, kde-format
+msgctxt "@label"
+msgid "gpodder.net"
+msgstr "gpodder.net"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:243
+#, kde-format
+msgctxt "@label"
+msgid "Synchronize with official gpodder.net server"
+msgstr "Rasmiy gpodder.net serveri bilan sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:248
+#, kde-format
+msgctxt "@label"
+msgid "GPodder Nextcloud"
+msgstr "GPodder Nextcloud"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:249
+#, kde-format
+msgctxt "@label"
+msgid "Synchronize with GPodder Nextcloud app"
+msgstr "GPodder Nextcloud ilovasi bilan sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:296
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Sync Login Credentials"
+msgstr "Sinxronizatsiya kiriş maʼlumotlari"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:329
+#, kde-format
+msgctxt "@label"
+msgid "Sync with GPodder Nextcloud app"
+msgstr "GPodder Nextcloud ilovasi bilan sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:329
+#, kde-format
+msgctxt "@label"
+msgid "Sync with gpodder.net service"
+msgstr "gpodder.net xizmati bilan sinxronlaş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:339
+#, kde-format
+msgctxt "@label argument is a weblink"
+msgid ""
+"Sync with a Nextcloud server that has the GPodder Sync app installed: %1.<br/"
+">It is advised to manually create an app password for Kasts through the web "
+"interface and use those credentials."
+msgstr ""
+"GPodder Sync ilovasi örnatilgan Nextcloud serveri bilan sinxronlang: %1.<br/"
+">Veb-interfeys orqali Kasts uçun qölda ilova parolini yaratiş va öşa "
+"maʼlumotlardan foydalaniş tavsiya etiladi."
+
+#: qml/Settings/SynchronizationSettingsPage.qml:339
+#, kde-format
+msgctxt "@label argument is a weblink"
+msgid "If you don't already have an account, you should first create one at %1"
+msgstr "Agar hisobingiz bölmasa, avval %1 manzilida hisob yaratişingiz kerak"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:351
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:362
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Password:"
+msgstr "Parol:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:377
+#, kde-format
+msgctxt "@option:check"
+msgid "Use custom server"
+msgstr "Maxsus serverdan foydalaniş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:382
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Hostname:"
+msgstr "Xost nomi:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:417
+#, kde-format
+msgctxt "@title"
+msgid "Device Sync Settings"
+msgstr "Qurilma sinxronizatsiya sozlamalari"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:427
+#, kde-format
+msgctxt "@action:button"
+msgid "Create a new device"
+msgstr "Yangi qurilma yaratiş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:433
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Device Name:"
+msgstr "Qurilma nomi:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:443
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Device Description:"
+msgstr "Qurilma tavsifi:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:452
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Device Type:"
+msgstr "Qurilma turi:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:461
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "other"
+msgstr "boşqa"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:465
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "desktop"
+msgstr "iş stoli"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:469
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "laptop"
+msgstr "noutbuk"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:473
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "server"
+msgstr "server"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:477
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "mobile"
+msgstr "mobil"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:485
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Device"
+msgstr "Qurilma yaratiş"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:502
+#, kde-format
+msgctxt "@label"
+msgid "or select an existing device"
+msgstr "yoki mavjud qurilmani tanlang"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:549
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Device Sync Settings"
+msgstr "Qurilma sinxronizatsiya sozlamalari"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:575
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Should all podcast subscriptions on this gpodder.net account be synced "
+"across all devices?\n"
+"If you don't know what this means, you should probably select “Ok”."
+msgstr ""
+"Uşbu gpodder.net hisobidagi barça podkast obunalari barça qurilmalarda "
+"sinxronlansinmi?\n"
+"Agar bu nimani anglatişini bilmasangiz, ehtimol «Ok» ni tanlaşingiz kerak."
+
+#: qml/Settings/SynchronizationSettingsPage.qml:597
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Sync Now?"
+msgstr "Hozir sinxronlansinmi?"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:621
+#, kde-format
+msgctxt "@label"
+msgid "Perform the first sync now?"
+msgstr "Birinçi sinxronizatsiya hozir bajarilsinmi?"
+
+#: qml/SleepTimerDialog.qml:20
+#, kde-format
+msgid "Sleep Timer"
+msgstr "Uyqu taymeri"
+
+#: qml/SleepTimerDialog.qml:30
+#, kde-format
+msgid "Start"
+msgstr "Boşlaş"
+
+#: qml/SleepTimerDialog.qml:57
+#, kde-format
+msgid "Status: Active"
+msgstr "Holat: Faol"
+
+#: qml/SleepTimerDialog.qml:57
+#, kde-format
+msgid "Status: Inactive"
+msgstr "Holat: Nofaol"
+
+#: qml/SleepTimerDialog.qml:63
+#, kde-format
+msgid "Remaining time: %1"
+msgstr "Qolgan vaqt: %1"
+
+#: qml/SleepTimerDialog.qml:82
+#, kde-format
+msgid "Seconds"
+msgstr "Soniya"
+
+#: qml/SleepTimerDialog.qml:88
+#, kde-format
+msgid "Minutes"
+msgstr "Daqiqa"
+
+#: qml/SleepTimerDialog.qml:94
+#, kde-format
+msgid "Hours"
+msgstr "Soat"
+
+#: qml/SyncPasswordOverlay.qml:24
+#, kde-format
+msgid "Sync Password Required"
+msgstr "Sinxronizatsiya paroli talab qilinadi"
+
+#: qml/SyncPasswordOverlay.qml:47
+#, kde-format
+msgid ""
+"The password for user “%1” on Nextcloud server “%2” could not be retrieved."
+msgstr ""
+"“%2” Nextcloud serveridagi “%1” foydalanuvçisi uçun parolni olib bölmadi."
+
+#: qml/SyncPasswordOverlay.qml:47
+#, kde-format
+msgid "The password for user “%1” on “gpodder.net” could not be retrieved."
+msgstr "“gpodder.net” dagi “%1” foydalanuvçisi uçun parolni olib bölmadi."
+
+#: qml/SyncPasswordOverlay.qml:54
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#: qml/UpdateNotification.qml:91 qml/UpdateNotification.qml:92
+#, kde-format
+msgid "Abort"
+msgstr "Bekor qiliş"
+
+#: qml/VolumeSlider.qml:46
+#, kde-format
+msgctxt "Volume as a percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: sync/sync.cpp:185
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: sync/sync.cpp:208
+#, kde-format
+msgctxt ""
+"Suggested description for this device on gpodder sync service; argument is "
+"the hostname"
+msgid "Kasts on %1"
+msgstr "%1 dagi Kasts"
+
+#: sync/sync.cpp:299
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not log into GPodder-nextcloud server; error: %1"
+msgstr "GPodder-nextcloud serveriga kirib bölmadi; xato: %1"
+
+#: sync/sync.cpp:334
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not log into GPodder server; error: %1"
+msgstr "GPodder serveriga kirib bölmadi; xato: %1"
+
+#: sync/sync.cpp:475
+#, kde-format
+msgctxt "@info:status %1 is the file name"
+msgid "I/O denied: Cannot save password to file %1"
+msgstr "Kiriş/çiqiş rad etildi: Parolni %1 fayliga saqlab bölmadi"
+
+#: sync/sync.cpp:552
+#, kde-format
+msgctxt "@info:status %1 is the file name"
+msgid "I/O denied: Cannot access password file %1"
+msgstr "Kiriş/çiqiş rad etildi: %1 parol fayliga kirib bölmadi"
+
+#: sync/sync.cpp:629
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not create GPodder device; error: %1"
+msgstr "GPodder qurilmasini yaratib bölmadi; xato: %1"
+
+#: sync/sync.cpp:651
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not retrieve synced device status; error: %1"
+msgstr "Sinxronlangan qurilma holatini olib bölmadi; xato: %1"
+
+#: sync/sync.cpp:698
+#, kde-format
+msgctxt "@info:status %1 is the device name, %2 is the error message"
+msgid "Could not retrieve subscriptions for device %1; error: %2"
+msgstr "%1 qurilmasi uçun obunalarni olib bölmadi; xato: %2"
+
+#: sync/sync.cpp:716
+#, kde-format
+msgctxt "@info:status %1 is the device name, %2 is the error message"
+msgid "Could not upload subscriptions for device %1; error: %2"
+msgstr "%1 qurilmasi uçun obunalarni yuklab bölmadi; xato: %2"
+
+#: sync/sync.cpp:771
+#, kde-format
+msgctxt ""
+"@info:status Error message notification. First argument is an already "
+"translated error description; the second argument is the raw error string "
+"from the underlying task."
+msgid "%1; error: %2"
+msgstr "%1; xato: %2"
+
+#: sync/syncjob.cpp:65
+#, kde-format
+msgid "Could not retrieve subscription updates from server"
+msgstr "Serverdan obuna yangilanişlarini olib bölmadi"
+
+#: sync/syncjob.cpp:68
+#, kde-format
+msgid "Could not upload subscription changes to server"
+msgstr "Obuna özgarişlarini serverga yuklab bölmadi"
+
+#: sync/syncjob.cpp:71
+#, kde-format
+msgid "Could not retrieve episode updates from server"
+msgstr "Serverdan epizod yangilanişlarini olib bölmadi"
+
+#: sync/syncjob.cpp:74
+#, kde-format
+msgid "Could not upload episode updates to server"
+msgstr "Epizod yangilanişlarini serverga yuklab bölmadi"
+
+#: sync/syncjob.cpp:77
+#, kde-format
+msgid "Internal data error"
+msgstr "Içki maʼlumotlar xatosi"
+
+#: sync/syncjob.cpp:872
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Start sync"
+msgstr "(%2 dan %1-qadam) Sinxronizatsiyani boşlaş"
+
+#: sync/syncjob.cpp:875
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Requesting remote subscription updates"
+msgstr "(%2 dan %1-qadam) Masofaviy obuna yangilanişlari söralmoqda"
+
+#: sync/syncjob.cpp:878
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Uploading local subscription updates"
+msgstr "(%2 dan %1-qadam) Mahalliy obuna yangilanişlari yuklanmoqda"
+
+#: sync/syncjob.cpp:882
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %3 of %4) Updated %2 of %1 podcast"
+msgid_plural "(Step %3 of %4) Updated %2 of %1 podcasts"
+msgstr[0] "(%4 dan %3-qadam) %1 ta podkastdan %2 tasi yangilandi"
+msgstr[1] "(%4 dan %3-qadam) %1 ta podkastdan %2 tasi yangilandi"
+
+#: sync/syncjob.cpp:890
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Requesting remote episode updates"
+msgstr "(%2 dan %1-qadam) Masofaviy epizod yangilanişlari söralmoqda"
+
+#: sync/syncjob.cpp:893
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Applying remote episode changes"
+msgstr "(%2 dan %1-qadam) Masofaviy epizod özgarişlari qöllanmoqda"
+
+#: sync/syncjob.cpp:896
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Uploading local episode updates"
+msgstr "(%2 dan %1-qadam) Mahalliy epizod yangilanişlari yuklanmoqda"
+
+#: sync/syncjob.cpp:899
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Finished sync"
+msgstr "(%2 dan %1-qadam) Sinxronizatsiya yakunlandi"
+
+#: sync/syncjob.cpp:902
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "Sync aborted"
+msgstr "Sinxronizatsiya bekor qilindi"
+
+#: sync/syncjob.cpp:906
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "Sync finished with error"
+msgstr "Sinxronizatsiya xato bilan yakunlandi"
+
+#: utils/enclosuredownloadjob.cpp:64
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "Download of episode %1 not allowed on metered connection"
+msgstr "Tariflangan ulanişda %1 epizodini yuklab olişga ruxsat berilmagan"
+
+#: utils/enclosuredownloadjob.cpp:68
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "No network connection while attempting to download episode %1"
+msgstr "%1 epizodini yuklab olişga urinişda tarmoq ulanişi yöq"
+
+#: utils/enclosuredownloadjob.cpp:93
+#, kde-format
+msgctxt "%1 is the title of the episode being downloaded"
+msgid "Downloading %1"
+msgstr "%1 yuklab olinmoqda"
+
+#: utils/entryutils.cpp:247
+#, kde-format
+msgctxt ""
+"%1 and %2 are episode or podcast author names, used when there are exactly "
+"two authors"
+msgid "%1 and %2"
+msgstr "%1 va %2"
+
+#: utils/entryutils.cpp:254
+#, kde-format
+msgctxt ""
+"%1 is a comma-separated list of episode or podcast author names, %2 is the "
+"last author name"
+msgid "%1, and %2"
+msgstr "%1 va %2"
+
+#: utils/storagemanager.cpp:99
+#, kde-format
+msgctxt ""
+"@info:status %1 is the old storage path, %2 is the new storage path, %3 is "
+"the error message"
+msgid "Error moving storage path from %1 to %2; error: %3"
+msgstr "Saqlaş yölini %1 dan %2 ga köçirişda xato; xato: %3"
+
+#: utils/storagemovejob.cpp:58
+#, kde-format
+msgid "Destination path not writable"
+msgstr "Manzil yölini yozib bölmaydi"
+
+#: utils/storagemovejob.cpp:75 utils/storagemovejob.cpp:96
+#, kde-format
+msgid "Operation aborted by user"
+msgstr "Amal foydalanuvçi tomonidan bekor qilindi"
+
+#: utils/storagemovejob.cpp:112
+#, kde-format
+msgid "An error occurred while copying data"
+msgstr "Maʼlumotlarni nusxalaşda xatolik yuz berdi"
+
+#: utils/systrayicon.cpp:27
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Kasts\n"
+"Middle-click to play/pause"
+msgstr ""
+"Kasts\n"
+"Ijro/pauza uçun örta tugmani bosing"
+
+#: utils/systrayicon.cpp:53
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Seek Backward"
+msgstr "Orqaga suriş"
+
+#: utils/systrayicon.cpp:65
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Play"
+msgstr "Ijro etiş"
+
+#: utils/systrayicon.cpp:73
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pause"
+msgstr "Pauza"
+
+#: utils/systrayicon.cpp:92
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Seek Forward"
+msgstr "Oldinga suriş"
+
+#: utils/systrayicon.cpp:104
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Skip Forward"
+msgstr "Oldinga ötkaşiş"
+
+#: utils/systrayicon.cpp:119
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: utils/updatefeedjob.cpp:182
+#, kde-format
+msgctxt "@info:status %1 is the podcast url, %2 is the error message"
+msgid "Error retrieving podcast: %1; error: %2"
+msgstr "Podkastni olişda xato: %1; xato: %2"

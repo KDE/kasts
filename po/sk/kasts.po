@@ -1464,12 +1464,10 @@ msgid "Maximum number of parallel episode downloads"
 msgstr "Maximum počet parallel episode downloads"
 
 #: qml/Settings/DownloadSettingsPage.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related automated podcast updates"
-#| msgid "Automated actions"
+#, kde-format
 msgctxt "@title Form header for settings related to automated podcast updates"
 msgid "Automated feed actions"
-msgstr "Automatické akcie"
+msgstr "Automatické akcie kanálov"
 
 #: qml/Settings/DownloadSettingsPage.qml:68
 #, kde-format
@@ -1529,12 +1527,10 @@ msgstr ""
 "poslednej aktualizácie zmenil"
 
 #: qml/Settings/DownloadSettingsPage.qml:138
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related automated podcast updates"
-#| msgid "Automated actions"
+#, kde-format
 msgctxt "@title Form header for settings related to automated episode updates"
 msgid "Automated new episode actions"
-msgstr "Automatické akcie"
+msgstr "Automatické akcie nových epizód"
 
 #: qml/Settings/DownloadSettingsPage.qml:148
 #, kde-format
@@ -1552,7 +1548,7 @@ msgstr "Stiahnuť"
 #, kde-format
 msgctxt "@title Form header for settings related to automated episode removal"
 msgid "Automated episode removal"
-msgstr ""
+msgstr "Automatické odstraňovanie epizód"
 
 #: qml/Settings/DownloadSettingsPage.qml:183
 #, kde-format
@@ -1579,32 +1575,28 @@ msgid "Delete at next startup"
 msgstr "Delete at next startup"
 
 #: qml/Settings/DownloadSettingsPage.qml:212
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@option:check Option in settings"
 msgid "Keep favorite episodes"
-msgstr "Epizódy"
+msgstr "Ponechať obľúbené epizódy"
 
 #: qml/Settings/DownloadSettingsPage.qml:213
 #, kde-format
 msgctxt "@info Description related to the keepFavorites setting"
 msgid "Favorite episodes will not be deleted automatically"
-msgstr ""
+msgstr "Obľúbené epizódy sa nebudú automaticky odstraňovať"
 
 #: qml/Settings/DownloadSettingsPage.qml:226
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Filter episodes by status"
+#, kde-format
 msgctxt "@option:check Option in settings"
 msgid "Delete episodes based on age"
-msgstr "Filter episodes by status"
+msgstr "Odstraňovať epizódy podľa veku"
 
 #: qml/Settings/DownloadSettingsPage.qml:237
 #, kde-format
 msgctxt "@label:spinbox related to the autoDeleteOnAge setting"
 msgid "Number of days before downloads are deleted"
-msgstr ""
+msgstr "Počet dní, po ktorých sa stiahnuté súbory odstránia"
 
 #: qml/Settings/DownloadSettingsPage.qml:251
 #, kde-format
