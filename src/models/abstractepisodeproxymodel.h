@@ -40,7 +40,7 @@ public:
     };
     Q_ENUM(SearchFlag)
     Q_DECLARE_FLAGS(SearchFlags, SearchFlag)
-    Q_FLAGS(SearchFlags)
+    Q_FLAG(SearchFlags)
 
     enum SortType {
         DateDescending = 0,
