@@ -134,6 +134,7 @@ AddonDelegates.RoundedItemDelegate {
         const flags = (root.listViewObject.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
         root.listViewObject.selectionModel.select(modelIndex, flags);
         root.listViewObject.currentIndex = root.index;
+        forceActiveFocus();
 
         if (!root.listViewObject.selectionMode) {
             // only mark pure rss feeds as read + not new;

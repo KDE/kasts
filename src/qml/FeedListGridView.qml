@@ -87,7 +87,7 @@ GridView {
             selectRelative(columns, event.modifiers == Qt.ShiftModifier);
             return;
         case Qt.Key_PageUp:
-            if (!atYBeginning) {
+            {
                 const targetIndex = Math.min(Math.max(0, indexAt(0, contentY + 1)), count - 1);
                 if (currentIndex > -1) {
                     selectRelative(targetIndex - currentIndex, event.modifiers == Qt.ShiftModifier);
@@ -98,7 +98,7 @@ GridView {
             }
             return;
         case Qt.Key_PageDown:
-            if (!atYEnd) {
+            {
                 const targetIndex = Math.min(Math.max(0, indexAt(0, contentY + height - 1)), count - 1);
                 if (currentIndex > -1) {
                     selectRelative(targetIndex - currentIndex, event.modifiers == Qt.ShiftModifier);
@@ -109,24 +109,20 @@ GridView {
             }
             return;
         case Qt.Key_Home:
-            if (!atYBeginning) {
-                if (currentIndex > -1) {
-                    selectRelative(-currentIndex, event.modifiers == Qt.ShiftModifier);
-                    currentIndex = 0;
-                }
-                positionViewAtBeginning();
-                event.accepted = true;
+            if (currentIndex > -1) {
+                selectRelative(-currentIndex, event.modifiers == Qt.ShiftModifier);
+                currentIndex = 0;
             }
+            positionViewAtBeginning();
+            event.accepted = true;
             return;
         case Qt.Key_End:
-            if (!atYEnd) {
-                if (currentIndex > -1) {
-                    selectRelative(count - 1 - currentIndex, event.modifiers == Qt.ShiftModifier);
-                    currentIndex = count - 1;
-                }
-                positionViewAtEnd();
-                event.accepted = true;
+            if (currentIndex > -1) {
+                selectRelative(count - 1 - currentIndex, event.modifiers == Qt.ShiftModifier);
+                currentIndex = count - 1;
             }
+            positionViewAtEnd();
+            event.accepted = true;
             return;
         default:
             break;

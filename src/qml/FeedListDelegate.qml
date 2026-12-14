@@ -53,15 +53,20 @@ Controls.ItemDelegate {
         return listView.selectionModel.rowIntersectsSelection(index);
     }
 
+    // disable hover on tablet and mobile; this makes it consistent with other
+    // Kirigami components like RoundedItemDelegate
+    hoverEnabled: !Kirigami.Settings.hasTransientTouchInput
+
     highlighted: selected
     implicitWidth: root.cardSize + 2 * root.cardMargin
     implicitHeight: root.cardSize + 2 * root.cardMargin
 
-    onClicked: {
+    function delegateTapped(): void {
         const modelIndex = root.listView.model.index(root.index, 0);
         const flags = (root.listView.selectionMode ? ItemSelectionModel.Toggle : ItemSelectionModel.ClearAndSelect) | ItemSelectionModel.Rows;
         root.listView.selectionModel.select(modelIndex, flags);
         root.listView.currentIndex = root.index;
+        forceActiveFocus();
 
         if (!root.listView.selectionMode) {
             openPodcast();
@@ -75,9 +80,9 @@ Controls.ItemDelegate {
     Accessible.role: Accessible.Button
     Accessible.name: name
     Accessible.onPressAction: {
-        clicked();
+        delegateTapped();
     }
-    Keys.onReturnPressed: clicked()
+    Keys.onReturnPressed: delegateTapped()
 
     function openPodcast(): void {
         (Controls.ApplicationWindow.window as Main).lastFeeduid = root.feeduid;
@@ -187,7 +192,7 @@ Controls.ItemDelegate {
                     const item = root.listView.contextMenu.createObject(root.Controls.Overlay.overlay);
                     (item as AddonComponents.ConvergentContextMenu).popup();
                 } else if (button == Qt.LeftButton || button == Qt.NoButton) {
-                    root.clicked();
+                    root.delegateTapped();
                 }
             }
 
