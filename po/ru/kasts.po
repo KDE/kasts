@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2026-11-24 08:11+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -87,13 +87,13 @@ msgid "Open"
 msgstr "Открыть"
 
 #: kmediasession/example-app/qml/Main.qml:103 qml/ChapterListDelegate.qml:47
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:446
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:490
 #, kde-format
 msgid "Play"
 msgstr "Воспроизвести"
 
 #: kmediasession/example-app/qml/Main.qml:111
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:469
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:513
 #, kde-format
 msgid "Pause"
 msgstr "Приостановить"
@@ -546,7 +546,7 @@ msgstr "Название выпуска отсутствует"
 msgid "No episode loaded"
 msgstr "Ни один выпуск не загружен"
 
-#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:88 qml/KastsGlobalDrawer.qml:87
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:94 qml/KastsGlobalDrawer.qml:87
 #, kde-format
 msgctxt "@title of page allowing to search for new podcasts online"
 msgid "Discover"
@@ -558,12 +558,12 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Выбрать службу поиска"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
 #, kde-format
 msgid "Subscribe"
 msgstr "Подписаться"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
 #, kde-format
 msgid "Subscribed"
 msgstr "Оформлена подписка"
@@ -662,7 +662,7 @@ msgctxt "@action:intoolbar"
 msgid "Label as \"New\""
 msgstr "Добавить подпись «Новый»"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:370
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:350
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to remove the \"favorite\" property of a podcast "
@@ -670,7 +670,7 @@ msgctxt ""
 msgid "Remove from Favorites"
 msgstr "Удалить из избранного"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:360
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:340
 #, kde-format
 msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
 msgid "Add to Favorites"
@@ -694,32 +694,46 @@ msgctxt "@info:status"
 msgid "Link Copied"
 msgstr "Ссылка скопирована"
 
-#: qml/EpisodeListPage.qml:20 qml/KastsGlobalDrawer.qml:107
+#: qml/EpisodeListPage.qml:21 qml/KastsGlobalDrawer.qml:107
 #: qml/Mobile/BottomToolbar.qml:43
 #, kde-format
 msgctxt "@title of page with list of podcast episodes"
 msgid "Episodes"
 msgstr "Выпуски"
 
-#: qml/EpisodeListPage.qml:44
+#: qml/EpisodeListPage.qml:45
 #, kde-format
 msgid "Refresh All Podcasts"
 msgstr "Обновить все подкасты"
 
-#: qml/EpisodeListPage.qml:50 qml/FeedDetailsPage.qml:74
-#: qml/FeedListPage.qml:121
+#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
+#: qml/FeedListPage.qml:127
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
 msgstr "Искать"
 
-#: qml/EpisodeListPage.qml:78 qml/FeedDetailsPage.qml:95
+#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:97
 #, kde-format
 msgctxt "@label:textbox Placeholder text for episode search field"
 msgid "Search episodes…"
 msgstr "Найти выпуски…"
 
-#: qml/EpisodeListPage.qml:93 qml/FeedDetailsPage.qml:322
+#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
+#: qml/FeedListPage.qml:176 qml/QueuePage.qml:91
+#, kde-format
+msgctxt "@info:status"
+msgid "Selection Mode: Click on items to select or deselect them."
+msgstr ""
+
+#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
+#: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
+#, kde-format
+msgctxt "@action:button to exit selection mode"
+msgid "Exit"
+msgstr ""
+
+#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
 msgid "No episodes available"
 msgstr "Нет доступных выпусков"
@@ -746,48 +760,48 @@ msgstr "Очистить все ошибки"
 msgid "Show Error Log"
 msgstr "Показать журнал ошибок"
 
-#: qml/FeedDetailsPage.qml:32 qml/FeedListDelegate.qml:268
+#: qml/FeedDetailsPage.qml:32
 #, kde-format
 msgid "Podcast Details"
 msgstr "Сведения о подкасте"
 
-#: qml/FeedDetailsPage.qml:130
+#: qml/FeedDetailsPage.qml:150
 #, kde-format
 msgctxt "by <author(s)>"
 msgid "by %1"
 msgstr "%1"
 
-#: qml/FeedDetailsPage.qml:161
+#: qml/FeedDetailsPage.qml:181
 #, kde-format
 msgid "Refresh Podcast"
 msgstr "Обновить подкаст"
 
-#: qml/FeedDetailsPage.qml:180
+#: qml/FeedDetailsPage.qml:200
 #, kde-format
 msgid "Show Details"
 msgstr "Показать подробности"
 
-#: qml/FeedDetailsPage.qml:243
+#: qml/FeedDetailsPage.qml:263
 #, kde-format
 msgid "Podcast URL:"
 msgstr "URL-адрес подкаста:"
 
-#: qml/FeedDetailsPage.qml:263
+#: qml/FeedDetailsPage.qml:283
 #, kde-format
 msgid "Weblink:"
 msgstr "Веб-ссылка:"
 
-#: qml/FeedDetailsPage.qml:282
+#: qml/FeedDetailsPage.qml:302
 #, kde-format
 msgid "Subscribed since: %1"
 msgstr "Подписка оформлена: %1"
 
-#: qml/FeedDetailsPage.qml:292
+#: qml/FeedDetailsPage.qml:312
 #, kde-format
 msgid "Last updated: %1"
 msgstr "Последнее обновление: %1"
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:322
 #, kde-format
 msgid "1 Episode"
 msgid_plural "%1 Episodes"
@@ -796,7 +810,7 @@ msgstr[1] "%1 выпуска"
 msgstr[2] "%1 выпусков"
 msgstr[3] "%1 выпуск"
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:322
 #, kde-format
 msgid "1 Unplayed"
 msgid_plural "%1 Unplayed"
@@ -805,56 +819,19 @@ msgstr[1] "%1 невоспроизведённых"
 msgstr[2] "%1 невоспроизведённых"
 msgstr[3] "%1 невоспроизведённый"
 
-#: qml/FeedListDelegate.qml:279
-#, kde-format
-msgid "Remove Podcast"
-msgstr "Удалить подкаст"
-
-#: qml/FeedListGridView.qml:34
-#, kde-format
-msgctxt "@info Placeholder message for empty podcast list"
-msgid "No podcasts added yet"
-msgstr "Подкасты ещё не добавлены"
-
-#: qml/FeedListGridView.qml:34
-#, kde-format
-msgctxt ""
-"@info Placeholder message for podcast list when no podcast matches the "
-"search criteria"
-msgid "No podcasts found"
-msgstr "Подкасты не найдены"
-
-#: qml/FeedListGridView.qml:35
-#, kde-format
-msgctxt "@info:tipoftheday"
-msgid "Get started by adding podcasts:"
-msgstr "Начните, добавив подкасты:"
-
-#: qml/FeedListGridView.qml:49
-#, kde-format
-msgctxt "@action:button"
-msgid "Search Online"
-msgstr "Найти в Интернете"
-
-#: qml/FeedListGridView.qml:76
-#, kde-format
-msgctxt "@action:button"
-msgid "Synchronize"
-msgstr "Синхронизировать"
-
-#: qml/FeedListGridView.qml:214
+#: qml/FeedListGridView.qml:160
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Select All"
 msgstr "Выбрать все"
 
-#: qml/FeedListGridView.qml:224
+#: qml/FeedListGridView.qml:170
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Deselect All"
 msgstr "Отменить выбор"
 
-#: qml/FeedListGridView.qml:234
+#: qml/FeedListGridView.qml:180
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Podcast"
@@ -864,90 +841,128 @@ msgstr[1] "Удалить подкасты"
 msgstr[2] "Удалить подкасты"
 msgstr[3] "Удалить подкаст"
 
-#: qml/FeedListGridView.qml:258
+#: qml/FeedListGridView.qml:199
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr "Сведения о подкасте"
 
-#: qml/FeedListPage.qml:23 qml/KastsGlobalDrawer.qml:97
+#: qml/FeedListGridView.qml:213 qml/GenericEntryListView.qml:405
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Enter Selection Mode"
+msgstr ""
+
+#: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
 #, kde-format
 msgctxt "@title of page with list of podcast subscriptions"
 msgid "Subscriptions"
 msgstr "Подписки"
 
-#: qml/FeedListPage.qml:95 qml/QueuePage.qml:39
+#: qml/FeedListPage.qml:101 qml/QueuePage.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh All Podcasts"
 msgstr "Обновить все подкасты"
 
-#: qml/FeedListPage.qml:101
+#: qml/FeedListPage.qml:107
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Add Podcast…"
 msgstr "Добавить подкаст…"
 
-#: qml/FeedListPage.qml:110
+#: qml/FeedListPage.qml:116
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
 msgid "Sort"
 msgstr "Сортировка"
 
-#: qml/FeedListPage.qml:112
+#: qml/FeedListPage.qml:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort subscriptions"
 msgstr "Выберите способ сортировки подписок"
 
-#: qml/FeedListPage.qml:126
+#: qml/FeedListPage.qml:132
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Import Podcasts…"
 msgstr "Импорт подкастов…"
 
-#: qml/FeedListPage.qml:132
+#: qml/FeedListPage.qml:138
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export Podcasts…"
 msgstr "Экспорт подкастов…"
 
-#: qml/FeedListPage.qml:159
+#: qml/FeedListPage.qml:167
 #, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search subscriptions…"
 msgstr "Поиск подписок…"
 
-#: qml/FeedListPage.qml:169
+#: qml/FeedListPage.qml:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Podcasts"
 msgstr "Импорт подкастов"
 
-#: qml/FeedListPage.qml:171 qml/FeedListPage.qml:179
+#: qml/FeedListPage.qml:196 qml/FeedListPage.qml:204
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "OPML Files (*.opml)"
 msgstr "Файлы OPML (*.opml)"
 
-#: qml/FeedListPage.qml:171
+#: qml/FeedListPage.qml:196
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "XML Files (*.xml)"
 msgstr "Файлы XML (*.xml)"
 
-#: qml/FeedListPage.qml:171 qml/FeedListPage.qml:179
+#: qml/FeedListPage.qml:196 qml/FeedListPage.qml:204
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "All Files (*)"
 msgstr "Все файлы (*)"
 
-#: qml/FeedListPage.qml:177
+#: qml/FeedListPage.qml:202
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Podcasts"
 msgstr "Экспорт подкастов"
+
+#: qml/FeedListPage.qml:226
+#, kde-format
+msgctxt "@info Placeholder message for empty podcast list"
+msgid "No podcasts added yet"
+msgstr "Подкасты ещё не добавлены"
+
+#: qml/FeedListPage.qml:226
+#, kde-format
+msgctxt ""
+"@info Placeholder message for podcast list when no podcast matches the "
+"search criteria"
+msgid "No podcasts found"
+msgstr "Подкасты не найдены"
+
+#: qml/FeedListPage.qml:227
+#, kde-format
+msgctxt "@info:tipoftheday"
+msgid "Get started by adding podcasts:"
+msgstr "Начните, добавив подкасты:"
+
+#: qml/FeedListPage.qml:244
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Online"
+msgstr "Найти в Интернете"
+
+#: qml/FeedListPage.qml:271
+#, kde-format
+msgctxt "@action:button"
+msgid "Synchronize"
+msgstr "Синхронизировать"
 
 #: qml/FilterInlineMessage.qml:34
 #, kde-format
@@ -961,22 +976,22 @@ msgctxt "@info:status Name of the filter which is active on the ListView"
 msgid "Active filter: %1"
 msgstr "Активный фильтр: %1"
 
-#: qml/GenericEntryDelegate.qml:279
+#: qml/GenericEntryDelegate.qml:323
 #, kde-format
 msgid "Played"
 msgstr "Воспроизведённый"
 
-#: qml/GenericEntryDelegate.qml:279
+#: qml/GenericEntryDelegate.qml:323
 #, kde-format
 msgid "Read"
 msgstr "Прочитанный"
 
-#: qml/GenericEntryDelegate.qml:285
+#: qml/GenericEntryDelegate.qml:329
 #, kde-format
 msgid "New"
 msgstr "Новый"
 
-#: qml/GenericEntryDelegate.qml:323
+#: qml/GenericEntryDelegate.qml:367
 #, kde-format
 msgctxt ""
 "@info:tooltip Tooltip for an icon that can be displayed on an episode list "
@@ -988,32 +1003,32 @@ msgstr ""
 "Этот выпуск удалён из RSS-канала подкаста автором. Загрузка и потоковая "
 "передача этого выпуска могут не работать."
 
-#: qml/GenericEntryDelegate.qml:406 qml/GenericEntryListView.qml:311
+#: qml/GenericEntryDelegate.qml:450 qml/GenericEntryListView.qml:292
 #, kde-format
 msgid "Remove from Queue"
 msgstr "Удалить из очереди"
 
-#: qml/GenericEntryDelegate.qml:415 qml/GenericEntryListView.qml:380
+#: qml/GenericEntryDelegate.qml:459 qml/GenericEntryListView.qml:360
 #, kde-format
 msgid "Download"
 msgstr "Загрузить"
 
-#: qml/GenericEntryDelegate.qml:425
+#: qml/GenericEntryDelegate.qml:469
 #, kde-format
 msgid "Cancel Download"
 msgstr "Отменить загрузку"
 
-#: qml/GenericEntryDelegate.qml:432
+#: qml/GenericEntryDelegate.qml:476
 #, kde-format
 msgid "Delete Download"
 msgstr "Удалить загруженные данные"
 
-#: qml/GenericEntryDelegate.qml:439 qml/GenericEntryListView.qml:300
+#: qml/GenericEntryDelegate.qml:483 qml/GenericEntryListView.qml:282
 #, kde-format
 msgid "Add to Queue"
 msgstr "Добавить в очередь"
 
-#: qml/GenericEntryDelegate.qml:456 qml/GenericEntryListView.qml:408
+#: qml/GenericEntryDelegate.qml:500 qml/GenericEntryListView.qml:391
 #, kde-format
 msgctxt ""
 "@action:inmenu Action to start playback by streaming the episode rather than "
@@ -1021,55 +1036,55 @@ msgctxt ""
 msgid "Stream"
 msgstr "Потоковая передача"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, kde-format
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Downloading"
 msgstr "Загрузка"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, kde-format
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Incomplete Downloads"
 msgstr "Неполные загрузки"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, kde-format
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Downloaded"
 msgstr "Загружено"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, kde-format
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Queued"
 msgstr "В очереди"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, kde-format
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Not Downloaded"
 msgstr "Не загружено"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, kde-format
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Episodes without Media Files"
 msgstr "Выпуски без файлов мультимедиа"
 
-#: qml/GenericEntryListView.qml:215
+#: qml/GenericEntryListView.qml:197
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort episodes"
 msgid "Sort"
 msgstr "Сортировка"
 
-#: qml/GenericEntryListView.qml:217
+#: qml/GenericEntryListView.qml:199
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort episodes"
 msgstr "Выберите способ сортировки выпусков"
 
-#: qml/GenericEntryListView.qml:271
+#: qml/GenericEntryListView.qml:253
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to open menu to filter episodes based on their "
@@ -1077,43 +1092,43 @@ msgctxt ""
 msgid "Filter"
 msgstr "Фильтр"
 
-#: qml/GenericEntryListView.qml:272
+#: qml/GenericEntryListView.qml:254
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter episodes by status"
 msgstr "Фильтровать выпуски по состоянию"
 
-#: qml/GenericEntryListView.qml:281
+#: qml/GenericEntryListView.qml:263
 #, kde-format
 msgid "Select All"
 msgstr "Выбрать все"
 
-#: qml/GenericEntryListView.qml:291
+#: qml/GenericEntryListView.qml:273
 #, kde-format
 msgid "Deselect All"
 msgstr "Отменить выбор"
 
-#: qml/GenericEntryListView.qml:322
+#: qml/GenericEntryListView.qml:302
 #, kde-format
 msgid "Mark as Played"
 msgstr "Отметить воспроизведённым"
 
-#: qml/GenericEntryListView.qml:331
+#: qml/GenericEntryListView.qml:311
 #, kde-format
 msgid "Mark as Unplayed"
 msgstr "Отметить невоспроизведённым"
 
-#: qml/GenericEntryListView.qml:340
+#: qml/GenericEntryListView.qml:320
 #, kde-format
 msgid "Label as \"New\""
 msgstr "Добавить подпись «Новый»"
 
-#: qml/GenericEntryListView.qml:350
+#: qml/GenericEntryListView.qml:330
 #, kde-format
 msgid "Remove \"New\" Label"
 msgstr "Удалить подпись «Новый»"
 
-#: qml/GenericEntryListView.qml:390
+#: qml/GenericEntryListView.qml:371
 #, kde-format
 msgctxt "context menu action"
 msgid "Delete Download"
@@ -1123,7 +1138,7 @@ msgstr[1] "Удалить загруженные данные"
 msgstr[2] "Удалить загруженные данные"
 msgstr[3] "Удалить загруженные данные"
 
-#: qml/GenericEntryListView.qml:399
+#: qml/GenericEntryListView.qml:381
 #, kde-format
 msgctxt "context menu action"
 msgid "Cancel Download"
@@ -1158,7 +1173,7 @@ msgid "Search in:"
 msgstr "Искать в:"
 
 #: qml/KastsGlobalDrawer.qml:77 qml/Mobile/BottomToolbar.qml:27
-#: qml/QueuePage.qml:20
+#: qml/QueuePage.qml:21
 #, kde-format
 msgctxt ""
 "@title of page showing the list queued items; this is the noun 'the queue', "
@@ -1172,7 +1187,7 @@ msgctxt "@title of dialog with app settings"
 msgid "Settings"
 msgstr "Настройка"
 
-#: qml/Main.qml:196
+#: qml/Main.qml:194
 #, kde-format
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
@@ -1182,7 +1197,7 @@ msgstr[1] "Выполнено обновление подкастов (%2 из %
 msgstr[2] "Выполнено обновление подкастов (%2 из %1)"
 msgstr[3] "Выполнено обновление подкаста (%2 из %1)"
 
-#: qml/Main.qml:220
+#: qml/Main.qml:218
 #, kde-format
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
@@ -1192,7 +1207,7 @@ msgstr[1] "Выполнено перемещение файлов (%2 из %1)"
 msgstr[2] "Выполнено перемещение файлов (%2 из %1)"
 msgstr[3] "Выполнено перемещение файла (%2 из %1)"
 
-#: qml/Main.qml:275
+#: qml/Main.qml:273
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
@@ -1272,7 +1287,7 @@ msgctxt "@action:button"
 msgid "Customize"
 msgstr "Настроить"
 
-#: qml/QueuePage.qml:78
+#: qml/QueuePage.qml:81
 #, kde-format
 msgctxt "@info:progress"
 msgid "1 Episode"
@@ -1282,13 +1297,13 @@ msgstr[1] "%1 выпуска"
 msgstr[2] "%1 выпусков"
 msgstr[3] "%1 выпуск"
 
-#: qml/QueuePage.qml:78
+#: qml/QueuePage.qml:81
 #, kde-format
 msgctxt "@info:progress"
 msgid "Time Left"
 msgstr "Осталось времени"
 
-#: qml/QueuePage.qml:93
+#: qml/QueuePage.qml:114
 #, kde-format
 msgctxt "@info"
 msgid "Queue is empty"
@@ -2617,6 +2632,9 @@ msgstr "Выйти"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Ошибка получения подкаста %1; ошибка: %2"
+
+#~ msgid "Remove Podcast"
+#~ msgstr "Удалить подкаст"
 
 #~ msgctxt ""
 #~ "@action:button button next to search field to search for new podcasts"

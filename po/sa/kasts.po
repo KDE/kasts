@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2024-12-25 19:45+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -91,13 +91,13 @@ msgid "Open"
 msgstr "उद्घाटित"
 
 #: kmediasession/example-app/qml/Main.qml:103 qml/ChapterListDelegate.qml:47
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:446
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:490
 #, kde-format
 msgid "Play"
 msgstr "क्रीडतु"
 
 #: kmediasession/example-app/qml/Main.qml:111
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:469
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:513
 #, kde-format
 msgid "Pause"
 msgstr "विराम"
@@ -564,7 +564,7 @@ msgstr "कोऽपि प्रकरणः उपलब्धः नास्
 msgid "No episode loaded"
 msgstr "कोऽपि प्रकरणः उपलब्धः नास्ति"
 
-#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:88 qml/KastsGlobalDrawer.qml:87
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:94 qml/KastsGlobalDrawer.qml:87
 #, kde-format
 msgctxt "@title of page allowing to search for new podcasts online"
 msgid "Discover"
@@ -578,12 +578,12 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Sync Provider इति चिनोतु"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
 #, kde-format
 msgid "Subscribe"
 msgstr "सब्सक्राइब करें"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:166
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
 #, kde-format
 msgid "Subscribed"
 msgstr "सदस्यता प्राप्त"
@@ -682,7 +682,7 @@ msgctxt "@action:intoolbar"
 msgid "Label as \"New\""
 msgstr "\"नव\" इति लेबलं कुर्वन्तु ।"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:370
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:350
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to remove the \"favorite\" property of a podcast "
@@ -690,7 +690,7 @@ msgctxt ""
 msgid "Remove from Favorites"
 msgstr "प्रियतः निष्कासयन्तु"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:360
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:340
 #, kde-format
 msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
 msgid "Add to Favorites"
@@ -714,32 +714,46 @@ msgctxt "@info:status"
 msgid "Link Copied"
 msgstr "लिङ्क प्रतिलिपिकृत"
 
-#: qml/EpisodeListPage.qml:20 qml/KastsGlobalDrawer.qml:107
+#: qml/EpisodeListPage.qml:21 qml/KastsGlobalDrawer.qml:107
 #: qml/Mobile/BottomToolbar.qml:43
 #, kde-format
 msgctxt "@title of page with list of podcast episodes"
 msgid "Episodes"
 msgstr "प्रकरणम्"
 
-#: qml/EpisodeListPage.qml:44
+#: qml/EpisodeListPage.qml:45
 #, kde-format
 msgid "Refresh All Podcasts"
 msgstr "सर्वाणि पॉडकास्ट् ताजगीं कुर्वन्तु"
 
-#: qml/EpisodeListPage.qml:50 qml/FeedDetailsPage.qml:74
-#: qml/FeedListPage.qml:121
+#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
+#: qml/FeedListPage.qml:127
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
 msgstr "अन्वेषण"
 
-#: qml/EpisodeListPage.qml:78 qml/FeedDetailsPage.qml:95
+#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:97
 #, kde-format
 msgctxt "@label:textbox Placeholder text for episode search field"
 msgid "Search episodes…"
 msgstr "प्रकरणं अन्वेष्टुम्…"
 
-#: qml/EpisodeListPage.qml:93 qml/FeedDetailsPage.qml:322
+#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
+#: qml/FeedListPage.qml:176 qml/QueuePage.qml:91
+#, kde-format
+msgctxt "@info:status"
+msgid "Selection Mode: Click on items to select or deselect them."
+msgstr ""
+
+#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
+#: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
+#, kde-format
+msgctxt "@action:button to exit selection mode"
+msgid "Exit"
+msgstr ""
+
+#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
 msgid "No episodes available"
 msgstr "कोऽपि प्रकरणः उपलब्धः नास्ति"
@@ -766,111 +780,74 @@ msgstr "सर्वाणि त्रुटयः स्वच्छं कु
 msgid "Show Error Log"
 msgstr "त्रुटिवृत्तं दर्शयतु"
 
-#: qml/FeedDetailsPage.qml:32 qml/FeedListDelegate.qml:268
+#: qml/FeedDetailsPage.qml:32
 #, kde-format
 msgid "Podcast Details"
 msgstr "पॉडकास्ट विवरण"
 
-#: qml/FeedDetailsPage.qml:130
+#: qml/FeedDetailsPage.qml:150
 #, kde-format
 msgctxt "by <author(s)>"
 msgid "by %1"
 msgstr "%1 द्वारा"
 
-#: qml/FeedDetailsPage.qml:161
+#: qml/FeedDetailsPage.qml:181
 #, kde-format
 msgid "Refresh Podcast"
 msgstr "ताजगी पॉडकास्ट"
 
-#: qml/FeedDetailsPage.qml:180
+#: qml/FeedDetailsPage.qml:200
 #, kde-format
 msgid "Show Details"
 msgstr "विवरणं दर्शयतु"
 
-#: qml/FeedDetailsPage.qml:243
+#: qml/FeedDetailsPage.qml:263
 #, kde-format
 msgid "Podcast URL:"
 msgstr "पॉडकास्ट् यूआरएल:"
 
-#: qml/FeedDetailsPage.qml:263
+#: qml/FeedDetailsPage.qml:283
 #, kde-format
 msgid "Weblink:"
 msgstr "जालपुटम् :"
 
-#: qml/FeedDetailsPage.qml:282
+#: qml/FeedDetailsPage.qml:302
 #, kde-format
 msgid "Subscribed since: %1"
 msgstr "सदस्यतां प्राप्तम् यतः: %1"
 
-#: qml/FeedDetailsPage.qml:292
+#: qml/FeedDetailsPage.qml:312
 #, kde-format
 msgid "Last updated: %1"
 msgstr "अन्तिमम् अद्यतनम्: %1"
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:322
 #, kde-format
 msgid "1 Episode"
 msgid_plural "%1 Episodes"
 msgstr[0] "१ प्रकरणम्"
 msgstr[1] "%1 प्रकरणम्"
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:322
 #, kde-format
 msgid "1 Unplayed"
 msgid_plural "%1 Unplayed"
 msgstr[0] "१ अक्रीडितम्"
 msgstr[1] "%1 अप्रचलितम्"
 
-#: qml/FeedListDelegate.qml:279
-#, kde-format
-msgid "Remove Podcast"
-msgstr "पोडकास्ट् निष्कासयन्तु"
-
-#: qml/FeedListGridView.qml:34
-#, kde-format
-msgctxt "@info Placeholder message for empty podcast list"
-msgid "No podcasts added yet"
-msgstr "अद्यापि कोऽपि पोड्कास्ट् न योजितः"
-
-#: qml/FeedListGridView.qml:34
-#, kde-format
-msgctxt ""
-"@info Placeholder message for podcast list when no podcast matches the "
-"search criteria"
-msgid "No podcasts found"
-msgstr "न कोऽपि पोड्कास्ट् लब्धः"
-
-#: qml/FeedListGridView.qml:35
-#, kde-format
-msgctxt "@info:tipoftheday"
-msgid "Get started by adding podcasts:"
-msgstr "पोड्कास्ट् योजयित्वा आरभत:"
-
-#: qml/FeedListGridView.qml:49
-#, kde-format
-msgctxt "@action:button"
-msgid "Search Online"
-msgstr "ऑनलाइन अन्वेषणं कुर्वन्तु"
-
-#: qml/FeedListGridView.qml:76
-#, kde-format
-msgctxt "@action:button"
-msgid "Synchronize"
-msgstr "समन्वयनम्"
-
-#: qml/FeedListGridView.qml:214
+#: qml/FeedListGridView.qml:160
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Select All"
 msgstr "सर्वं चिनोतु"
 
-#: qml/FeedListGridView.qml:224
+#: qml/FeedListGridView.qml:170
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Deselect All"
 msgstr "सर्वाणि अचयनं कुर्वन्तु"
 
-#: qml/FeedListGridView.qml:234
+#: qml/FeedListGridView.qml:180
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Podcast"
@@ -878,56 +855,62 @@ msgid_plural "Remove Podcasts"
 msgstr[0] "पोडकास्ट् निष्कासयन्तु"
 msgstr[1] "Podcasts निष्कासयन्तु"
 
-#: qml/FeedListGridView.qml:258
+#: qml/FeedListGridView.qml:199
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr "पॉडकास्ट विवरण"
 
-#: qml/FeedListPage.qml:23 qml/KastsGlobalDrawer.qml:97
+#: qml/FeedListGridView.qml:213 qml/GenericEntryListView.qml:405
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Enter Selection Mode"
+msgstr ""
+
+#: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
 #, kde-format
 msgctxt "@title of page with list of podcast subscriptions"
 msgid "Subscriptions"
 msgstr "सदस्यता"
 
-#: qml/FeedListPage.qml:95 qml/QueuePage.qml:39
+#: qml/FeedListPage.qml:101 qml/QueuePage.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh All Podcasts"
 msgstr "सर्वाणि पॉडकास्ट् ताजगीं कुर्वन्तु"
 
-#: qml/FeedListPage.qml:101
+#: qml/FeedListPage.qml:107
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Add Podcast…"
 msgstr "Podcast योजयतु…"
 
-#: qml/FeedListPage.qml:110
+#: qml/FeedListPage.qml:116
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
 msgid "Sort"
 msgstr "प्रकारं"
 
-#: qml/FeedListPage.qml:112
+#: qml/FeedListPage.qml:118
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort subscriptions"
 msgstr "सदस्यताः कथं क्रमेण स्थापयितव्याः इति चिनोतु"
 
-#: qml/FeedListPage.qml:126
+#: qml/FeedListPage.qml:132
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Import Podcasts…"
 msgstr "आयात पॉडकास्ट्…"
 
-#: qml/FeedListPage.qml:132
+#: qml/FeedListPage.qml:138
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export Podcasts…"
 msgstr "निर्यातं Podcasts…"
 
-#: qml/FeedListPage.qml:159
+#: qml/FeedListPage.qml:167
 #, fuzzy, kde-format
 #| msgctxt "@title of page with list of podcast subscriptions"
 #| msgid "Subscriptions"
@@ -935,35 +918,67 @@ msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search subscriptions…"
 msgstr "सदस्यता"
 
-#: qml/FeedListPage.qml:169
+#: qml/FeedListPage.qml:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Podcasts"
 msgstr "आयात पॉडकास्ट्"
 
-#: qml/FeedListPage.qml:171 qml/FeedListPage.qml:179
+#: qml/FeedListPage.qml:196 qml/FeedListPage.qml:204
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "OPML Files (*.opml)"
 msgstr "ओपीएमएल सञ्चिकाः (*.opml)"
 
-#: qml/FeedListPage.qml:171
+#: qml/FeedListPage.qml:196
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "XML Files (*.xml)"
 msgstr "XML सञ्चिकाः (*.xml)"
 
-#: qml/FeedListPage.qml:171 qml/FeedListPage.qml:179
+#: qml/FeedListPage.qml:196 qml/FeedListPage.qml:204
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "All Files (*)"
 msgstr "सर्वाणि सञ्चिकाः (*) ."
 
-#: qml/FeedListPage.qml:177
+#: qml/FeedListPage.qml:202
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Podcasts"
 msgstr "निर्यातं Podcasts"
+
+#: qml/FeedListPage.qml:226
+#, kde-format
+msgctxt "@info Placeholder message for empty podcast list"
+msgid "No podcasts added yet"
+msgstr "अद्यापि कोऽपि पोड्कास्ट् न योजितः"
+
+#: qml/FeedListPage.qml:226
+#, kde-format
+msgctxt ""
+"@info Placeholder message for podcast list when no podcast matches the "
+"search criteria"
+msgid "No podcasts found"
+msgstr "न कोऽपि पोड्कास्ट् लब्धः"
+
+#: qml/FeedListPage.qml:227
+#, kde-format
+msgctxt "@info:tipoftheday"
+msgid "Get started by adding podcasts:"
+msgstr "पोड्कास्ट् योजयित्वा आरभत:"
+
+#: qml/FeedListPage.qml:244
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Online"
+msgstr "ऑनलाइन अन्वेषणं कुर्वन्तु"
+
+#: qml/FeedListPage.qml:271
+#, kde-format
+msgctxt "@action:button"
+msgid "Synchronize"
+msgstr "समन्वयनम्"
 
 #: qml/FilterInlineMessage.qml:34
 #, kde-format
@@ -977,22 +992,22 @@ msgctxt "@info:status Name of the filter which is active on the ListView"
 msgid "Active filter: %1"
 msgstr "सक्रियः फ़िल्टरः %1"
 
-#: qml/GenericEntryDelegate.qml:279
+#: qml/GenericEntryDelegate.qml:323
 #, kde-format
 msgid "Played"
 msgstr "क्रीडितः"
 
-#: qml/GenericEntryDelegate.qml:279
+#: qml/GenericEntryDelegate.qml:323
 #, kde-format
 msgid "Read"
 msgstr "पठतु"
 
-#: qml/GenericEntryDelegate.qml:285
+#: qml/GenericEntryDelegate.qml:329
 #, kde-format
 msgid "New"
 msgstr "नूतनम्‌"
 
-#: qml/GenericEntryDelegate.qml:323
+#: qml/GenericEntryDelegate.qml:367
 #, kde-format
 msgctxt ""
 "@info:tooltip Tooltip for an icon that can be displayed on an episode list "
@@ -1002,32 +1017,32 @@ msgid ""
 "author(s). Downloading and/or streaming this episode might be broken."
 msgstr ""
 
-#: qml/GenericEntryDelegate.qml:406 qml/GenericEntryListView.qml:311
+#: qml/GenericEntryDelegate.qml:450 qml/GenericEntryListView.qml:292
 #, kde-format
 msgid "Remove from Queue"
 msgstr "कतारात् निष्कासयन्तु"
 
-#: qml/GenericEntryDelegate.qml:415 qml/GenericEntryListView.qml:380
+#: qml/GenericEntryDelegate.qml:459 qml/GenericEntryListView.qml:360
 #, kde-format
 msgid "Download"
 msgstr "अवाहरन"
 
-#: qml/GenericEntryDelegate.qml:425
+#: qml/GenericEntryDelegate.qml:469
 #, kde-format
 msgid "Cancel Download"
 msgstr "डाउनलोड् रद्दं कुर्वन्तु"
 
-#: qml/GenericEntryDelegate.qml:432
+#: qml/GenericEntryDelegate.qml:476
 #, kde-format
 msgid "Delete Download"
 msgstr "डाउनलोड् विलोपयन्तु"
 
-#: qml/GenericEntryDelegate.qml:439 qml/GenericEntryListView.qml:300
+#: qml/GenericEntryDelegate.qml:483 qml/GenericEntryListView.qml:282
 #, kde-format
 msgid "Add to Queue"
 msgstr "कतारं योजयतु"
 
-#: qml/GenericEntryDelegate.qml:456 qml/GenericEntryListView.qml:408
+#: qml/GenericEntryDelegate.qml:500 qml/GenericEntryListView.qml:391
 #, kde-format
 msgctxt ""
 "@action:inmenu Action to start playback by streaming the episode rather than "
@@ -1035,28 +1050,28 @@ msgctxt ""
 msgid "Stream"
 msgstr "धारा"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, fuzzy, kde-format
 #| msgid "Downloading"
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Downloading"
 msgstr "डाउनलोड् करणम्"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, fuzzy, kde-format
 #| msgid "Incomplete Downloads"
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Incomplete Downloads"
 msgstr "अपूर्ण डाउनलोड्स"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, fuzzy, kde-format
 #| msgid "Downloaded"
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Downloaded"
 msgstr "डाउनलोड् कृतम्"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@title of page showing the list queued items; this is the noun 'the "
@@ -1066,14 +1081,14 @@ msgctxt "@title:group Status of downloaded episodes"
 msgid "Queued"
 msgstr "पङ्क्ति"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, fuzzy, kde-format
 #| msgid "Downloaded"
 msgctxt "@title:group Status of downloaded episodes"
 msgid "Not Downloaded"
 msgstr "डाउनलोड् कृतम्"
 
-#: qml/GenericEntryListView.qml:51
+#: qml/GenericEntryListView.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@label:chooser Choice of filter for episode list"
 #| msgid "Episodes not marked as Favorite"
@@ -1081,19 +1096,19 @@ msgctxt "@title:group Status of downloaded episodes"
 msgid "Episodes without Media Files"
 msgstr "प्रिय इति न चिह्निताः प्रकरणाः"
 
-#: qml/GenericEntryListView.qml:215
+#: qml/GenericEntryListView.qml:197
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort episodes"
 msgid "Sort"
 msgstr "प्रकारं"
 
-#: qml/GenericEntryListView.qml:217
+#: qml/GenericEntryListView.qml:199
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort episodes"
 msgstr "प्रकरणानाम् क्रमणं कथं करणीयम् इति चिनोतु"
 
-#: qml/GenericEntryListView.qml:271
+#: qml/GenericEntryListView.qml:253
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to open menu to filter episodes based on their "
@@ -1101,43 +1116,43 @@ msgctxt ""
 msgid "Filter"
 msgstr "फ़िल्टर"
 
-#: qml/GenericEntryListView.qml:272
+#: qml/GenericEntryListView.qml:254
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter episodes by status"
 msgstr "स्थितिनुसारं प्रकरणानाम् छाननं कुर्वन्तु"
 
-#: qml/GenericEntryListView.qml:281
+#: qml/GenericEntryListView.qml:263
 #, kde-format
 msgid "Select All"
 msgstr "सर्वं चिनोतु"
 
-#: qml/GenericEntryListView.qml:291
+#: qml/GenericEntryListView.qml:273
 #, kde-format
 msgid "Deselect All"
 msgstr "सर्वाणि अचयनं कुर्वन्तु"
 
-#: qml/GenericEntryListView.qml:322
+#: qml/GenericEntryListView.qml:302
 #, kde-format
 msgid "Mark as Played"
 msgstr "Played इति चिह्नं कुर्वन्तु"
 
-#: qml/GenericEntryListView.qml:331
+#: qml/GenericEntryListView.qml:311
 #, kde-format
 msgid "Mark as Unplayed"
 msgstr "Unplayed इति चिह्नं कुर्वन्तु"
 
-#: qml/GenericEntryListView.qml:340
+#: qml/GenericEntryListView.qml:320
 #, kde-format
 msgid "Label as \"New\""
 msgstr "\"नव\" इति लेबलं कुर्वन्तु ।"
 
-#: qml/GenericEntryListView.qml:350
+#: qml/GenericEntryListView.qml:330
 #, kde-format
 msgid "Remove \"New\" Label"
 msgstr "\"नव\" लेबलं निष्कासयन्तु"
 
-#: qml/GenericEntryListView.qml:390
+#: qml/GenericEntryListView.qml:371
 #, kde-format
 msgctxt "context menu action"
 msgid "Delete Download"
@@ -1145,7 +1160,7 @@ msgid_plural "Delete Downloads"
 msgstr[0] "डाउनलोड् विलोपयन्तु"
 msgstr[1] "डाउनलोड्स् विलोपयन्तु"
 
-#: qml/GenericEntryListView.qml:399
+#: qml/GenericEntryListView.qml:381
 #, fuzzy, kde-format
 #| msgid "Cancel Download"
 msgctxt "context menu action"
@@ -1179,7 +1194,7 @@ msgid "Search in:"
 msgstr "अन्वेषणं कुर्वन्तु:"
 
 #: qml/KastsGlobalDrawer.qml:77 qml/Mobile/BottomToolbar.qml:27
-#: qml/QueuePage.qml:20
+#: qml/QueuePage.qml:21
 #, kde-format
 msgctxt ""
 "@title of page showing the list queued items; this is the noun 'the queue', "
@@ -1193,7 +1208,7 @@ msgctxt "@title of dialog with app settings"
 msgid "Settings"
 msgstr "सेटिंग्स्"
 
-#: qml/Main.qml:196
+#: qml/Main.qml:194
 #, kde-format
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
@@ -1201,7 +1216,7 @@ msgid_plural "Updated %2 of %1 Podcasts"
 msgstr[0] "%1 Podcast इत्यस्य %2 अद्यतनं कृतम्"
 msgstr[1] "%1 Podcasts इत्यस्य %2 अद्यतनं कृतम्"
 
-#: qml/Main.qml:220
+#: qml/Main.qml:218
 #, kde-format
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
@@ -1209,7 +1224,7 @@ msgid_plural "Moved %2 of %1 Files"
 msgstr[0] "%1 सञ्चिकायाः %2 स्थानान्तरितम्"
 msgstr[1] "%1 सञ्चिकानां %2 स्थानान्तरितम्"
 
-#: qml/Main.qml:275
+#: qml/Main.qml:273
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
@@ -1290,7 +1305,7 @@ msgctxt "@action:button"
 msgid "Customize"
 msgstr "अनुकूलित करें"
 
-#: qml/QueuePage.qml:78
+#: qml/QueuePage.qml:81
 #, kde-format
 msgctxt "@info:progress"
 msgid "1 Episode"
@@ -1298,13 +1313,13 @@ msgid_plural "%1 Episodes"
 msgstr[0] "१ प्रकरणम्"
 msgstr[1] "%1 प्रकरणम्"
 
-#: qml/QueuePage.qml:78
+#: qml/QueuePage.qml:81
 #, kde-format
 msgctxt "@info:progress"
 msgid "Time Left"
 msgstr "समयः अवशिष्टः"
 
-#: qml/QueuePage.qml:93
+#: qml/QueuePage.qml:114
 #, kde-format
 msgctxt "@info"
 msgid "Queue is empty"
@@ -2686,6 +2701,9 @@ msgstr "परिजहातु"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "भण्डारणमार्गं चालयन् त्रुटिः"
+
+#~ msgid "Remove Podcast"
+#~ msgstr "पोडकास्ट् निष्कासयन्तु"
 
 #, fuzzy
 #~| msgid "Search"
