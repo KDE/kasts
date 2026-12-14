@@ -617,15 +617,15 @@ bool UpdateFeedJob::processEntry(const Syndication::ItemPtr &entry, DataTypes::F
         updatedFeed.entryOrder.append(id);
     }
     // Process authors
-    isUpdateDependencies = isUpdateDependencies | processEntryAuthors(id, entry->authors(), otherItems, updatedFeed);
+    isUpdateDependencies = isUpdateDependencies || processEntryAuthors(id, entry->authors(), otherItems, updatedFeed);
 
     // Process chapters
-    isUpdateDependencies = isUpdateDependencies | processChapters(id, otherItems, entry->link(), updatedFeed);
+    isUpdateDependencies = isUpdateDependencies || processChapters(id, otherItems, entry->link(), updatedFeed);
 
     // Process enclosures
-    isUpdateDependencies = isUpdateDependencies | processEnclosures(id, entry->enclosures(), updatedFeed);
+    isUpdateDependencies = isUpdateDependencies || processEnclosures(id, entry->enclosures(), updatedFeed);
 
-    return isNewOrModified | isUpdateDependencies; // this is a new or updated entry, or an enclosure, chapter or author has been changed/added
+    return isNewOrModified || isUpdateDependencies; // this is a new or updated entry, or an enclosure, chapter or author has been changed/added
 }
 
 bool UpdateFeedJob::processEntryAuthors(const QString &id,
@@ -637,14 +637,14 @@ bool UpdateFeedJob::processEntryAuthors(const QString &id,
 
     if (authors.count() > 0) {
         for (const auto &author : authors) {
-            newOrModifiedAuthors = newOrModifiedAuthors | processEntryAuthor(id, author->name(), author->email(), updatedFeed);
+            newOrModifiedAuthors = newOrModifiedAuthors || processEntryAuthor(id, author->name(), author->email(), updatedFeed);
         }
     } else {
         // As fallback, check if there is itunes "author" information
         Syndication::PersonPtr author;
         QString authorName = otherItems.value(QStringLiteral("http://www.itunes.com/dtds/podcast-1.0.dtdauthor")).text();
         if (authorName.isEmpty())
-            newOrModifiedAuthors = newOrModifiedAuthors | processEntryAuthor(id, authorName, QLatin1String(""), updatedFeed);
+            newOrModifiedAuthors = newOrModifiedAuthors || processEntryAuthor(id, authorName, QLatin1String(""), updatedFeed);
     }
 
     return newOrModifiedAuthors;
@@ -726,7 +726,7 @@ bool UpdateFeedJob::processEnclosures(const QString &id, const QList<Syndication
             updatedFeed.entries[id].enclosureOrder.append(url);
         }
 
-        anyEnclosureUpdated = anyEnclosureUpdated | isNewEnclosure | isUpdateEnclosure;
+        anyEnclosureUpdated = anyEnclosureUpdated || isNewEnclosure || isUpdateEnclosure;
     }
 
     return anyEnclosureUpdated;
@@ -786,7 +786,7 @@ bool UpdateFeedJob::processChapters(const QString &id,
                     updatedFeed.entries[id].chapters[startInt] = chapterDetails;
                     qCDebug(kastsUpdater) << "this is a new chapter:" << id << start;
                 }
-                newOrModifiedChapters = newOrModifiedChapters | isNewOrModified;
+                newOrModifiedChapters = newOrModifiedChapters || isNewOrModified;
             }
         }
     }
