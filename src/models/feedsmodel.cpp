@@ -19,23 +19,13 @@
 #include "objectslogging.h"
 #include "utils/entryutils.h"
 
-FeedsModel::FeedsModel(QObject *parent)
+FeedsModel::FeedsModel(const bool archived, QObject *parent)
     : QAbstractListModel(parent)
+    , m_archived(archived)
 {
-    connect(&DataManager::instance(), &DataManager::feedAdded, this, [this](const qint64 feeduid) {
-        updateFeed(feeduid);
-        beginInsertRows(QModelIndex(), rowCount(QModelIndex()) - 1, rowCount(QModelIndex()) - 1);
-        endInsertRows();
-    });
-    connect(&DataManager::instance(), &DataManager::feedRemoved, this, [this](const qint64 feeduid) {
-        int idx = m_feedOrder.indexOf(feeduid);
-        if (idx > -1) {
-            beginRemoveRows(QModelIndex(), idx, idx);
-            m_feeds.remove(feeduid);
-            m_feedOrder.remove(idx);
-            endRemoveRows();
-        }
-    });
+    connect(&DataManager::instance(), &DataManager::feedAdded, this, &FeedsModel::addFeed);
+    connect(&DataManager::instance(), &DataManager::feedRemoved, this, &FeedsModel::removeFeed);
+    connect(&DataManager::instance(), &DataManager::feedArchived, this, &FeedsModel::removeFeed);
     // TODO: make updates more granular instead of just reloading everything
     connect(&Fetcher::instance(), &Fetcher::feedUpdated, this, &FeedsModel::updateEntryCount);
     connect(&DataManager::instance(), &DataManager::unreadEntryCountChanged, this, &FeedsModel::updateUnreadCount);
@@ -67,7 +57,10 @@ FeedsModel::FeedsModel(QObject *parent)
                        "FROM Feeds "
                        "    LEFT OUTER JOIN Entries "
                        "        ON Entries.feeduid=Feeds.feeduid "
+                       "WHERE "
+                       "    Feeds.archived=:archived "
                        "        GROUP BY Feeds.feeduid;"));
+    query.bindValue(QStringLiteral(":archived"), m_archived);
     Database::instance().execute(query);
     while (query.next()) {
         DataTypes::FeedDetails feedDetails;
@@ -219,6 +212,24 @@ void FeedsModel::updateFeed(const qint64 feeduid)
         authors += query.value(QStringLiteral("name")).toString();
     }
     m_feeds[feeduid].authors = EntryUtils::combineAuthors(authors);
+}
+
+void FeedsModel::addFeed(const qint64 feeduid)
+{
+    updateFeed(feeduid);
+    beginInsertRows(QModelIndex(), rowCount(QModelIndex()) - 1, rowCount(QModelIndex()) - 1);
+    endInsertRows();
+}
+
+void FeedsModel::removeFeed(const qint64 feeduid)
+{
+    int idx = m_feedOrder.indexOf(feeduid);
+    if (idx > -1) {
+        beginRemoveRows(QModelIndex(), idx, idx);
+        m_feeds.remove(feeduid);
+        m_feedOrder.remove(idx);
+        endRemoveRows();
+    }
 }
 
 void FeedsModel::updateEntryCount(const qint64 feeduid)

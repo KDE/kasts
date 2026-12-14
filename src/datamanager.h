@@ -89,6 +89,7 @@ public:
 Q_SIGNALS:
     void feedAdded(const qint64 feeduid) const;
     void feedRemoved(const qint64 feeduid) const;
+    void feedArchived(const qint64 feeduid) const;
 
     void entryReadStatusChanged(bool state, const QList<qint64> &entryuids) const;
     void entryNewStatusChanged(bool state, const QList<qint64> &entryuids) const;

@@ -268,8 +268,9 @@ Kirigami.ScrollablePage {
         id: gridView
 
         model: FeedsProxyModel {
-            property int countProperty: KastsState.feedCountProperty
+            archived: false // do not show archived podcasts
             sortType: KastsState.feedSorting
+            property int countProperty: KastsState.feedCountProperty
         }
 
         Kirigami.PlaceholderMessage {

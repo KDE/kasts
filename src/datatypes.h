@@ -93,6 +93,7 @@ struct FeedDetails {
     qint64 unreadCount = -1;
     qint64 newCount = -1;
     qint64 favoriteCount = -1;
+    bool archived = false;
 };
 
 // This combines EntryDetails with the info on the related Feed

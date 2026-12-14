@@ -41,7 +41,7 @@ public:
     };
     Q_ENUM(Roles)
 
-    explicit FeedsModel(QObject *parent = nullptr);
+    explicit FeedsModel(const bool archived, QObject *parent = nullptr);
     ~FeedsModel();
 
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
@@ -54,7 +54,10 @@ private:
     void updateNewCount(const qint64 feeduid);
     void updateUnreadCount(const qint64 feeduid);
     void updateFavoriteCount(const qint64 feeduid);
+    void addFeed(const qint64 feeduid);
+    void removeFeed(const qint64 feeduid);
 
+    bool m_archived;
     QList<qint64> m_feedOrder;
     QHash<qint64, DataTypes::FeedDetails> m_feeds;
 };

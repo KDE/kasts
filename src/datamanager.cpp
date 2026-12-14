@@ -117,7 +117,7 @@ DataTypes::EntryFeedDetails DataManager::getEntry(const qint64 entryuid) const
 
     // TODO: add more fields; these are the only ones that are currently used
     // in combination with EntryDetails, i.e. in AudioManager and EpisodeModels
-    query.prepare(QStringLiteral("SELECT feeduid, name, image, dirname FROM Feeds WHERE feeduid=:feeduid"));
+    query.prepare(QStringLiteral("SELECT feeduid, name, image, dirname, archived FROM Feeds WHERE feeduid=:feeduid"));
     query.bindValue(QStringLiteral(":feeduid"), entry.feeduid);
     Database::instance().execute(query);
     if (query.next()) {
@@ -125,6 +125,7 @@ DataTypes::EntryFeedDetails DataManager::getEntry(const qint64 entryuid) const
         entry.feed.name = query.value(QStringLiteral("name")).toString();
         entry.feed.image = query.value(QStringLiteral("image")).toString();
         entry.feed.dirname = query.value(QStringLiteral("dirname")).toString();
+        entry.feed.archived = query.value(QStringLiteral("archived")).toBool();
     }
 
     authors.clear();
@@ -345,7 +346,8 @@ void DataManager::deletePlayedEnclosures()
 
         if (SettingsManager::self()->autoDeleteOnPlayed() == 2) {
             query.prepare(
-                QStringLiteral("SELECT * FROM Entries INNER JOIN Enclosures ON Entries.entryuid = Enclosures.entryuid WHERE "
+                QStringLiteral("SELECT * FROM Entries JOIN Feeds ON Entries.feeduid = Feeds.feeduid "
+                               "INNER JOIN Enclosures ON Entries.entryuid = Enclosures.entryuid WHERE Feeds.archived = 0 AND "
                                "(downloaded=:downloaded OR downloaded=:partiallydownloaded) AND (read=:read);"));
 
             query.bindValue(QStringLiteral(":downloaded"), DataTypes::statusToDb(DataTypes::Downloaded));
@@ -367,7 +369,8 @@ void DataManager::deletePlayedEnclosures()
             const qint64 autoDeleteAge = QDateTime::currentDateTime().addDays(-SettingsManager::self()->autoDeleteOnAgeInterval()).toSecsSinceEpoch();
 
             query.prepare(
-                QStringLiteral("SELECT * FROM Entries INNER JOIN Enclosures ON Entries.entryuid = Enclosures.entryuid WHERE "
+                QStringLiteral("SELECT * FROM Entries JOIN Feeds ON Entries.feeduid = Feeds.feeduid "
+                               "INNER JOIN Enclosures ON Entries.entryuid = Enclosures.entryuid WHERE Feeds.archived = 0 AND "
                                "(downloaded=:downloaded OR downloaded=:partiallydownloaded) AND (Enclosures.downloaddate < :downloaddate) AND "
                                "(Enclosures.downloaddate > 0);"));
 
@@ -883,8 +886,7 @@ QList<QList<qint64>> DataManager::findEntryuids(const QStringList &ids, const QS
         if (enclosureUrls.count() > 0) {
             query.prepare(
                 QStringLiteral("SELECT Enclosures.entryuid FROM Enclosures JOIN Entries ON Entries.entryuid=Enclosures.entryuid "
-                               "WHERE Enclosures.url=:url OR "
-                               "Enclosures.url=:decodeurl OR Entries.id=:id;"));
+                               "WHERE Enclosures.url=:url OR Enclosures.url=:decodeurl OR Entries.id=:id;"));
             for (qint64 i = 0; i < ids.count(); ++i) {
                 QList<qint64> foundEntryuids;
                 query.bindValue(QStringLiteral(":url"), enclosureUrls[i]);
