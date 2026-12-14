@@ -171,22 +171,51 @@ GridView {
         }
     }
 
+    property Kirigami.Action archiveFeedAction: Kirigami.Action {
+        icon.name: "archive-insert"
+        text: KI18n.i18ncp("@action:intoolbar", "Archive Podcast", "Archive Podcasts", root.selectionModel.selectedIndexes.length)
+        visible: root.selectionModel.hasSelection && !root.model.archived
+        onTriggered: {
+            var feeduids = [];
+            for (let i in root.selectionModel.selectedIndexes) {
+                feeduids[i] = root.model.data(root.selectionModel.selectedIndexes[i], FeedsModel.FeeduidRole);
+            }
+            const appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
+            while (appPageStack.depth > (root.model.archived ? 2 : 1))
+                appPageStack.pop();
+            DataManager.archiveFeeds(feeduids);
+        }
+    }
+
+    property Kirigami.Action restoreFeedAction: Kirigami.Action {
+        icon.name: "archive-extract"
+        text: KI18n.i18ncp("@action:intoolbar", "Restore Podcast", "Restore Podcasts", root.selectionModel.selectedIndexes.length)
+        visible: root.selectionModel.hasSelection && root.model.archived
+        onTriggered: {
+            var feeduids = [];
+            for (let i in root.selectionModel.selectedIndexes) {
+                feeduids[i] = root.model.data(root.selectionModel.selectedIndexes[i], FeedsModel.FeeduidRole);
+            }
+            const appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
+            while (appPageStack.depth > (root.model.archived ? 2 : 1))
+                appPageStack.pop();
+            DataManager.unarchiveFeeds(feeduids);
+        }
+    }
+
     property Kirigami.Action deleteFeedAction: Kirigami.Action {
         icon.name: "delete"
         text: KI18n.i18ncp("@action:intoolbar", "Remove Podcast", "Remove Podcasts", root.selectionModel.selectedIndexes.length)
         visible: root.selectionModel.hasSelection
         onTriggered: {
-            var feeds = [];
-            const mainWindow = (root.Controls.ApplicationWindow.window as Main);
+            var feeduids = [];
             for (let i in root.selectionModel.selectedIndexes) {
-                feeds[i] = root.model.data(root.selectionModel.selectedIndexes[i], FeedsModel.FeeduidRole);
-                if (mainWindow.lastFeeduid === feeds[i]) {
-                    while (mainWindow.pageStack.depth > 1) {
-                        mainWindow.pageStack.pop();
-                    }
-                }
+                feeduids[i] = root.model.data(root.selectionModel.selectedIndexes[i], FeedsModel.FeeduidRole);
             }
-            DataManager.removeFeeds(feeds);
+            (Qt.createComponent("org.kde.kasts", "RemoveArchiveRestoreFeedsDialog").createObject(Controls.Overlay.overlay, {
+                    feeduids: feeduids,
+                    archived: root.model.archived
+                }) as RemoveArchiveRestoreFeedsDialog).open();
         }
     }
 
@@ -195,8 +224,8 @@ GridView {
         text: KI18n.i18nc("@action:intoolbar Open view with more podcast details", "Podcast Details")
         visible: root.selectionModel.hasSelection && (root.selectionModel.selectedIndexes.length === 1)
         onTriggered: {
-            var appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
-            while (appPageStack.depth > 1)
+            const appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
+            while (appPageStack.depth > (root.model.archived ? 2 : 1))
                 appPageStack.pop();
             appPageStack.push(Qt.createComponent("org.kde.kasts", "FeedDetailsPage"), {
                 feed: DataManager.getFeed(root.selectionModel.selectedIndexes[0].model.data(root.selectionModel.selectedIndexes[0], FeedsModel.FeeduidRole))
@@ -214,12 +243,12 @@ GridView {
         }
     }
 
-    readonly property list<Kirigami.Action> contextualActionList: [feedDetailsAction, deleteFeedAction, selectAllAction, selectNoneAction, selectModeAction]
+    readonly property list<Kirigami.Action> contextualActionList: [feedDetailsAction, archiveFeedAction, restoreFeedAction, deleteFeedAction, selectAllAction, selectNoneAction, selectModeAction]
 
     readonly property Component contextMenu: Component {
         id: contextMenu
         Addons.ConvergentContextMenu {
-            actions: [root.feedDetailsAction, root.deleteFeedAction, root.selectModeAction]
+            actions: [root.feedDetailsAction, root.archiveFeedAction, root.restoreFeedAction, root.deleteFeedAction, root.selectModeAction]
         }
     }
 }

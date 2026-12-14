@@ -90,7 +90,7 @@ void Fetcher::fetchAll()
     } else {
         QStringList urls;
         QSqlQuery query;
-        query.prepare(QStringLiteral("SELECT url FROM Feeds;"));
+        query.prepare(QStringLiteral("SELECT url FROM Feeds WHERE archived=0;"));
         Database::instance().execute(query);
         while (query.next()) {
             urls += query.value(0).toString();
@@ -184,6 +184,7 @@ void Fetcher::cancelEnclosureDownload(const qint64 entryuid)
         }
     }
 }
+
 void Fetcher::resumeDownloads()
 {
     QList<qint64> entryuids;

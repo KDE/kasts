@@ -33,6 +33,7 @@ public:
         DescriptionRole,
         AuthorRole,
         LastUpdatedRole,
+        isSubscribedRole,
     };
 
     explicit AbstractPodcastSearchModel(QObject *parent = nullptr);

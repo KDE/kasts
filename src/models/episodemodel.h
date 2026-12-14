@@ -23,4 +23,6 @@ public:
 
 private:
     explicit EpisodeModel(QObject *parent = nullptr);
+
+    void feedsChanged();
 };

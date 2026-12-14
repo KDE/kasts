@@ -21,7 +21,10 @@ import org.kde.kasts
 
 Kirigami.ScrollablePage {
     id: root
-    title: KI18n.i18nc("@title of page with list of podcast subscriptions", "Subscriptions")
+
+    property bool archived: false // show archived podcasts?
+
+    title: archived ? KI18n.i18nc("@title of page with list of archived podcast subscriptions", "Archived Podcasts") : KI18n.i18nc("@title of page with list of podcast subscriptions", "Subscriptions")
 
     LayoutMirroring.enabled: Application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
@@ -29,7 +32,7 @@ Kirigami.ScrollablePage {
     anchors.margins: 0
     padding: 0
 
-    supportsRefreshing: true
+    supportsRefreshing: !archived
     onRefreshingChanged: {
         if (refreshing) {
             updateAllFeeds.run();
@@ -38,9 +41,11 @@ Kirigami.ScrollablePage {
     }
 
     Component.onDestruction: {
-        KastsState.feedSorting = gridView.model.sortType;
-        KastsState.feedCountProperty = gridView.model.countProperty;
-        KastsState.save();
+        if (!archived) {
+            KastsState.feedSorting = gridView.model.sortType;
+            KastsState.feedCountProperty = gridView.model.countProperty;
+            KastsState.save();
+        }
     }
 
     Component {
@@ -142,16 +147,29 @@ Kirigami.ScrollablePage {
             }
         },
         Kirigami.Action {
+            visible: !root.archived
             text: KI18n.i18nc("@action:intoolbar", "Refresh All Podcasts")
             icon.name: "view-refresh"
             onTriggered: root.refreshing = true
         },
         Kirigami.Action {
             id: pageAddAction
+            visible: !root.archived
             text: KI18n.i18nc("@action:intoolbar", "Add Podcast…")
             icon.name: "list-add"
             onTriggered: {
                 addSheet.open();
+            }
+        },
+        Kirigami.Action {
+            visible: !root.archived
+            text: KI18n.i18nc("@action:intoolbar", "Archived podcasts")
+            displayHint: Kirigami.DisplayHint.AlwaysHide
+            onTriggered: {
+                var appPageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
+                appPageStack.push(Qt.createComponent("org.kde.kasts", "FeedListPage"), {
+                    archived: true
+                });
             }
         },
         Kirigami.Action {
@@ -167,6 +185,7 @@ Kirigami.ScrollablePage {
         },
         Kirigami.Action {
             id: countActionRoot
+            visible: !root.archived
             text: KI18n.i18nc("@action:intoolbar Open menu with options to select what to count on podcast items (e.g. number of unplayed episodes)", "Counter")
             displayHint: Kirigami.DisplayHint.AlwaysHide
             tooltip: KI18n.i18nc("@info:tooltip", "Select which number to display in counter")
@@ -183,6 +202,7 @@ Kirigami.ScrollablePage {
         },
         Kirigami.Action {
             id: pageImportAction
+            visible: !root.archived
             text: KI18n.i18nc("@action:intoolbar", "Import Podcasts…")
             icon.name: "document-import"
             displayHint: Kirigami.DisplayHint.AlwaysHide
@@ -190,6 +210,7 @@ Kirigami.ScrollablePage {
         },
         Kirigami.Action {
             text: KI18n.i18nc("@action:intoolbar", "Export Podcasts…")
+            visible: !root.archived
             icon.name: "document-export"
             displayHint: Kirigami.DisplayHint.AlwaysHide
             onTriggered: exportDialog.open()
@@ -268,13 +289,14 @@ Kirigami.ScrollablePage {
         id: gridView
 
         model: FeedsProxyModel {
-            property int countProperty: KastsState.feedCountProperty
+            archived: root.archived // show archived podcasts?
             sortType: KastsState.feedSorting
+            property int countProperty: KastsState.feedCountProperty
         }
 
         Kirigami.PlaceholderMessage {
             id: placeholderMessage
-            visible: gridView.count === 0
+            visible: gridView.count === 0 && !root.archived
             width: Kirigami.Units.gridUnit * 20
             anchors.centerIn: parent
             type: gridView.model.searchFilter === "" ? Kirigami.PlaceholderMessage.Actionable : Kirigami.PlaceholderMessage.Informational

@@ -13,10 +13,28 @@
 FeedsProxyModel::FeedsProxyModel(QObject *parent)
     : QSortFilterProxyModel(parent)
 {
-    m_feedsModel = new FeedsModel(this);
-    setSourceModel(m_feedsModel);
     setDynamicSortFilter(true);
     sort(0);
+}
+
+bool FeedsProxyModel::archived() const
+{
+    return m_archived;
+}
+
+void FeedsProxyModel::setArchived(const bool archived)
+{
+    if (m_archived != archived || !m_feedsModel) {
+        m_archived = archived;
+
+        if (m_feedsModel) {
+            delete m_feedsModel;
+        }
+
+        m_feedsModel = new FeedsModel(m_archived, this);
+        setSourceModel(m_feedsModel);
+        Q_EMIT archivedChanged(m_archived);
+    }
 }
 
 bool FeedsProxyModel::lessThan(const QModelIndex &left, const QModelIndex &right) const
@@ -96,7 +114,7 @@ void FeedsProxyModel::setSearchFilter(const QString &searchString)
         m_searchFilter = searchString;
         endResetModel();
 
-        Q_EMIT searchFilterChanged();
+        Q_EMIT searchFilterChanged(m_searchFilter);
     }
 }
 
@@ -109,7 +127,7 @@ void FeedsProxyModel::setSortType(SortType type)
         sort(-1);
         sort(0);
 
-        Q_EMIT sortTypeChanged();
+        Q_EMIT sortTypeChanged(m_currentSort);
     }
 }
 

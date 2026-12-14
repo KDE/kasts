@@ -43,10 +43,14 @@ public:
     };
     Q_ENUM(CountType)
 
+    Q_PROPERTY(bool archived READ archived WRITE setArchived NOTIFY archivedChanged REQUIRED)
     Q_PROPERTY(QString searchFilter READ searchFilter WRITE setSearchFilter NOTIFY searchFilterChanged)
     Q_PROPERTY(SortType sortType READ sortType WRITE setSortType NOTIFY sortTypeChanged)
 
     explicit FeedsProxyModel(QObject *parent = nullptr);
+
+    bool archived() const;
+    void setArchived(const bool archived);
 
     bool lessThan(const QModelIndex &left, const QModelIndex &right) const override;
     bool filterAcceptsRow(int sourceRow, const QModelIndex &sourceParent) const override;
@@ -55,7 +59,7 @@ public:
     SortType sortType() const;
 
     void setSearchFilter(const QString &searchString);
-    void setSortType(SortType type);
+    void setSortType(const SortType type);
 
     Q_INVOKABLE QString getSortName(SortType type) const;
     Q_INVOKABLE QString getSortIconName(SortType type) const;
@@ -65,12 +69,14 @@ public:
     Q_INVOKABLE QItemSelection createSelection(int rowa, int rowb);
 
 Q_SIGNALS:
-    void searchFilterChanged();
-    void sortTypeChanged();
+    void archivedChanged(const bool archived);
+    void searchFilterChanged(const QString &searchString);
+    void sortTypeChanged(const SortType type);
 
 private:
-    FeedsModel *m_feedsModel;
+    FeedsModel *m_feedsModel = nullptr;
 
+    bool m_archived;
     QString m_searchFilter;
     SortType m_currentSort = SortType::UnreadDescending;
 };

@@ -24,7 +24,6 @@ Kirigami.ScrollablePage {
 
     required property Feed feed
 
-    property var subscribeAction: undefined // this is only used if instantiated from the discoverpage
     property AbstractEpisodeProxyModel entriesModel: feed.entriesProxyModel
 
     property bool showMoreInfo: false
@@ -37,7 +36,7 @@ Kirigami.ScrollablePage {
         }
     }
 
-    supportsRefreshing: true
+    supportsRefreshing: feed.isSubscribed && !feed.archived
 
     onRefreshingChanged: {
         if (refreshing) {
@@ -129,6 +128,7 @@ Kirigami.ScrollablePage {
             // because we're looking at only one podcast right now
             showFeedImage: false
             showFeedTitle: false
+            enableActions: root.feed.archived
         }
 
         header: ColumnLayout {
@@ -176,23 +176,17 @@ Kirigami.ScrollablePage {
 
                     actions: [
                         Kirigami.Action {
-                            visible: root.feed.isSubscribed
+                            visible: root.feed.isSubscribed && !root.feed.archived
                             icon.name: "view-refresh"
                             text: KI18n.i18n("Refresh Podcast")
                             onTriggered: root.refreshing = true
                         },
                         Kirigami.Action {
-                            icon.name: "kt-add-feeds"
-                            text: enabled ? KI18n.i18n("Subscribe") : KI18n.i18n("Subscribed")
-                            enabled: !DataManager.feedExists(root.feed.url)
                             visible: !root.feed.isSubscribed
+                            icon.name: "kt-add-feeds"
+                            text: KI18n.i18n("Subscribe")
                             onTriggered: {
                                 DataManager.addFeed(root.feed.url);
-                                enabled = false;
-                                // Also disable button on discoverpage
-                                if (root.subscribeAction !== undefined) {
-                                    root.subscribeAction.enabled = false;
-                                }
                             }
                         },
                         Kirigami.Action {
@@ -202,6 +196,56 @@ Kirigami.ScrollablePage {
                             checked: root.showMoreInfo
                             onCheckedChanged: checked => {
                                 root.showMoreInfo = checked;
+                            }
+                        },
+                        Kirigami.Action {
+                            visible: root.feed.isSubscribed && !root.feed.archived
+                            displayHint: Kirigami.DisplayHint.AlwaysHide
+                            icon.name: "archive-insert"
+                            text: KI18n.i18nc("@action:intoolbar Action to archive a podcast", "Archive Podcast")
+                            onTriggered: {
+                                const pageStack = (root.Controls.ApplicationWindow.window as Main).pageStack;
+                                while (pageStack.depth > (root.feed.archived ? 2 : 1)) {
+                                    if (pageStack.lastItem instanceof FeedDetailsPage) {
+                                        if ((pageStack.lastItem as FeedDetailsPage).feed?.feeduid === root.feed.feeduid) {
+                                            // We've arrived at this page and popped it, so we stop popping
+                                            pageStack.pop();
+                                            break;
+                                        }
+                                    }
+                                }
+                                DataManager.archiveFeeds([root.feed.feeduid]);
+                            }
+                        },
+                        Kirigami.Action {
+                            visible: root.feed.isSubscribed && root.feed.archived
+                            displayHint: Kirigami.DisplayHint.AlwaysHide
+                            icon.name: "archive-extract"
+                            text: KI18n.i18nc("@action:intoolbar Action to restore an archived podcast", "Restore Podcast")
+                            onTriggered: {
+                                const pageStack = (root.Controls.ApplicationWindow.window as Main).pageStack;
+                                while (pageStack.depth > (root.feed.archived ? 2 : 1)) {
+                                    if (pageStack.lastItem instanceof FeedDetailsPage) {
+                                        if ((pageStack.lastItem as FeedDetailsPage).feed?.feeduid === root.feed.feeduid) {
+                                            // We've arrived at this page and popped it, so we stop popping
+                                            pageStack.pop();
+                                            break;
+                                        }
+                                    }
+                                }
+                                DataManager.unarchiveFeeds([root.feed.feeduid]);
+                            }
+                        },
+                        Kirigami.Action {
+                            visible: root.feed.isSubscribed
+                            displayHint: Kirigami.DisplayHint.AlwaysHide
+                            icon.name: "delete"
+                            text: KI18n.i18nc("@action:intoolbar", "Remove Podcast")
+                            onTriggered: {
+                                (Qt.createComponent("org.kde.kasts", "RemoveArchiveRestoreFeedsDialog").createObject(Controls.Overlay.overlay, {
+                                        feeduids: [root.feed.feeduid],
+                                        archived: root.feed.archived
+                                    }) as RemoveArchiveRestoreFeedsDialog).open();
                             }
                         }
                     ]

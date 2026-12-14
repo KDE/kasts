@@ -112,6 +112,7 @@ void FetchFeedsJob::monitorProgress()
             while (query.next()) {
                 entryuids += query.value(QStringLiteral("entryuid")).toLongLong();
             }
+            query.finish();
 
             qCDebug(kastsUpdater) << "Queueing new entries:" << entryuids;
             DataManager::instance().bulkQueueStatus(true, entryuids);

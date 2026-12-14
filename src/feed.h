@@ -32,6 +32,7 @@ class Feed : public QObject
     Q_PROPERTY(QDateTime lastUpdated MEMBER m_lastUpdated NOTIFY lastUpdatedChanged)
     Q_PROPERTY(bool refreshing MEMBER m_refreshing NOTIFY refreshingChanged)
     Q_PROPERTY(bool isSubscribed MEMBER m_isSubscribed NOTIFY isSubscribedChanged)
+    Q_PROPERTY(bool archived MEMBER m_archived NOTIFY archivedChanged)
     Q_PROPERTY(qint64 entryCount READ entryCount NOTIFY entryCountChanged)
     Q_PROPERTY(qint64 unreadCount READ unreadCount NOTIFY unreadCountChanged)
     Q_PROPERTY(qint64 newCount READ newCount NOTIFY newCountChanged)
@@ -69,6 +70,7 @@ Q_SIGNALS:
     void dirnameChanged(const QString &dirname);
     void refreshingChanged(const bool status);
     void isSubscribedChanged(const bool isSubscribed);
+    void archivedChanged(const bool archived);
     void entryCountChanged();
     void unreadCountChanged();
     void newCountChanged();
@@ -91,6 +93,7 @@ private:
     QString m_dirname;
     bool m_refreshing;
     bool m_isSubscribed;
+    bool m_archived;
 
     qint64 m_entryCount = 0;
 

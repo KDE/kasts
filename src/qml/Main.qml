@@ -69,7 +69,6 @@ Kirigami.ApplicationWindow {
             return Kirigami.Units.largeSpacing;
         }
     }
-    property int lastFeeduid: 0
     property string currentPage: ""
 
     function pushPage(page: string): void {
@@ -90,7 +89,6 @@ Kirigami.ApplicationWindow {
 
     function openPodcast(newFeeduid: int): void {
         pushPage("FeedListPage");
-        lastFeeduid = newFeeduid;
         pageStack.push(Qt.createComponent("org.kde.kasts", "FeedDetailsPage", Component.PreferSynchronous, pageStack.get(0)), {
             feed: DataManager.getFeed(newFeeduid)
         });

@@ -55,6 +55,8 @@ public:
     void addFeeds(const QStringList &urls, const bool fetch) const;
     Q_INVOKABLE void removeFeed(const qint64 feeduid) const;
     Q_INVOKABLE void removeFeeds(const QList<qint64> &feeduids) const;
+    Q_INVOKABLE void archiveFeeds(const QList<qint64> &feeduids) const;
+    Q_INVOKABLE void unarchiveFeeds(const QList<qint64> &feeduids) const;
 
     // TODO: remove afer queuemodel refactor
     Q_INVOKABLE qint64 lastPlayingEntry() const;
@@ -87,8 +89,11 @@ public:
     Q_INVOKABLE void bulkDeleteEnclosuresByIndex(const QModelIndexList &list) const;
 
 Q_SIGNALS:
+    // TODO: Refactor these to emit lists of feeduids
     void feedAdded(const qint64 feeduid) const;
     void feedRemoved(const qint64 feeduid) const;
+    void feedsArchived(const QList<qint64> &feeduids) const;
+    void feedsUnarchived(const QList<qint64> &feeduids) const;
 
     void entryReadStatusChanged(bool state, const QList<qint64> &entryuids) const;
     void entryNewStatusChanged(bool state, const QList<qint64> &entryuids) const;

@@ -40,6 +40,7 @@ Feed::Feed(const qint64 feeduid, QObject *parent)
     m_description = query.value(QStringLiteral("description")).toString();
     m_subscribed.setSecsSinceEpoch(query.value(QStringLiteral("subscribed")).toLongLong());
     m_lastUpdated.setSecsSinceEpoch(query.value(QStringLiteral("lastUpdated")).toLongLong());
+    m_archived = query.value(QStringLiteral("archived")).toBool();
     m_dirname = query.value(QStringLiteral("dirname")).toString();
 
     QStringList authors;
@@ -72,33 +73,32 @@ Feed::Feed(const QString &url,
     , m_authors(authors)
     , m_lastUpdated(lastUpdated)
     , m_isSubscribed(false)
+    , m_archived(false)
 {
     qCDebug(kastsObjects) << "Feed object" << m_name << "constructed (non-subscribed)" << this;
 
     // if we subscribe to this feed, then we need to switch to the data in the database
     connect(&Fetcher::instance(), &Fetcher::feedDetailsUpdated, this, [this](const qint64 feeduid, const QString &url) {
-        if (url == m_url) {
-            if (feeduid > 0) {
-                m_feeduid = feeduid;
+        if (url == m_url && feeduid > 0) {
+            m_feeduid = feeduid;
 
-                // disconnect the signals before connecting the signals for a subscribed feed
-                disconnect(&Fetcher::instance(), nullptr, this, nullptr);
+            // disconnect the signals before connecting the signals for a subscribed feed
+            disconnect(&Fetcher::instance(), nullptr, this, nullptr);
 
-                // now update everything to what's in the database
-                connectSignals();
-                updateFeed();
-                m_isSubscribed = true;
+            // now update everything to what's in the database
+            connectSignals();
+            updateFeed();
+            m_isSubscribed = true;
 
-                // replace the entriesProxyModel
-                if (m_entriesProxyModel) {
-                    delete m_entriesProxyModel;
-                    m_entriesProxyModel = entriesProxyModel();
-                }
-
-                Q_EMIT isSubscribedChanged(m_isSubscribed);
-                Q_EMIT feeduidChanged(feeduid);
-                Q_EMIT entriesProxyModelChanged(m_entriesProxyModel);
+            // replace the entriesProxyModel
+            if (m_entriesProxyModel) {
+                delete m_entriesProxyModel;
+                m_entriesProxyModel = entriesProxyModel();
             }
+
+            Q_EMIT isSubscribedChanged(m_isSubscribed);
+            Q_EMIT feeduidChanged(feeduid);
+            Q_EMIT entriesProxyModelChanged(m_entriesProxyModel);
         }
     });
 }
@@ -124,6 +124,18 @@ void Feed::connectSignals()
     connect(&Fetcher::instance(), &Fetcher::feedDetailsUpdated, this, [this](const qint64 feeduid) {
         if (feeduid == m_feeduid) {
             updateFeed();
+        }
+    });
+    connect(&DataManager::instance(), &DataManager::feedsArchived, this, [this](const QList<qint64> &feeduids) {
+        if (feeduids.contains(m_feeduid)) {
+            m_archived = true;
+            Q_EMIT archivedChanged(m_archived);
+        }
+    });
+    connect(&DataManager::instance(), &DataManager::feedsUnarchived, this, [this](const QList<qint64> &feeduids) {
+        if (feeduids.contains(m_feeduid)) {
+            m_archived = false;
+            Q_EMIT archivedChanged(m_archived);
         }
     });
     connect(&DataManager::instance(), &DataManager::unreadEntryCountChanged, this, [this](const qint64 feeduid) {
@@ -165,6 +177,7 @@ void Feed::updateFeed()
     QString description = query.value(QStringLiteral("description")).toString();
     QDateTime subscribed = QDateTime::fromSecsSinceEpoch(query.value(QStringLiteral("subscribed")).toLongLong());
     QDateTime lastUpdated = QDateTime::fromSecsSinceEpoch(query.value(QStringLiteral("lastUpdated")).toLongLong());
+    bool archived = query.value(QStringLiteral("archived")).toBool();
     QString dirname = query.value(QStringLiteral("dirname")).toString();
 
     QStringList authorList;
@@ -203,6 +216,10 @@ void Feed::updateFeed()
     if (lastUpdated != m_lastUpdated) {
         m_lastUpdated = lastUpdated;
         Q_EMIT lastUpdatedChanged(m_lastUpdated);
+    }
+    if (archived != m_archived) {
+        m_archived = archived;
+        Q_EMIT archivedChanged(m_archived);
     }
     if (dirname != m_dirname) {
         m_dirname = dirname;

@@ -53,7 +53,6 @@ AddonDelegates.RoundedItemDelegate {
 
     required property GenericEntryListView listViewObject
 
-    readonly property bool enableActions: entryuid > 0
     readonly property Main mainWindow: root.Controls.ApplicationWindow.window as Main
     readonly property bool selected: {
         // using these parameters in this function to have the selection updated
@@ -77,6 +76,7 @@ AddonDelegates.RoundedItemDelegate {
     property bool downloadFilterActive: ListView.view && ListView.view.model && ListView.view.model.filterType === AbstractEpisodeProxyModel.DownloadedFilter
     property bool showFeedImage: !SettingsManager.showEpisodeImage
     property bool showFeedTitle: SettingsManager.showPodcastTitle
+    property bool enableActions: entryuid > 0
 
     component IconOnlyButton: Controls.ToolButton {
         display: Controls.ToolButton.IconOnly

@@ -19,23 +19,20 @@
 #include "objectslogging.h"
 #include "utils/entryutils.h"
 
-FeedsModel::FeedsModel(QObject *parent)
+FeedsModel::FeedsModel(const bool archived, QObject *parent)
     : QAbstractListModel(parent)
+    , m_archived(archived)
 {
-    connect(&DataManager::instance(), &DataManager::feedAdded, this, [this](const qint64 feeduid) {
-        updateFeed(feeduid);
-        beginInsertRows(QModelIndex(), rowCount(QModelIndex()) - 1, rowCount(QModelIndex()) - 1);
-        endInsertRows();
-    });
-    connect(&DataManager::instance(), &DataManager::feedRemoved, this, [this](const qint64 feeduid) {
-        int idx = m_feedOrder.indexOf(feeduid);
-        if (idx > -1) {
-            beginRemoveRows(QModelIndex(), idx, idx);
-            m_feeds.remove(feeduid);
-            m_feedOrder.remove(idx);
-            endRemoveRows();
-        }
-    });
+    if (!m_archived) {
+        connect(&DataManager::instance(), &DataManager::feedAdded, this, &FeedsModel::addFeed);
+        connect(&DataManager::instance(), &DataManager::feedRemoved, this, &FeedsModel::removeFeed);
+        connect(&DataManager::instance(), &DataManager::feedsArchived, this, &FeedsModel::removeFeeds);
+        connect(&DataManager::instance(), &DataManager::feedsUnarchived, this, &FeedsModel::addFeeds);
+    } else {
+        connect(&DataManager::instance(), &DataManager::feedRemoved, this, &FeedsModel::removeFeed);
+        connect(&DataManager::instance(), &DataManager::feedsArchived, this, &FeedsModel::addFeeds);
+        connect(&DataManager::instance(), &DataManager::feedsUnarchived, this, &FeedsModel::removeFeeds);
+    }
     // TODO: make updates more granular instead of just reloading everything
     connect(&Fetcher::instance(), &Fetcher::feedUpdated, this, &FeedsModel::updateEntryCount);
     connect(&DataManager::instance(), &DataManager::unreadEntryCountChanged, this, &FeedsModel::updateUnreadCount);
@@ -67,7 +64,10 @@ FeedsModel::FeedsModel(QObject *parent)
                        "FROM Feeds "
                        "    LEFT OUTER JOIN Entries "
                        "        ON Entries.feeduid=Feeds.feeduid "
+                       "WHERE "
+                       "    Feeds.archived=:archived "
                        "        GROUP BY Feeds.feeduid;"));
+    query.bindValue(QStringLiteral(":archived"), m_archived);
     Database::instance().execute(query);
     while (query.next()) {
         DataTypes::FeedDetails feedDetails;
@@ -79,6 +79,7 @@ FeedsModel::FeedsModel(QObject *parent)
         feedDetails.description = query.value(QStringLiteral("description")).toString();
         feedDetails.subscribed = query.value(QStringLiteral("subscribed")).toLongLong();
         feedDetails.lastUpdated = query.value(QStringLiteral("lastUpdated")).toLongLong();
+        feedDetails.archived = query.value(QStringLiteral("archived")).toBool();
         feedDetails.entryCount = query.value(QStringLiteral("entryCount")).toLongLong();
         feedDetails.unreadCount = query.value(QStringLiteral("unreadCount")).toLongLong();
         feedDetails.newCount = query.value(QStringLiteral("newCount")).toLongLong();
@@ -121,6 +122,7 @@ QHash<int, QByteArray> FeedsModel::roleNames() const
         {IsSubscribedRole, "isSubscribed"},
         {SubscribedRole, "subscribed"},
         {LastUpdatedRole, "lastUpdated"},
+        {ArchivedRole, "archived"},
         {EntryCountRole, "entryCount"},
         {UnreadCountRole, "unreadCount"},
         {NewCountRole, "newCount"},
@@ -159,6 +161,8 @@ QVariant FeedsModel::data(const QModelIndex &index, int role) const
         return QVariant::fromValue(QDateTime::fromSecsSinceEpoch(m_feeds[m_feedOrder[index.row()]].subscribed));
     case LastUpdatedRole:
         return QVariant::fromValue(QDateTime::fromSecsSinceEpoch(m_feeds[m_feedOrder[index.row()]].lastUpdated));
+    case ArchivedRole:
+        return QVariant::fromValue(m_feeds[m_feedOrder[index.row()]].archived);
     case EntryCountRole:
         return QVariant::fromValue(m_feeds[m_feedOrder[index.row()]].entryCount);
     case UnreadCountRole:
@@ -204,6 +208,7 @@ void FeedsModel::updateFeed(const qint64 feeduid)
         m_feeds[feeduid].description = query.value(QStringLiteral("description")).toString();
         m_feeds[feeduid].subscribed = query.value(QStringLiteral("subscribed")).toLongLong();
         m_feeds[feeduid].lastUpdated = query.value(QStringLiteral("lastUpdated")).toLongLong();
+        m_feeds[feeduid].archived = query.value(QStringLiteral("archived")).toBool();
         m_feeds[feeduid].entryCount = query.value(QStringLiteral("entryCount")).toLongLong();
         m_feeds[feeduid].unreadCount = query.value(QStringLiteral("unreadCount")).toLongLong();
         m_feeds[feeduid].newCount = query.value(QStringLiteral("newCount")).toLongLong();
@@ -219,6 +224,39 @@ void FeedsModel::updateFeed(const qint64 feeduid)
         authors += query.value(QStringLiteral("name")).toString();
     }
     m_feeds[feeduid].authors = EntryUtils::combineAuthors(authors);
+}
+
+void FeedsModel::addFeeds(const QList<qint64> &feeduids)
+{
+    for (const qint64 feeduid : std::as_const(feeduids)) {
+        updateFeed(feeduid);
+        beginInsertRows(QModelIndex(), rowCount(QModelIndex()) - 1, rowCount(QModelIndex()) - 1);
+        endInsertRows();
+    }
+}
+
+void FeedsModel::removeFeeds(const QList<qint64> &feeduids)
+{
+    for (const qint64 feeduid : std::as_const(feeduids)) {
+        int idx = m_feedOrder.indexOf(feeduid);
+        if (idx > -1) {
+            beginRemoveRows(QModelIndex(), idx, idx);
+            m_feeds.remove(feeduid);
+            m_feedOrder.remove(idx);
+            endRemoveRows();
+        }
+    }
+}
+
+// TODO: remove these methods after the signals in DataManager have been refactored
+void FeedsModel::addFeed(const qint64 feeduid)
+{
+    addFeeds({feeduid});
+}
+
+void FeedsModel::removeFeed(const qint64 feeduid)
+{
+    removeFeeds({feeduid});
 }
 
 void FeedsModel::updateEntryCount(const qint64 feeduid)

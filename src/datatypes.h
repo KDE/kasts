@@ -93,6 +93,7 @@ struct FeedDetails {
     qint64 unreadCount = -1;
     qint64 newCount = -1;
     qint64 favoriteCount = -1;
+    bool archived = false;
 };
 
 // This combines EntryDetails with the info on the related Feed
@@ -192,6 +193,7 @@ struct FeedUpdateDetails {
     QString lastHash;
     int filterType = 0;
     int sortType = 0;
+    bool archived = false;
     RecordState state;
     QHash<QString, AuthorUpdateDetails> authors; // key = author name
     QHash<QString, EntryUpdateDetails> entries; // key = id from feed

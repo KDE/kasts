@@ -33,6 +33,7 @@ Controls.ItemDelegate {
     required property int newCount
     required property int favoriteCount
     required property bool refreshing
+    required property bool archived
     required property var model
 
     required property FeedListGridView listView
@@ -42,19 +43,23 @@ Controls.ItemDelegate {
 
     readonly property int feedSorting: listView.model.sortType
     readonly property int countProperty: {
-        switch (listView.model.countProperty) {
-        case FeedsProxyModel.CountType.None:
+        if (archived) {
             return 0;
-        case FeedsProxyModel.CountType.Auto:
-            return (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0));
-        case FeedsProxyModel.CountType.Unread:
-            return unreadCount;
-        case FeedsProxyModel.CountType.New:
-            return newCount;
-        case FeedsProxyModel.CountType.Favorite:
-            return favoriteCount;
-        default:
-            return 0;
+        } else {
+            switch (listView.model.countProperty) {
+            case FeedsProxyModel.CountType.None:
+                return 0;
+            case FeedsProxyModel.CountType.Auto:
+                return (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0));
+            case FeedsProxyModel.CountType.Unread:
+                return unreadCount;
+            case FeedsProxyModel.CountType.New:
+                return newCount;
+            case FeedsProxyModel.CountType.Favorite:
+                return favoriteCount;
+            default:
+                return 0;
+            }
         }
     }
     readonly property int borderWidth: 1
@@ -100,9 +105,8 @@ Controls.ItemDelegate {
     Keys.onReturnPressed: delegateTapped()
 
     function openPodcast(): void {
-        (Controls.ApplicationWindow.window as Main).lastFeeduid = root.feeduid;
         var appPageStack = (Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
-        if (appPageStack.depth > 1)
+        if (appPageStack.depth > (archived ? 2 : 1))
             appPageStack.pop();
         appPageStack.push(Qt.createComponent("org.kde.kasts", "FeedDetailsPage"), {
             feed: DataManager.getFeed(feeduid)
