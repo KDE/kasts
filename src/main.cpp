@@ -5,6 +5,7 @@
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
 
+#include <QByteArray>
 #include <QCommandLineOption>
 #include <QCommandLineParser>
 #include <QFile>
@@ -98,13 +99,29 @@ int main(int argc, char *argv[])
     BreezeIcons::initIcons();
 #endif
 
+    KLocalizedString::setApplicationDomain(QByteArrayLiteral("kasts"));
+
+    // KAboutData doesn't set organizationName yet
+    QCoreApplication::setOrganizationName(QLatin1String("KDE"));
+    QCoreApplication::setOrganizationDomain(QStringLiteral("kde.org"));
+
+    KAboutData about(QStringLiteral("kasts"),
+                     i18n("Kasts"),
+                     QStringLiteral(KASTS_VERSION_STRING),
+                     i18n("Podcast Player"),
+                     KAboutLicense::GPL,
+                     i18n("© 2020–2026 KDE Community"));
+    about.addAuthor(i18n("Tobias Fella"), QString(), QStringLiteral("tobias.fella@kde.org"), QStringLiteral("https://tobiasfella.de"));
+    about.addAuthor(i18n("Bart De Vries"), QString(), QStringLiteral("bart@mogwai.be"));
+    about.setOrganizationDomain("kde.org");
+    KAboutData::setApplicationData(about);
+
+    Q_UNUSED(ColorSchemer::instance());
     KirigamiAppDefaults::apply(&app);
 
-    KLocalizedString::setApplicationDomain("kasts");
-
-    QCoreApplication::setOrganizationName(QStringLiteral("KDE"));
-    QCoreApplication::setOrganizationDomain(QStringLiteral("kde.org"));
-    QCoreApplication::setApplicationName(QStringLiteral("Kasts"));
+#ifndef Q_OS_ANDROID
+    QApplication::setWindowIcon(QIcon::fromTheme(QStringLiteral("kasts")));
+#endif
 
     // migrate settings to new location
     {
@@ -155,20 +172,6 @@ int main(int argc, char *argv[])
                                      QStringLiteral("none"));
     parser.addOption(addFeedOption);
 
-    KAboutData about(QStringLiteral("kasts"),
-                     i18n("Kasts"),
-                     QStringLiteral(KASTS_VERSION_STRING),
-                     i18n("Podcast Player"),
-                     KAboutLicense::GPL,
-                     i18n("© 2020–2025 KDE Community"));
-    about.addAuthor(i18n("Tobias Fella"), QString(), QStringLiteral("tobias.fella@kde.org"), QStringLiteral("https://tobiasfella.de"));
-    about.addAuthor(i18n("Bart De Vries"), QString(), QStringLiteral("bart@mogwai.be"));
-    KAboutData::setApplicationData(about);
-
-#ifndef Q_OS_ANDROID
-    QApplication::setWindowIcon(QIcon::fromTheme(QStringLiteral("kasts")));
-#endif
-
 #ifdef HAVE_KDBUSADDONS
     KDBusService service(KDBusService::Unique);
     QObject::connect(&service, &KDBusService::activateRequested, &engine, [&engine](const QStringList &arguments, const QString &workingDirectory) {
@@ -198,8 +201,6 @@ int main(int argc, char *argv[])
         DataManager::instance().addFeed(feedURL);
     }
     about.processCommandLine(&parser);
-
-    ColorSchemer colorschemer;
 
     // Workaround to don't get the app to silently quit when minimized to tray
     app.setQuitLockEnabled(false);

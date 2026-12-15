@@ -31,7 +31,17 @@ class ColorSchemer : public QObject
     Q_PROPERTY(QAbstractItemModel *model READ model CONSTANT)
 
 public:
-    explicit ColorSchemer(QObject *parent = nullptr);
+    static ColorSchemer &instance()
+    {
+        static ColorSchemer _instance;
+        return _instance;
+    }
+    static ColorSchemer *create(QQmlEngine *engine, QJSEngine *)
+    {
+        engine->setObjectOwnership(&instance(), QQmlEngine::CppOwnership);
+        return &instance();
+    }
+
     ~ColorSchemer();
 
     QAbstractItemModel *model() const;
@@ -49,4 +59,8 @@ public:
      * @sa KColorScheme
      */
     Q_INVOKABLE int indexForCurrentScheme();
+
+private:
+    explicit ColorSchemer(QObject *parent = nullptr);
+    KColorSchemeManager *m_kColorSchemeManager;
 };
