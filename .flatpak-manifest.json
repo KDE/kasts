@@ -47,8 +47,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://get.videolan.org/vlc/3.0.23/vlc-3.0.23.tar.xz",
-                    "sha256": "e891cae6aa3ccda69bf94173d5105cbc55c7a7d9b1d21b9b21666e69eff3e7e0",
+                    "url": "https://get.videolan.org/vlc/3.0.24/vlc-3.0.24.tar.xz",
+                    "sha256": "e7cab503d1d7d5849b89d2cf0e1ee60d0ef6d012407791b644b9cfc0cc225fdf",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 6504,
