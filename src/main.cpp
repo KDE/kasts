@@ -96,8 +96,6 @@ int main(int argc, char *argv[])
     BreezeIcons::initIcons();
 #endif
 
-    KirigamiAppDefaults::apply(&app);
-
     KLocalizedString::setApplicationDomain("kasts");
 
     QCoreApplication::setOrganizationName(QStringLiteral("KDE"));
@@ -163,6 +161,9 @@ int main(int argc, char *argv[])
     about.addAuthor(i18n("Bart De Vries"), QString(), QStringLiteral("bart@mogwai.be"));
     KAboutData::setApplicationData(about);
 
+    ColorSchemer colorschemer;
+    KirigamiAppDefaults::apply(&app);
+
 #ifndef Q_OS_ANDROID
     QApplication::setWindowIcon(QIcon::fromTheme(QStringLiteral("kasts")));
 #endif
@@ -196,8 +197,6 @@ int main(int argc, char *argv[])
         DataManager::instance().addFeed(feedURL);
     }
     about.processCommandLine(&parser);
-
-    ColorSchemer colorschemer;
 
     // Workaround to don't get the app to silently quit when minimized to tray
     app.setQuitLockEnabled(false);
