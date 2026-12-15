@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-11-25 00:47+0100\n"
+"PO-Revision-Date: 2026-12-15 00:24+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -727,13 +727,15 @@ msgstr "Buscar episodios…"
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr ""
+"Modo de selección: Pulse sobre los elementos para seleccionarlos o "
+"deseleccionarlos."
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
 #: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
-msgstr ""
+msgstr "Salir"
 
 #: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
@@ -847,7 +849,7 @@ msgstr "Detalles del pódcast"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
-msgstr ""
+msgstr "Entrar en el modo de selección"
 
 #: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -2620,6 +2622,3 @@ msgstr "Salir"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Ha ocurrido un error al obtener el pódcast: %1. Error: %2"
-
-#~ msgid "Remove Podcast"
-#~ msgstr "Eliminar pódcast"

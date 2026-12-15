@@ -723,13 +723,15 @@ msgstr "Epizodlarni qidiriş…"
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr ""
+"Tanlaş rejimi: elementlarni tanlaş yoki tanlovni bekor qiliş uçun ularga "
+"bosing."
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
 #: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
-msgstr ""
+msgstr "Çiqiş"
 
 #: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
@@ -843,7 +845,7 @@ msgstr "Podkast tafsilotlari"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
-msgstr ""
+msgstr "Tanlaş rejimiga kiriş"
 
 #: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35

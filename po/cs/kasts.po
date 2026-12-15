@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-11-26 01:18+0100\n"
+"PO-Revision-Date: 2026-12-14 13:33+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -725,13 +725,14 @@ msgstr "Vyhledávat epizody…"
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr ""
+"Režim výběru: Kliknutím na položky je vyberete nebo zrušíte jejich výběr."
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
 #: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
-msgstr ""
+msgstr "Ukončit"
 
 #: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
@@ -848,7 +849,7 @@ msgstr "Podrobnosti podcastu"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
-msgstr ""
+msgstr "Přejít do režimu výběru"
 
 #: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
