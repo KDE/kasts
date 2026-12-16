@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2026-11-24 08:50+0200\n"
+"POT-Creation-Date: 2026-12-16 01:02+0000\n"
+"PO-Revision-Date: 2026-12-15 09:33+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -86,13 +86,13 @@ msgid "Open"
 msgstr "פתיחה"
 
 #: kmediasession/example-app/qml/Main.qml:103 qml/ChapterListDelegate.qml:47
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:490
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:491
 #, kde-format
 msgid "Play"
 msgstr "נגינה"
 
 #: kmediasession/example-app/qml/Main.qml:111
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:513
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:514
 #, kde-format
 msgid "Pause"
 msgstr "השהיה"
@@ -144,45 +144,46 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "ניגון מדיה"
 
-#: main.cpp:151
-#, kde-format
-msgid "Podcast Application"
-msgstr "יישום הסכתים"
-
-#: main.cpp:153
-#, kde-format
-msgid "Adds a new podcast to subscriptions."
-msgstr "הוספת הסכת חדש למינויים."
-
-#: main.cpp:154
-#, kde-format
-msgid "Podcast URL"
-msgstr "כתובת הסכת"
-
-#: main.cpp:159 qml/Main.qml:24
+#: main.cpp:109 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
 
-#: main.cpp:161
+#: main.cpp:111
 #, kde-format
 msgid "Podcast Player"
 msgstr "נגן הסכתים"
 
-#: main.cpp:163
-#, kde-format
-msgid "© 2020–2025 KDE Community"
+#: main.cpp:113
+#, fuzzy, kde-format
+#| msgid "© 2020–2025 KDE Community"
+msgid "© 2020–2026 KDE Community"
 msgstr "© 2020–2025 קהילת KDE"
 
-#: main.cpp:164
+#: main.cpp:114
 #, kde-format
 msgid "Tobias Fella"
 msgstr "טוביאס פלה"
 
-#: main.cpp:165
+#: main.cpp:115
 #, kde-format
 msgid "Bart De Vries"
 msgstr "בארט דה וריס"
+
+#: main.cpp:168
+#, kde-format
+msgid "Podcast Application"
+msgstr "יישום הסכתים"
+
+#: main.cpp:170
+#, kde-format
+msgid "Adds a new podcast to subscriptions."
+msgstr "הוספת הסכת חדש למינויים."
+
+#: main.cpp:171
+#, kde-format
+msgid "Podcast URL"
+msgstr "כתובת הסכת"
 
 #: models/abstractepisodeproxymodel.cpp:178
 #, kde-format
@@ -659,7 +660,7 @@ msgctxt "@action:intoolbar"
 msgid "Label as \"New\""
 msgstr "סימון כ„חדש”"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:350
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:346
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to remove the \"favorite\" property of a podcast "
@@ -667,7 +668,7 @@ msgctxt ""
 msgid "Remove from Favorites"
 msgstr "הסרה מהמועדפים"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:340
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:336
 #, kde-format
 msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
 msgid "Add to Favorites"
@@ -721,14 +722,14 @@ msgstr "חיפוש פרקים…"
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
-msgstr ""
+msgstr "מצב בחירה: יש ללחוץ על פריטים כדי לבחור או לבטל את בחירתם."
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
 #: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
-msgstr ""
+msgstr "יציאה"
 
 #: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
@@ -816,19 +817,19 @@ msgstr[1] "שניים לא הושמעו"
 msgstr[2] "%1 לא הושמעו"
 msgstr[3] "%1 לא הושמעו"
 
-#: qml/FeedListGridView.qml:160
+#: qml/FeedListGridView.qml:156
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Select All"
 msgstr "בחירה בהכול"
 
-#: qml/FeedListGridView.qml:170
+#: qml/FeedListGridView.qml:166
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Deselect All"
 msgstr "ביטול בחירה"
 
-#: qml/FeedListGridView.qml:180
+#: qml/FeedListGridView.qml:176
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Podcast"
@@ -838,17 +839,17 @@ msgstr[1] "הסרת הסכתים"
 msgstr[2] "הסרת הסכתים"
 msgstr[3] "הסרת הסכתים"
 
-#: qml/FeedListGridView.qml:199
+#: qml/FeedListGridView.qml:195
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr "פרטי הסכת"
 
-#: qml/FeedListGridView.qml:213 qml/GenericEntryListView.qml:405
+#: qml/FeedListGridView.qml:209 qml/GenericEntryListView.qml:401
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
-msgstr ""
+msgstr "כניסה למצב בחירה"
 
 #: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -973,22 +974,22 @@ msgctxt "@info:status Name of the filter which is active on the ListView"
 msgid "Active filter: %1"
 msgstr "מסנן פעיל: %1"
 
-#: qml/GenericEntryDelegate.qml:323
+#: qml/GenericEntryDelegate.qml:324
 #, kde-format
 msgid "Played"
 msgstr "הושמע"
 
-#: qml/GenericEntryDelegate.qml:323
+#: qml/GenericEntryDelegate.qml:324
 #, kde-format
 msgid "Read"
 msgstr "נקרא"
 
-#: qml/GenericEntryDelegate.qml:329
+#: qml/GenericEntryDelegate.qml:330
 #, kde-format
 msgid "New"
 msgstr "חדש"
 
-#: qml/GenericEntryDelegate.qml:367
+#: qml/GenericEntryDelegate.qml:368
 #, kde-format
 msgctxt ""
 "@info:tooltip Tooltip for an icon that can be displayed on an episode list "
@@ -1000,32 +1001,32 @@ msgstr ""
 "הפרק הזה הוסר מערוץ ה־RSS של ההסכת על ידי יוצרי ההסכת. הורדת והזרמת הפרק הזה "
 "כנראה יהיו משובשות."
 
-#: qml/GenericEntryDelegate.qml:450 qml/GenericEntryListView.qml:292
+#: qml/GenericEntryDelegate.qml:451 qml/GenericEntryListView.qml:288
 #, kde-format
 msgid "Remove from Queue"
 msgstr "הסרה מהתור"
 
-#: qml/GenericEntryDelegate.qml:459 qml/GenericEntryListView.qml:360
+#: qml/GenericEntryDelegate.qml:460 qml/GenericEntryListView.qml:356
 #, kde-format
 msgid "Download"
 msgstr "הורדה"
 
-#: qml/GenericEntryDelegate.qml:469
+#: qml/GenericEntryDelegate.qml:470
 #, kde-format
 msgid "Cancel Download"
 msgstr "ביטול הורדה"
 
-#: qml/GenericEntryDelegate.qml:476
+#: qml/GenericEntryDelegate.qml:477
 #, kde-format
 msgid "Delete Download"
 msgstr "מחיקת הורדה"
 
-#: qml/GenericEntryDelegate.qml:483 qml/GenericEntryListView.qml:282
+#: qml/GenericEntryDelegate.qml:484 qml/GenericEntryListView.qml:278
 #, kde-format
 msgid "Add to Queue"
 msgstr "הוספה לתור"
 
-#: qml/GenericEntryDelegate.qml:500 qml/GenericEntryListView.qml:391
+#: qml/GenericEntryDelegate.qml:501 qml/GenericEntryListView.qml:387
 #, kde-format
 msgctxt ""
 "@action:inmenu Action to start playback by streaming the episode rather than "
@@ -1069,19 +1070,19 @@ msgctxt "@title:group Status of downloaded episodes"
 msgid "Episodes without Media Files"
 msgstr "פרקים בלי קובצי מדיה"
 
-#: qml/GenericEntryListView.qml:197
+#: qml/GenericEntryListView.qml:193
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort episodes"
 msgid "Sort"
 msgstr "מיון"
 
-#: qml/GenericEntryListView.qml:199
+#: qml/GenericEntryListView.qml:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort episodes"
 msgstr "בחירת אופן מיון הפרקים"
 
-#: qml/GenericEntryListView.qml:253
+#: qml/GenericEntryListView.qml:249
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to open menu to filter episodes based on their "
@@ -1089,43 +1090,43 @@ msgctxt ""
 msgid "Filter"
 msgstr "סינון"
 
-#: qml/GenericEntryListView.qml:254
+#: qml/GenericEntryListView.qml:250
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter episodes by status"
 msgstr "סינון פרקים לפי מצב"
 
-#: qml/GenericEntryListView.qml:263
+#: qml/GenericEntryListView.qml:259
 #, kde-format
 msgid "Select All"
 msgstr "בחירה בהכול"
 
-#: qml/GenericEntryListView.qml:273
+#: qml/GenericEntryListView.qml:269
 #, kde-format
 msgid "Deselect All"
 msgstr "ביטול בחירה"
 
-#: qml/GenericEntryListView.qml:302
+#: qml/GenericEntryListView.qml:298
 #, kde-format
 msgid "Mark as Played"
 msgstr "סימון כהושמע"
 
-#: qml/GenericEntryListView.qml:311
+#: qml/GenericEntryListView.qml:307
 #, kde-format
 msgid "Mark as Unplayed"
 msgstr "סימון כלא הושמע"
 
-#: qml/GenericEntryListView.qml:320
+#: qml/GenericEntryListView.qml:316
 #, kde-format
 msgid "Label as \"New\""
 msgstr "סימון כ„חדש”"
 
-#: qml/GenericEntryListView.qml:330
+#: qml/GenericEntryListView.qml:326
 #, kde-format
 msgid "Remove \"New\" Label"
 msgstr "הסרת התווית „חדש”"
 
-#: qml/GenericEntryListView.qml:371
+#: qml/GenericEntryListView.qml:367
 #, kde-format
 msgctxt "context menu action"
 msgid "Delete Download"
@@ -1135,7 +1136,7 @@ msgstr[1] "מחיקת ההורדות"
 msgstr[2] "מחיקת ההורדות"
 msgstr[3] "מחיקת ההורדות"
 
-#: qml/GenericEntryListView.qml:381
+#: qml/GenericEntryListView.qml:377
 #, kde-format
 msgctxt "context menu action"
 msgid "Cancel Download"

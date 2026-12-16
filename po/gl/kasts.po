@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:07+0000\n"
+"POT-Creation-Date: 2026-12-16 01:02+0000\n"
 "PO-Revision-Date: 2025-02-16 06:14+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -89,13 +89,13 @@ msgid "Open"
 msgstr "Abrir"
 
 #: kmediasession/example-app/qml/Main.qml:103 qml/ChapterListDelegate.qml:47
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:490
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:491
 #, kde-format
 msgid "Play"
 msgstr "Reproducir"
 
 #: kmediasession/example-app/qml/Main.qml:111
-#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:513
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:514
 #, kde-format
 msgid "Pause"
 msgstr "Pausar"
@@ -147,45 +147,46 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "Reproducindo un contido multimedia"
 
-#: main.cpp:151
-#, kde-format
-msgid "Podcast Application"
-msgstr "Aplicación de podcasts"
-
-#: main.cpp:153
-#, kde-format
-msgid "Adds a new podcast to subscriptions."
-msgstr "Engade un novo podcast ás subscricións."
-
-#: main.cpp:154
-#, kde-format
-msgid "Podcast URL"
-msgstr "URL do podcast"
-
-#: main.cpp:159 qml/Main.qml:24
+#: main.cpp:109 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
 
-#: main.cpp:161
+#: main.cpp:111
 #, kde-format
 msgid "Podcast Player"
 msgstr "Reprodutor de podcasts"
 
-#: main.cpp:163
-#, kde-format
-msgid "© 2020–2025 KDE Community"
+#: main.cpp:113
+#, fuzzy, kde-format
+#| msgid "© 2020–2025 KDE Community"
+msgid "© 2020–2026 KDE Community"
 msgstr "© 2020–2025 Comunidade KDE"
 
-#: main.cpp:164
+#: main.cpp:114
 #, kde-format
 msgid "Tobias Fella"
 msgstr "Tobias Fella"
 
-#: main.cpp:165
+#: main.cpp:115
 #, kde-format
 msgid "Bart De Vries"
 msgstr "Bart De Vries"
+
+#: main.cpp:168
+#, kde-format
+msgid "Podcast Application"
+msgstr "Aplicación de podcasts"
+
+#: main.cpp:170
+#, kde-format
+msgid "Adds a new podcast to subscriptions."
+msgstr "Engade un novo podcast ás subscricións."
+
+#: main.cpp:171
+#, kde-format
+msgid "Podcast URL"
+msgstr "URL do podcast"
 
 #: models/abstractepisodeproxymodel.cpp:178
 #, kde-format
@@ -681,7 +682,7 @@ msgctxt "@action:intoolbar"
 msgid "Label as \"New\""
 msgstr "Etiquetar como novo"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:350
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:346
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to remove the \"favorite\" property of a podcast "
@@ -689,7 +690,7 @@ msgctxt ""
 msgid "Remove from Favorites"
 msgstr "Retirar dos favoritos"
 
-#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:340
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:336
 #, kde-format
 msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
 msgid "Add to Favorites"
@@ -834,19 +835,19 @@ msgid_plural "%1 Unplayed"
 msgstr[0] "1 sen reproducir"
 msgstr[1] "%1 sen reproducir"
 
-#: qml/FeedListGridView.qml:160
+#: qml/FeedListGridView.qml:156
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Select All"
 msgstr "Seleccionalo todo"
 
-#: qml/FeedListGridView.qml:170
+#: qml/FeedListGridView.qml:166
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Deselect All"
 msgstr "Anular a selección"
 
-#: qml/FeedListGridView.qml:180
+#: qml/FeedListGridView.qml:176
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Podcast"
@@ -854,13 +855,13 @@ msgid_plural "Remove Podcasts"
 msgstr[0] "Retirar o podcast"
 msgstr[1] "Retirar os podcasts"
 
-#: qml/FeedListGridView.qml:199
+#: qml/FeedListGridView.qml:195
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr "Detalles do podcast"
 
-#: qml/FeedListGridView.qml:213 qml/GenericEntryListView.qml:405
+#: qml/FeedListGridView.qml:209 qml/GenericEntryListView.qml:401
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
@@ -991,22 +992,22 @@ msgctxt "@info:status Name of the filter which is active on the ListView"
 msgid "Active filter: %1"
 msgstr "Filtro activo: %1"
 
-#: qml/GenericEntryDelegate.qml:323
+#: qml/GenericEntryDelegate.qml:324
 #, kde-format
 msgid "Played"
 msgstr "Reproducido"
 
-#: qml/GenericEntryDelegate.qml:323
+#: qml/GenericEntryDelegate.qml:324
 #, kde-format
 msgid "Read"
 msgstr "Lido"
 
-#: qml/GenericEntryDelegate.qml:329
+#: qml/GenericEntryDelegate.qml:330
 #, kde-format
 msgid "New"
 msgstr "Novo"
 
-#: qml/GenericEntryDelegate.qml:367
+#: qml/GenericEntryDelegate.qml:368
 #, kde-format
 msgctxt ""
 "@info:tooltip Tooltip for an icon that can be displayed on an episode list "
@@ -1016,32 +1017,32 @@ msgid ""
 "author(s). Downloading and/or streaming this episode might be broken."
 msgstr ""
 
-#: qml/GenericEntryDelegate.qml:450 qml/GenericEntryListView.qml:292
+#: qml/GenericEntryDelegate.qml:451 qml/GenericEntryListView.qml:288
 #, kde-format
 msgid "Remove from Queue"
 msgstr "Retirar da cola"
 
-#: qml/GenericEntryDelegate.qml:459 qml/GenericEntryListView.qml:360
+#: qml/GenericEntryDelegate.qml:460 qml/GenericEntryListView.qml:356
 #, kde-format
 msgid "Download"
 msgstr "Descargar"
 
-#: qml/GenericEntryDelegate.qml:469
+#: qml/GenericEntryDelegate.qml:470
 #, kde-format
 msgid "Cancel Download"
 msgstr "Cancelar a descarga"
 
-#: qml/GenericEntryDelegate.qml:476
+#: qml/GenericEntryDelegate.qml:477
 #, kde-format
 msgid "Delete Download"
 msgstr "Eliminar a descarga"
 
-#: qml/GenericEntryDelegate.qml:483 qml/GenericEntryListView.qml:282
+#: qml/GenericEntryDelegate.qml:484 qml/GenericEntryListView.qml:278
 #, kde-format
 msgid "Add to Queue"
 msgstr "Engadir á cola"
 
-#: qml/GenericEntryDelegate.qml:500 qml/GenericEntryListView.qml:391
+#: qml/GenericEntryDelegate.qml:501 qml/GenericEntryListView.qml:387
 #, kde-format
 msgctxt ""
 "@action:inmenu Action to start playback by streaming the episode rather than "
@@ -1092,19 +1093,19 @@ msgctxt "@title:group Status of downloaded episodes"
 msgid "Episodes without Media Files"
 msgstr "Episodios non marcados como favoritos"
 
-#: qml/GenericEntryListView.qml:197
+#: qml/GenericEntryListView.qml:193
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort episodes"
 msgid "Sort"
 msgstr "Ordenar"
 
-#: qml/GenericEntryListView.qml:199
+#: qml/GenericEntryListView.qml:195
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort episodes"
 msgstr "Seleccionar como ordenar os episodios."
 
-#: qml/GenericEntryListView.qml:253
+#: qml/GenericEntryListView.qml:249
 #, kde-format
 msgctxt ""
 "@action:intoolbar Button to open menu to filter episodes based on their "
@@ -1112,43 +1113,43 @@ msgctxt ""
 msgid "Filter"
 msgstr "Filtrar"
 
-#: qml/GenericEntryListView.qml:254
+#: qml/GenericEntryListView.qml:250
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter episodes by status"
 msgstr "Filtrar os episodios por estado."
 
-#: qml/GenericEntryListView.qml:263
+#: qml/GenericEntryListView.qml:259
 #, kde-format
 msgid "Select All"
 msgstr "Seleccionalo todo"
 
-#: qml/GenericEntryListView.qml:273
+#: qml/GenericEntryListView.qml:269
 #, kde-format
 msgid "Deselect All"
 msgstr "Anular a selección"
 
-#: qml/GenericEntryListView.qml:302
+#: qml/GenericEntryListView.qml:298
 #, kde-format
 msgid "Mark as Played"
 msgstr "Marcar como reproducido"
 
-#: qml/GenericEntryListView.qml:311
+#: qml/GenericEntryListView.qml:307
 #, kde-format
 msgid "Mark as Unplayed"
 msgstr "Marcar como non reproducido"
 
-#: qml/GenericEntryListView.qml:320
+#: qml/GenericEntryListView.qml:316
 #, kde-format
 msgid "Label as \"New\""
 msgstr "Etiquetar como novo"
 
-#: qml/GenericEntryListView.qml:330
+#: qml/GenericEntryListView.qml:326
 #, kde-format
 msgid "Remove \"New\" Label"
 msgstr "Retirar a etiqueta de novo"
 
-#: qml/GenericEntryListView.qml:371
+#: qml/GenericEntryListView.qml:367
 #, kde-format
 msgctxt "context menu action"
 msgid "Delete Download"
@@ -1156,7 +1157,7 @@ msgid_plural "Delete Downloads"
 msgstr[0] "Eliminar a descarga"
 msgstr[1] "Eliminar as descargas"
 
-#: qml/GenericEntryListView.qml:381
+#: qml/GenericEntryListView.qml:377
 #, fuzzy, kde-format
 #| msgid "Cancel Download"
 msgctxt "context menu action"
