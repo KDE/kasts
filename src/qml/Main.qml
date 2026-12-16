@@ -8,6 +8,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
 import org.kde.config as KConfig
@@ -106,6 +107,10 @@ Kirigami.ApplicationWindow {
     Component.onCompleted: {
         currentPage = KastsState.lastOpenedPage;
         pageStack.initialPage = pushPage(currentPage);
+
+        if (Database.dbError) {
+            (Qt.createComponent("org.kde.kasts", "DatabaseErrorDialog").createObject(Controls.Overlay.overlay) as DatabaseErrorDialog).open();
+        }
     }
 
     Component.onDestruction: {

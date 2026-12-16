@@ -116,6 +116,7 @@ qt_add_qml_module(kasts URI org.kde.kasts
         qml/ChapterListDelegate.qml
         qml/ChapterDialog.qml
         qml/SyncPasswordOverlay.qml
+        qml/DatabaseErrorDialog.qml
         qml/Settings/SettingsView.qml
         qml/Settings/AppearanceSettingsPage.qml
         qml/Settings/PlaybackSettingsPage.qml
@@ -417,6 +418,8 @@ if(ANDROID)
         edit-select-all
         edit-select-none
         edit-copy
+        edit-undo-symbolic
+        database-symbolic
         download
         media-playlist-append
         media-seek-backward
@@ -441,6 +444,7 @@ if(ANDROID)
         dialog-ok
         dialog-cancel
         dialog-close
+        dialog-warning
         computer
         computer-laptop
         network-server-database

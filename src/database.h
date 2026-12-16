@@ -20,6 +20,10 @@ class Database : public QObject
     QML_ELEMENT
     QML_SINGLETON
 
+    Q_PROPERTY(int version READ version CONSTANT)
+    Q_PROPERTY(bool dbError READ dbError CONSTANT)
+    Q_PROPERTY(QStringList availableBackups READ availableBackups CONSTANT)
+
 public:
     static Database &instance()
     {
@@ -43,12 +47,18 @@ public:
     // to be used in separate threads; error reporting has to be done manually in thread!
     static bool executeThread(QSqlQuery &query);
 
+    int version();
+    bool dbError() const;
+    QStringList availableBackups() const;
+
+    Q_INVOKABLE bool revertToBackup(const QString backupDbFile);
+
 Q_SIGNALS:
     void error(ErrorLogModel::Type type, const QString &message);
 
 private:
     Database();
-    int version();
+    void initializeDatabase();
 
     bool execute(const QString &queryString);
 
@@ -76,6 +86,8 @@ private:
     void createBackup(const QString &suffix);
     void cleanup();
     void setWalMode();
+
+    bool m_dbError = false;
 
     inline static const int m_timeout = 500000; // retry timeout for db retries in microseconds
     inline static const int m_timeoutRandomness = 100000; // some randomness on top of retry interval

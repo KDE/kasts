@@ -33,13 +33,7 @@
 
 Database::Database()
 {
-    Database::openDatabase();
-
-    if (!migrate()) {
-        qCritical() << "Failed to migrate the database";
-    }
-
-    cleanup();
+    initializeDatabase();
 
     qCDebug(kastsObjects) << "Database constructed" << this;
 }
@@ -47,6 +41,17 @@ Database::Database()
 Database::~Database()
 {
     qCDebug(kastsObjects) << "Database destructed" << this;
+}
+
+void Database::initializeDatabase()
+{
+    Database::openDatabase();
+
+    if (!migrate()) {
+        qCritical() << "Failed to migrate the database";
+    }
+
+    cleanup();
 }
 
 void Database::openDatabase(const QString &connectionName)
@@ -108,6 +113,7 @@ bool Database::migrate()
     if (dbversion < 19)
         TRUE_OR_RETURN(migrateTo19());
     if (dbversion > 19) {
+        m_dbError = true; // This will trigger an error dialog on startup
         qCritical() << "Database version number" << dbversion
                     << "is larger than the highest version supported by the app. You've likely downgraded the app. Stopping now since continuing will lead to "
                        "corruption of the database.";
@@ -1001,6 +1007,41 @@ void Database::createBackup(const QString &suffix)
     }
 }
 
+QStringList Database::availableBackups() const
+{
+    return QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation))
+        .entryList({m_dbName + QStringLiteral(".*")}, QDir::Files | QDir::NoDotAndDotDot, QDir::Time | QDir::Reversed);
+}
+
+bool Database::revertToBackup(const QString backupDbFile)
+{
+    QString backupDatabaseFile = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/") + backupDbFile;
+    QString databaseFile = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/") + m_dbName;
+    QString corruptedDatabaseFile = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/") + QStringLiteral("-corrupted")
+        + m_dbName + QStringLiteral(".v") + QString::number(version());
+
+    closeDatabase();
+
+    if (QFile::exists(backupDatabaseFile)) {
+        if (QFile::exists(corruptedDatabaseFile)) {
+            QFile::remove(corruptedDatabaseFile);
+        }
+        if (QFile::rename(databaseFile, corruptedDatabaseFile) && QFile::copy(backupDatabaseFile, databaseFile)) {
+            qDebug() << "Restored backup database:" << backupDatabaseFile;
+        } else {
+            qDebug() << "Unable to restore backup database:" << backupDatabaseFile;
+            qDebug() << QFile::copy(backupDatabaseFile, databaseFile);
+            return false;
+        }
+    } else {
+        return false;
+    }
+
+    initializeDatabase();
+
+    return true;
+}
+
 int Database::version()
 {
     QSqlQuery query;
@@ -1016,6 +1057,11 @@ int Database::version()
         qCritical() << "Failed to check database version";
     }
     return -1;
+}
+
+bool Database::dbError() const
+{
+    return m_dbError;
 }
 
 void Database::setWalMode()
