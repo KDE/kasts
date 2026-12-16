@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 03:13+0000\n"
+"POT-Creation-Date: 2026-12-16 03:17+0000\n"
 "PO-Revision-Date: 2026-11-12 08:55+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -144,42 +144,42 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "جاري تشغيل الوسائط"
 
-#: main.cpp:149
+#: main.cpp:147
 #, kde-format
 msgid "Podcast Application"
 msgstr "تطبيق مدونات صوتية"
 
-#: main.cpp:151
+#: main.cpp:149
 #, kde-format
 msgid "Adds a new podcast to subscriptions."
 msgstr "أضف مدونة صوتية جديدة للاشتراكات."
 
-#: main.cpp:152
+#: main.cpp:150
 #, kde-format
 msgid "Podcast URL"
 msgstr "رابط المدونة الصوتية"
 
-#: main.cpp:157 qml/Main.qml:24
+#: main.cpp:155 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "كاست"
 
-#: main.cpp:159
+#: main.cpp:157
 #, kde-format
 msgid "Podcast Player"
 msgstr "مشغل مدونات صوتية"
 
-#: main.cpp:161
+#: main.cpp:159
 #, kde-format
 msgid "© 2020–2025 KDE Community"
 msgstr "© 2020–2025 مجتمع كيدي"
 
-#: main.cpp:162
+#: main.cpp:160
 #, kde-format
 msgid "Tobias Fella"
 msgstr "توبايس فيلال"
 
-#: main.cpp:163
+#: main.cpp:161
 #, kde-format
 msgid "Bart De Vries"
 msgstr "برات دي فرايس"

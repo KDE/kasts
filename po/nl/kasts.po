@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 03:13+0000\n"
+"POT-Creation-Date: 2026-12-16 03:17+0000\n"
 "PO-Revision-Date: 2026-11-07 16:04+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -143,42 +143,42 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "Medium wordt afgespeeld"
 
-#: main.cpp:149
+#: main.cpp:147
 #, kde-format
 msgid "Podcast Application"
 msgstr "Podcastprogramma"
 
-#: main.cpp:151
+#: main.cpp:149
 #, kde-format
 msgid "Adds a new podcast to subscriptions."
 msgstr "Voegt een nieuwe podcast toe aan abonnementen."
 
-#: main.cpp:152
+#: main.cpp:150
 #, kde-format
 msgid "Podcast URL"
 msgstr "Podcast-URL"
 
-#: main.cpp:157 qml/Main.qml:24
+#: main.cpp:155 qml/Main.qml:24
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
 
-#: main.cpp:159
+#: main.cpp:157
 #, kde-format
 msgid "Podcast Player"
 msgstr "Podcastafspeler"
 
-#: main.cpp:161
+#: main.cpp:159
 #, kde-format
 msgid "© 2020–2025 KDE Community"
 msgstr "© 2020-2025 De KDE gemeenschap"
 
-#: main.cpp:162
+#: main.cpp:160
 #, kde-format
 msgid "Tobias Fella"
 msgstr "Tobias Fella"
 
-#: main.cpp:163
+#: main.cpp:161
 #, kde-format
 msgid "Bart De Vries"
 msgstr "Bart De Vries"
