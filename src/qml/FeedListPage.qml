@@ -39,6 +39,7 @@ Kirigami.ScrollablePage {
 
     Component.onDestruction: {
         KastsState.feedSorting = gridView.model.sortType;
+        KastsState.feedCountProperty = gridView.model.countProperty;
         KastsState.save();
     }
 
@@ -54,7 +55,7 @@ Kirigami.ScrollablePage {
                     id: sortModel
                     // have to use script because KI18n.i18n doesn't work within ListElement
                     Component.onCompleted: {
-                        const sortList = [FeedsProxyModel.UnreadDescending, FeedsProxyModel.UnreadAscending, FeedsProxyModel.NewDescending, FeedsProxyModel.NewAscending, FeedsProxyModel.FavoriteDescending, FeedsProxyModel.FavoriteAscending, FeedsProxyModel.NameAscending, FeedsProxyModel.NameDescending];
+                        const sortList = [FeedsProxyModel.NameAscending, FeedsProxyModel.NameDescending, FeedsProxyModel.UnreadDescending, FeedsProxyModel.UnreadAscending, FeedsProxyModel.NewDescending, FeedsProxyModel.NewAscending, FeedsProxyModel.FavoriteDescending, FeedsProxyModel.FavoriteAscending];
                         for (let i in sortList) {
                             sortModel.append({
                                 name: gridView.model.getSortName(sortList[i]),
@@ -83,6 +84,49 @@ Kirigami.ScrollablePage {
 
                 onObjectAdded: (index, object) => {
                     sortMenu.actions.push(object);
+                }
+            }
+        }
+    }
+
+    Component {
+        id: countMenuComponent
+        Addons.ConvergentContextMenu {
+            id: countMenu
+
+            property Controls.ActionGroup countGroup: Controls.ActionGroup {}
+
+            property Instantiator repeater: Instantiator {
+                model: ListModel {
+                    id: countModel
+                    // have to use script because KI18n.i18n doesn't work within ListElement
+                    Component.onCompleted: {
+                        const countList = [FeedsProxyModel.CountType.Auto, FeedsProxyModel.CountType.Unread, FeedsProxyModel.CountType.New, FeedsProxyModel.CountType.Favorite, FeedsProxyModel.CountType.None];
+                        for (let i in countList) {
+                            countModel.append({
+                                name: gridView.model.getCountName(countList[i]),
+                                countProperty: countList[i]
+                            });
+                        }
+                    }
+                }
+
+                Kirigami.Action {
+                    required property string name
+                    required property int countProperty
+
+                    text: name
+                    checkable: true
+                    checked: gridView.model.countProperty === countProperty
+                    Controls.ActionGroup.group: countMenu.countGroup
+
+                    onTriggered: {
+                        gridView.model.countProperty = countProperty;
+                    }
+                }
+
+                onObjectAdded: (index, object) => {
+                    countMenu.actions.push(object);
                 }
             }
         }
@@ -118,6 +162,16 @@ Kirigami.ScrollablePage {
             tooltip: KI18n.i18nc("@info:tooltip", "Select how to sort subscriptions")
             onTriggered: {
                 const item = sortMenuComponent.createObject(root.Controls.Overlay.overlay);
+                (item as Addons.ConvergentContextMenu).popup();
+            }
+        },
+        Kirigami.Action {
+            id: countActionRoot
+            text: KI18n.i18nc("@action:intoolbar Open menu with options to select what to count on podcast items (e.g. number of unplayed episodes)", "Counter")
+            displayHint: Kirigami.DisplayHint.AlwaysHide
+            tooltip: KI18n.i18nc("@info:tooltip", "Select which number to display in counter")
+            onTriggered: {
+                const item = countMenuComponent.createObject(root.Controls.Overlay.overlay);
                 (item as Addons.ConvergentContextMenu).popup();
             }
         },
@@ -214,6 +268,7 @@ Kirigami.ScrollablePage {
         id: gridView
 
         model: FeedsProxyModel {
+            property int countProperty: KastsState.feedCountProperty
             sortType: KastsState.feedSorting
         }
 

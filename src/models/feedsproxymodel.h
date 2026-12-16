@@ -34,6 +34,15 @@ public:
     };
     Q_ENUM(SortType)
 
+    enum CountType {
+        None,
+        Auto,
+        Unread,
+        New,
+        Favorite,
+    };
+    Q_ENUM(CountType)
+
     Q_PROPERTY(QString searchFilter READ searchFilter WRITE setSearchFilter NOTIFY searchFilterChanged)
     Q_PROPERTY(SortType sortType READ sortType WRITE setSortType NOTIFY sortTypeChanged)
 
@@ -50,6 +59,8 @@ public:
 
     Q_INVOKABLE QString getSortName(SortType type) const;
     Q_INVOKABLE QString getSortIconName(SortType type) const;
+
+    Q_INVOKABLE QString getCountName(CountType type) const;
 
     Q_INVOKABLE QItemSelection createSelection(int rowa, int rowb);
 

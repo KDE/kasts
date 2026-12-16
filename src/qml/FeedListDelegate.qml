@@ -41,7 +41,22 @@ Controls.ItemDelegate {
     required property int cardMargin
 
     readonly property int feedSorting: listView.model.sortType
-    readonly property int countProperty: (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0))
+    readonly property int countProperty: {
+        switch (listView.model.countProperty) {
+        case FeedsProxyModel.CountType.None:
+            return 0;
+        case FeedsProxyModel.CountType.Auto:
+            return (feedSorting === FeedsProxyModel.UnreadDescending || feedSorting === FeedsProxyModel.UnreadAscending || feedSorting === FeedsProxyModel.NameAscending || feedSorting === FeedsProxyModel.NameDescending) ? unreadCount : ((feedSorting === FeedsProxyModel.NewDescending || feedSorting === FeedsProxyModel.NewAscending) ? newCount : ((feedSorting === FeedsProxyModel.FavoriteDescending || feedSorting === FeedsProxyModel.FavoriteAscending) ? favoriteCount : 0));
+        case FeedsProxyModel.CountType.Unread:
+            return unreadCount;
+        case FeedsProxyModel.CountType.New:
+            return newCount;
+        case FeedsProxyModel.CountType.Favorite:
+            return favoriteCount;
+        default:
+            return 0;
+        }
+    }
     readonly property int borderWidth: 1
 
     readonly property bool selected: {
@@ -222,7 +237,7 @@ Controls.ItemDelegate {
 
         Rectangle {
             id: countRectangle
-            visible: root.countProperty > 0
+            visible: root.countProperty > 0 && root.listView.model.countProperty !== FeedsProxyModel.CountType.None
             anchors.top: img.top
             anchors.right: img.right
             width: Math.max(actionsButton.width, countLabel.width)

@@ -279,7 +279,7 @@ void FeedsModel::updateFavoriteCount(const qint64 feeduid)
     query.bindValue(QStringLiteral(":feeduid"), feeduid);
     Database::instance().execute(query);
     if (query.next()) {
-        m_feeds[feeduid].newCount = query.value(QStringLiteral("favoriteCount")).toLongLong();
+        m_feeds[feeduid].favoriteCount = query.value(QStringLiteral("favoriteCount")).toLongLong();
     }
 
     qint64 idx = m_feedOrder.indexOf(feeduid);

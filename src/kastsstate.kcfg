@@ -16,19 +16,23 @@
         <entry name="episodeListFilterType" type="Enum">
           <choices name="AbstractEpisodeProxyModel::FilterType">
           </choices>
-          <default>AbstractEpisodeProxyModel::NoFilter</default>
+          <default>AbstractEpisodeProxyModel::FilterType::NoFilter</default>
         </entry>
         <entry name="episodeListSortType" type="Enum">
           <choices name="AbstractEpisodeProxyModel::SortType">
           </choices>
-          <default>AbstractEpisodeProxyModel::DateDescending</default>
+          <default>AbstractEpisodeProxyModel::SortType::DateDescending</default>
         </entry>
         <entry name="feedSorting" type="Enum">
           <choices name="FeedsProxyModel::SortType">
           </choices>
-          <default>FeedsProxyModel::UnreadDescending</default>
+          <default>FeedsProxyModel::SortType::NameAscending</default>
         </entry>
-
+        <entry name="feedCountProperty" type="Enum">
+          <choices name="FeedsProxyModel::CountType">
+          </choices>
+          <default>FeedsProxyModel::CountType::Auto</default>
+        </entry>
     </group>
 
 </kcfg>

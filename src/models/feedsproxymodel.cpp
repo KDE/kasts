@@ -157,6 +157,24 @@ QString FeedsProxyModel::getSortIconName(SortType type) const
     }
 }
 
+QString FeedsProxyModel::getCountName(CountType type) const
+{
+    switch (type) {
+    case CountType::None:
+        return i18nc("@label:chooser Do not show counter on podcast item", "None");
+    case CountType::Auto:
+        return i18nc("@label:chooser Automatically decide which quantity is shown on the counter on podcast items", "Automatic");
+    case CountType::Unread:
+        return i18nc("@label:chooser Count podcasts by amount of unplayed episodes", "Unplayed episodes");
+    case CountType::New:
+        return i18nc("@label:chooser Count podcasts by amount of new episodes", "New episodes");
+    case CountType::Favorite:
+        return i18nc("@label:chooser Count podcasts by amount of favorites", "Favorites");
+    default:
+        return QString();
+    }
+}
+
 // Hack to get a QItemSelection in QML
 QItemSelection FeedsProxyModel::createSelection(int rowa, int rowb)
 {
