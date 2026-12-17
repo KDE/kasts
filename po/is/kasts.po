@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:02+0000\n"
+"POT-Creation-Date: 2026-12-17 00:59+0000\n"
 "PO-Revision-Date: 2026-03-13 13:03+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -48,7 +48,7 @@ msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
 msgstr "Ógild miðlaskrá"
 
-#: database.cpp:941 utils/updatefeedjob.cpp:1134
+#: database.cpp:947 utils/updatefeedjob.cpp:1134
 #, fuzzy, kde-format
 #| msgid "Error: %1"
 msgctxt ""
@@ -148,7 +148,7 @@ msgctxt "Explanation for sleep inhibit during media playback"
 msgid "Playing Media"
 msgstr "Spila miðlaskrá"
 
-#: main.cpp:109 qml/Main.qml:24
+#: main.cpp:109 qml/Main.qml:25
 #, kde-format
 msgid "Kasts"
 msgstr "Kasts"
@@ -383,6 +383,46 @@ msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
 msgid "Podcast title: Z → A"
 msgstr "Titill hlaðvarps: Ö → A"
 
+#: models/feedsproxymodel.cpp:164
+#, kde-format
+msgctxt "@label:chooser Do not show counter on podcast item"
+msgid "None"
+msgstr ""
+
+#: models/feedsproxymodel.cpp:166
+#, fuzzy, kde-format
+#| msgctxt "@title Form header for settings related to automatic syncing"
+#| msgid "Automatic syncing"
+msgctxt ""
+"@label:chooser Automatically decide which quantity is shown on the counter "
+"on podcast items"
+msgid "Automatic"
+msgstr "Sjálfvirk samstilling"
+
+#: models/feedsproxymodel.cpp:168
+#, fuzzy, kde-format
+#| msgctxt "@label:chooser Choice of filter for episode list"
+#| msgid "Unplayed episodes"
+msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
+msgid "Unplayed episodes"
+msgstr "Óspilaðir þættir"
+
+#: models/feedsproxymodel.cpp:170
+#, fuzzy, kde-format
+#| msgctxt "@label:chooser Choice of filter for episode list"
+#| msgid "Played episodes"
+msgctxt "@label:chooser Count podcasts by amount of new episodes"
+msgid "New episodes"
+msgstr "Spilaðir þættir"
+
+#: models/feedsproxymodel.cpp:172
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
+#| msgid "Add to Favorites"
+msgctxt "@label:chooser Count podcasts by amount of favorites"
+msgid "Favorites"
+msgstr "Bæta við eftirlæti"
+
 #: models/itunessearchmodel.cpp:52
 #, kde-format
 msgctxt "@label:chooser Choice of search providers"
@@ -471,6 +511,102 @@ msgstr "Leyfa einu sinni"
 #, kde-format
 msgid "Always Allow"
 msgstr "Leyfa alltaf"
+
+#: qml/DatabaseErrorDialog.qml:27
+#, fuzzy, kde-format
+#| msgid "Database error"
+msgctxt "@title of dialog box"
+msgid "Critical Database Error"
+msgstr "Gagnagrunnsvilla"
+
+#: qml/DatabaseErrorDialog.qml:34
+#, kde-format
+msgctxt "@info inside a Critical Database Error dialog"
+msgid ""
+"The most likely reason is a database version mismatch caused by downgrading "
+"the app to an earlier version.\n"
+"Continuing will likely lead to (further) database corruption."
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:40
+#, kde-format
+msgctxt ""
+"@info Text in a database error dialog. Abort refers to the standard 'abort' "
+"button on the dialog which should be translated the same as the button."
+msgid "'Abort' will close the app."
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:47
+#, kde-format
+msgctxt ""
+"@info Text in a database error dialog. Restore refers to the 'restore' "
+"button on this dialog and should be translated the same as the button."
+msgid ""
+"'Restore' will try to roll back to a saved copy from before the previous "
+"database upgrade. This will erase any changes made since that backup was "
+"made."
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:53
+#, fuzzy, kde-format
+#| msgid "Abort"
+msgctxt "@action:button on database error dialog"
+msgid "Abort"
+msgstr "Hætta við"
+
+#: qml/DatabaseErrorDialog.qml:60
+#, kde-format
+msgctxt "@action:button on database error dialog"
+msgid "Restore DB backup"
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:68
+#, kde-format
+msgctxt "@action:button on database error dialog"
+msgid "Continue anyway"
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:85
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Are you sure you want to continue?"
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "This will likely cause database corruption."
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:102
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Select a database backup to restore"
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:110
+#, kde-format
+msgctxt "@info in a dialog box regarding picking a database backup to restore"
+msgid "The backups are sorted from newest to oldest."
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:151
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Restoring backup database succeeded"
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:152
+#, kde-format
+msgctxt "@info"
+msgid "Kasts will now be closed. Please restart."
+msgstr ""
+
+#: qml/DatabaseErrorDialog.qml:168
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Restoring backup database failed"
+msgstr ""
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -561,7 +697,8 @@ msgstr "Enginn titill þáttar"
 msgid "No episode loaded"
 msgstr "Engum þætti hlaðið inn"
 
-#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:94 qml/KastsGlobalDrawer.qml:87
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:138
+#: qml/KastsGlobalDrawer.qml:87
 #, kde-format
 msgctxt "@title of page allowing to search for new podcasts online"
 msgid "Discover"
@@ -724,7 +861,7 @@ msgid "Refresh All Podcasts"
 msgstr "Endurhlaða öll hlaðvörp"
 
 #: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
-#: qml/FeedListPage.qml:127
+#: qml/FeedListPage.qml:181
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
@@ -737,14 +874,14 @@ msgid "Search episodes…"
 msgstr "Leita í þáttum…"
 
 #: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
-#: qml/FeedListPage.qml:176 qml/QueuePage.qml:91
+#: qml/FeedListPage.qml:230 qml/QueuePage.qml:91
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr ""
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
-#: qml/FeedListPage.qml:181 qml/QueuePage.qml:96
+#: qml/FeedListPage.qml:235 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
@@ -871,43 +1008,57 @@ msgctxt "@title of page with list of podcast subscriptions"
 msgid "Subscriptions"
 msgstr "Áskriftir"
 
-#: qml/FeedListPage.qml:101 qml/QueuePage.qml:40
+#: qml/FeedListPage.qml:145 qml/QueuePage.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh All Podcasts"
 msgstr "Endurhlaða öll hlaðvörp"
 
-#: qml/FeedListPage.qml:107
+#: qml/FeedListPage.qml:151
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Add Podcast…"
 msgstr "Bæta við hlaðvarpi…"
 
-#: qml/FeedListPage.qml:116
+#: qml/FeedListPage.qml:160
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
 msgid "Sort"
 msgstr "Raða"
 
-#: qml/FeedListPage.qml:118
+#: qml/FeedListPage.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort subscriptions"
 msgstr "Velja hvernig á að raða áskriftum"
 
-#: qml/FeedListPage.qml:132
+#: qml/FeedListPage.qml:170
+#, kde-format
+msgctxt ""
+"@action:intoolbar Open menu with options to select what to count on podcast "
+"items (e.g. number of unplayed episodes)"
+msgid "Counter"
+msgstr ""
+
+#: qml/FeedListPage.qml:172
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select which number to display in counter"
+msgstr ""
+
+#: qml/FeedListPage.qml:186
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Import Podcasts…"
 msgstr "Flytja inn hlaðvörp…"
 
-#: qml/FeedListPage.qml:138
+#: qml/FeedListPage.qml:192
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export Podcasts…"
 msgstr "Flytja út hlaðvörp…"
 
-#: qml/FeedListPage.qml:167
+#: qml/FeedListPage.qml:221
 #, fuzzy, kde-format
 #| msgctxt "@title of page with list of podcast subscriptions"
 #| msgid "Subscriptions"
@@ -915,43 +1066,43 @@ msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search subscriptions…"
 msgstr "Áskriftir"
 
-#: qml/FeedListPage.qml:194
+#: qml/FeedListPage.qml:248
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Podcasts"
 msgstr "Flytja inn hlaðvörp"
 
-#: qml/FeedListPage.qml:196 qml/FeedListPage.qml:204
+#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "OPML Files (*.opml)"
 msgstr "OPML-skrár (*.opml)"
 
-#: qml/FeedListPage.qml:196
+#: qml/FeedListPage.qml:250
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "XML Files (*.xml)"
 msgstr "XML-skrár (*.xml)"
 
-#: qml/FeedListPage.qml:196 qml/FeedListPage.qml:204
+#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "All Files (*)"
 msgstr "Allar skrár (*)"
 
-#: qml/FeedListPage.qml:202
+#: qml/FeedListPage.qml:256
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Podcasts"
 msgstr "Flytja út hlaðvörp"
 
-#: qml/FeedListPage.qml:226
+#: qml/FeedListPage.qml:281
 #, kde-format
 msgctxt "@info Placeholder message for empty podcast list"
 msgid "No podcasts added yet"
 msgstr "Engum hlaðvörpum hefur enn verið bætt við"
 
-#: qml/FeedListPage.qml:226
+#: qml/FeedListPage.qml:281
 #, kde-format
 msgctxt ""
 "@info Placeholder message for podcast list when no podcast matches the "
@@ -959,19 +1110,19 @@ msgctxt ""
 msgid "No podcasts found"
 msgstr "Engin hlaðvörp fundust"
 
-#: qml/FeedListPage.qml:227
+#: qml/FeedListPage.qml:282
 #, kde-format
 msgctxt "@info:tipoftheday"
 msgid "Get started by adding podcasts:"
 msgstr "Byrjaðu á því að bæta við hlaðvörpum:"
 
-#: qml/FeedListPage.qml:244
+#: qml/FeedListPage.qml:299
 #, kde-format
 msgctxt "@action:button"
 msgid "Search Online"
 msgstr "Leita á netinu"
 
-#: qml/FeedListPage.qml:271
+#: qml/FeedListPage.qml:326
 #, kde-format
 msgctxt "@action:button"
 msgid "Synchronize"
@@ -1199,7 +1350,7 @@ msgctxt "@title of dialog with app settings"
 msgid "Settings"
 msgstr "Stillingar"
 
-#: qml/Main.qml:194
+#: qml/Main.qml:199
 #, kde-format
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
@@ -1207,7 +1358,7 @@ msgid_plural "Updated %2 of %1 Podcasts"
 msgstr[0] "Uppfærði %2 af %1 hlaðvarpi"
 msgstr[1] "Uppfærði %2 af %1 hlaðvörpum"
 
-#: qml/Main.qml:218
+#: qml/Main.qml:223
 #, kde-format
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
@@ -1215,7 +1366,7 @@ msgid_plural "Moved %2 of %1 Files"
 msgstr[0] "Færði %2 af %1 skrá"
 msgstr[1] "Færði %2 af %1 skrám"
 
-#: qml/Main.qml:273
+#: qml/Main.qml:278
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
