@@ -414,9 +414,8 @@ void UpdateFeedJob::processFeed(const Syndication::FeedPtr feed, DataTypes::Feed
         }
     }
 
-    bool authorsChanged = false;
     // Process feed authors
-    authorsChanged = authorsChanged || processFeedAuthors(feed->authors(), otherItems, updatedFeed);
+    const bool authorsChanged = processFeedAuthors(feed->authors(), otherItems, updatedFeed);
 
     qCDebug(kastsUpdater) << "Updated feed details:" << feed->title();
 
@@ -467,7 +466,8 @@ bool UpdateFeedJob::processFeedAuthors(const QList<Syndication::PersonPtr> &auth
 
     if (authors.count() > 0) {
         for (auto &author : authors) {
-            isNewOrModified = isNewOrModified || processFeedAuthor(author->name(), QLatin1String(""), updatedFeed);
+            const bool updateFeedAuthor = processFeedAuthor(author->name(), QLatin1String(""), updatedFeed);
+            isNewOrModified = isNewOrModified || updateFeedAuthor;
         }
     } else {
         // Try to find itunes fields if plain author doesn't exist
@@ -487,7 +487,8 @@ bool UpdateFeedJob::processFeedAuthors(const QList<Syndication::PersonPtr> &auth
             // qCDebug(kastsUpdater) << "authorname" << authorname;
         }
         if (!authorname.isEmpty()) {
-            isNewOrModified = isNewOrModified || processFeedAuthor(authorname, authoremail, updatedFeed);
+            const bool updateFeedAuthor = processFeedAuthor(authorname, authoremail, updatedFeed);
+            isNewOrModified = isNewOrModified || updateFeedAuthor;
         }
     }
     return isNewOrModified;
@@ -525,7 +526,6 @@ bool UpdateFeedJob::processEntry(const Syndication::ItemPtr &entry, DataTypes::F
 {
     qCDebug(kastsUpdater) << "Processing" << entry->title();
     bool isNewOrModified = false;
-    bool isUpdateDependencies = false;
     QString id = entry->id();
 
     if (updatedFeed.entries.contains(id)) {
@@ -616,16 +616,21 @@ bool UpdateFeedJob::processEntry(const Syndication::ItemPtr &entry, DataTypes::F
     if (!updatedFeed.entryOrder.contains(id)) {
         updatedFeed.entryOrder.append(id);
     }
+
+    // NOTE: do not put the method calls below inline with the or-operators
+    // the function calls will be short-circuited!
+
     // Process authors
-    isUpdateDependencies = isUpdateDependencies || processEntryAuthors(id, entry->authors(), otherItems, updatedFeed);
+    const bool isUpdateEntryAuthors = processEntryAuthors(id, entry->authors(), otherItems, updatedFeed);
 
     // Process chapters
-    isUpdateDependencies = isUpdateDependencies || processChapters(id, otherItems, entry->link(), updatedFeed);
+    const bool isUpdateChapters = processChapters(id, otherItems, entry->link(), updatedFeed);
 
     // Process enclosures
-    isUpdateDependencies = isUpdateDependencies || processEnclosures(id, entry->enclosures(), updatedFeed);
+    const bool isUpdateEnclosures = processEnclosures(id, entry->enclosures(), updatedFeed);
 
-    return isNewOrModified || isUpdateDependencies; // this is a new or updated entry, or an enclosure, chapter or author has been changed/added
+    return isNewOrModified || isUpdateEntryAuthors || isUpdateChapters
+        || isUpdateEnclosures; // this is a new or updated entry, or an enclosure, chapter or author has been changed/added
 }
 
 bool UpdateFeedJob::processEntryAuthors(const QString &id,
@@ -637,14 +642,17 @@ bool UpdateFeedJob::processEntryAuthors(const QString &id,
 
     if (authors.count() > 0) {
         for (const auto &author : authors) {
-            newOrModifiedAuthors = newOrModifiedAuthors || processEntryAuthor(id, author->name(), author->email(), updatedFeed);
+            const bool updateEntryAuthor = processEntryAuthor(id, author->name(), author->email(), updatedFeed);
+            newOrModifiedAuthors = newOrModifiedAuthors || updateEntryAuthor;
         }
     } else {
         // As fallback, check if there is itunes "author" information
         Syndication::PersonPtr author;
         QString authorName = otherItems.value(QStringLiteral("http://www.itunes.com/dtds/podcast-1.0.dtdauthor")).text();
-        if (authorName.isEmpty())
-            newOrModifiedAuthors = newOrModifiedAuthors || processEntryAuthor(id, authorName, QLatin1String(""), updatedFeed);
+        if (authorName.isEmpty()) {
+            const bool updateEntryAuthor = processEntryAuthor(id, authorName, QLatin1String(""), updatedFeed);
+            newOrModifiedAuthors = newOrModifiedAuthors || updateEntryAuthor;
+        }
     }
 
     return newOrModifiedAuthors;
