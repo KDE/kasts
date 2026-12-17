@@ -125,6 +125,7 @@ Kirigami.ScrollablePage {
             required property string description
             required property string author
             required property date lastUpdated
+            required property bool isSubscribed
 
             text: name
 
@@ -143,18 +144,20 @@ Kirigami.ScrollablePage {
 
                 Controls.ToolButton {
                     id: subscribeAction
-                    text: enabled ? KI18n.i18n("Subscribe") : KI18n.i18n("Subscribed")
-                    icon.name: "kt-add-feeds"
+                    text: listItem.isSubscribed ? KI18n.i18n("Remove Podcast") : KI18n.i18n("Subscribe")
+                    icon.name: listItem.isSubscribed ? "delete" : "kt-add-feeds"
                     display: Controls.ToolButton.IconOnly
-                    enabled: !DataManager.feedExists(listItem.url)
 
                     Controls.ToolTip.text: text
                     Controls.ToolTip.visible: hovered
                     Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
 
                     onClicked: {
-                        DataManager.addFeed(listItem.url);
-                        enabled = false;
+                        if (listItem.isSubscribed) {
+                            DataManager.removeFeed(DataManager.findFeeduids([listItem.url])[0]);
+                        } else {
+                            DataManager.addFeed(listItem.url);
+                        }
                     }
                 }
             }
@@ -163,9 +166,8 @@ Kirigami.ScrollablePage {
 
             onClicked: {
                 (Controls.ApplicationWindow.window as Main).pageStack.push(Qt.createComponent("org.kde.kasts", "FeedDetailsPage"), {
-                    feed: subscribeAction.enabled ? DataManager.getFeed(url, name, image, link, description, author, lastUpdated) : DataManager.getFeed(DataManager.findFeeduids([listItem.url])[0]),
-                    subscribeAction: subscribeAction,
-                    showMoreInfo: true
+                    feed: listItem.isSubscribed ? DataManager.getFeed(DataManager.findFeeduids([listItem.url])[0]) : DataManager.getFeed(url, name, image, link, description, author, lastUpdated),
+                    showMoreInfo: !listItem.isSubscribed
                 });
             }
         }

@@ -24,7 +24,6 @@ Kirigami.ScrollablePage {
 
     required property Feed feed
 
-    property var subscribeAction: undefined // this is only used if instantiated from the discoverpage
     property AbstractEpisodeProxyModel entriesModel: feed.entriesProxyModel
 
     property bool showMoreInfo: false
@@ -182,17 +181,11 @@ Kirigami.ScrollablePage {
                             onTriggered: root.refreshing = true
                         },
                         Kirigami.Action {
-                            icon.name: "kt-add-feeds"
-                            text: enabled ? KI18n.i18n("Subscribe") : KI18n.i18n("Subscribed")
-                            enabled: !DataManager.feedExists(root.feed.url)
                             visible: !root.feed.isSubscribed
+                            icon.name: "kt-add-feeds"
+                            text: KI18n.i18n("Subscribe")
                             onTriggered: {
                                 DataManager.addFeed(root.feed.url);
-                                enabled = false;
-                                // Also disable button on discoverpage
-                                if (root.subscribeAction !== undefined) {
-                                    root.subscribeAction.enabled = false;
-                                }
                             }
                         },
                         Kirigami.Action {
@@ -202,6 +195,25 @@ Kirigami.ScrollablePage {
                             checked: root.showMoreInfo
                             onCheckedChanged: checked => {
                                 root.showMoreInfo = checked;
+                            }
+                        },
+                        Kirigami.Action {
+                            visible: root.feed.isSubscribed
+                            displayHint: Kirigami.DisplayHint.AlwaysHide
+                            icon.name: "delete"
+                            text: KI18n.i18nc("@action:intoolbar", "Remove Podcast")
+                            onTriggered: {
+                                const pageStack = (root.Controls.ApplicationWindow.window as Main).pageStack;
+                                if (pageStack.depth > 1) {
+                                    while (pageStack.depth > 1) {
+                                        pageStack.pop();
+                                        if (pageStack.lastItem instanceof FeedDetailsPage && (pageStack.lastItem as FeedDetailsPage).feed?.feeduid === root.feed.feeduid) {
+                                            // We've arrived at this page and popped it, so we stop popping
+                                            break;
+                                        }
+                                    }
+                                }
+                                DataManager.removeFeed(root.feed.feeduid);
                             }
                         }
                     ]

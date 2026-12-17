@@ -24,7 +24,6 @@ bool FeedsProxyModel::archived() const
 
 void FeedsProxyModel::setArchived(const bool archived)
 {
-    qDebug() << "called" << m_archived << archived << m_feedsModel;
     if (m_archived != archived || !m_feedsModel) {
         m_archived = archived;
 

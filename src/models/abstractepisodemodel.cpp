@@ -59,7 +59,7 @@ AbstractEpisodeModel::AbstractEpisodeModel(const QString &feedQuery, const QStri
         for (const qint64 entryuid : std::as_const(entryuids)) {
             qsizetype idx = m_entryOrder.indexOf(entryuid);
             if (idx > -1 && m_entries.contains(entryuid)) {
-                Q_EMIT dataChanged(index(idx, 0), index(idx, 0), {AbstractEpisodeModel::Roles::ReadRole});
+                Q_EMIT dataChanged(index(idx, 0), index(idx, 0));
             }
         }
     });
@@ -330,7 +330,7 @@ void AbstractEpisodeModel::updateInternalState()
     while (query.next()) {
         DataTypes::EnclosureDetails enclosureDetails;
         qint64 entryuid = query.value(QStringLiteral("entryuid")).toLongLong();
-        if (m_entries.contains(entryuid) && m_entries[entryuid].enclosure.enclosureuid == 0) {
+        if (m_entries.contains(entryuid) && !m_entries[entryuid].hasEnclosure) {
             m_entries[entryuid].enclosure.enclosureuid = query.value(QStringLiteral("enclosureuid")).toLongLong();
             m_entries[entryuid].enclosure.type = query.value(QStringLiteral("type")).toString();
             m_entries[entryuid].enclosure.duration = query.value(QStringLiteral("duration")).toLongLong();

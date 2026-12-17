@@ -1,0 +1,71 @@
+/**
+ * SPDX-FileCopyrightText: 2026 Bart De Vries <bart@mogwai.be>
+ *
+ * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+ */
+
+import QtQuick
+import QtQuick.Layouts
+import QtQuick.Controls as Controls
+
+import org.kde.kirigami as Kirigami
+import org.kde.ki18n
+
+import org.kde.kasts
+
+Kirigami.PromptDialog {
+    id: root
+
+    required property list<int> feeduids
+
+    maximumWidth: Kirigami.Units.gridUnit * 25
+
+    standardButtons: Kirigami.Dialog.NoButton
+    showCloseButton: true
+
+    function closePages() {
+        const mainWindow = (root.Controls.ApplicationWindow.window as Main);
+        for (let feeduid in root.feeduids) {
+            if (mainWindow.lastFeeduid === feeduid) {
+                while (mainWindow.pageStack.depth > 1) {
+                    mainWindow.pageStack.pop();
+                }
+            }
+        }
+    }
+
+    title: KI18n.i18ncp("@title of dialog for deleting or archiving podcasts", "Remove / Archive Podcast", "Remove / Archive Podcasts", root.feeduids.length)
+
+    ColumnLayout {
+        Kirigami.SelectableLabel {
+            Layout.fillWidth: true
+            wrapMode: Text.Wrap
+            text: KI18n.i18nc("@info inside dialog box", "Delete will completely remove all episodes, downloads, history and statistics related to the podcast.")
+        }
+
+        Kirigami.SelectableLabel {
+            Layout.fillWidth: true
+            wrapMode: Text.Wrap
+            text: KI18n.i18nc("@info inside dialog box", "Archive will hide the podcast and its episodes from the main lists and will stop retrieving updates. Existing downloads, play statuses and statistics will be kept.")
+        }
+    }
+
+    customFooterActions: [
+        Kirigami.Action {
+            icon.name: "delete"
+            text: KI18n.i18ncp("@action:button", "Remove Podcast", "Remove Podcasts", root.feeduids.length)
+            onTriggered: {
+                root.closePages();
+                DataManager.removeFeeds(root.feeduids);
+            }
+        },
+        Kirigami.Action {
+            icon.name: "archive-insert"
+            text: KI18n.i18ncp("@action:button", "Archive Podcast", "Archive Podcasts", root.feeduids.length)
+            onTriggered: {
+                root.closePages();
+                // to be done
+            }
+        }
+    ]
+}

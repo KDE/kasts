@@ -117,6 +117,7 @@ qt_add_qml_module(kasts URI org.kde.kasts
         qml/ChapterDialog.qml
         qml/SyncPasswordOverlay.qml
         qml/DatabaseErrorDialog.qml
+        qml/RemoveFeedsDialog.qml
         qml/Settings/SettingsView.qml
         qml/Settings/AppearanceSettingsPage.qml
         qml/Settings/PlaybackSettingsPage.qml
@@ -476,6 +477,8 @@ if(ANDROID)
         emblem-unmounted
         emblem-added
         emblem-remove
+        archive-insert
+        archive-extract
     )
     ecm_add_android_apk(kasts ANDROID_DIR ${CMAKE_SOURCE_DIR}/android)
 else()

@@ -17,12 +17,24 @@
 #include <QString>
 #include <QVariant>
 
+#include "datamanager.h"
 #include "objectslogging.h"
 
 AbstractPodcastSearchModel::AbstractPodcastSearchModel(QObject *parent)
     : QAbstractListModel(parent)
 {
     qCDebug(kastsObjects) << "AbstractPodcastSearchModel constructed" << this;
+
+    connect(&DataManager::instance(), &DataManager::feedRemoved, this, [this]() {
+        if (rowCount(QModelIndex()) > 0) {
+            Q_EMIT dataChanged(index(0, 0), index(rowCount(QModelIndex()) - 1, 0), {AbstractPodcastSearchModel::Roles::isSubscribedRole});
+        }
+    });
+    connect(&DataManager::instance(), &DataManager::feedAdded, this, [this]() {
+        if (rowCount(QModelIndex()) > 0) {
+            Q_EMIT dataChanged(index(0, 0), index(rowCount(QModelIndex()) - 1, 0), {AbstractPodcastSearchModel::Roles::isSubscribedRole});
+        }
+    });
 }
 
 AbstractPodcastSearchModel::~AbstractPodcastSearchModel()
@@ -32,15 +44,14 @@ AbstractPodcastSearchModel::~AbstractPodcastSearchModel()
 
 QHash<int, QByteArray> AbstractPodcastSearchModel::roleNames() const
 {
-    return {
-        {NameRole, "name"},
-        {UrlRole, "url"},
-        {ImageRole, "image"},
-        {LinkRole, "link"},
-        {DescriptionRole, "description"},
-        {AuthorRole, "author"},
-        {LastUpdatedRole, "lastUpdated"},
-    };
+    return {{NameRole, "name"},
+            {UrlRole, "url"},
+            {ImageRole, "image"},
+            {LinkRole, "link"},
+            {DescriptionRole, "description"},
+            {AuthorRole, "author"},
+            {LastUpdatedRole, "lastUpdated"},
+            {isSubscribedRole, "isSubscribed"}};
 }
 
 QVariant AbstractPodcastSearchModel::data(const QModelIndex &index, int role) const
@@ -65,6 +76,8 @@ QVariant AbstractPodcastSearchModel::data(const QModelIndex &index, int role) co
         return QVariant::fromValue(m_feeds[index.row()].authors);
     case LastUpdatedRole:
         return QVariant::fromValue(QDateTime::fromSecsSinceEpoch(m_feeds[index.row()].lastUpdated));
+    case isSubscribedRole:
+        return QVariant::fromValue(DataManager::instance().feedExists(m_feeds[index.row()].url));
     default:
         return QVariant();
     }

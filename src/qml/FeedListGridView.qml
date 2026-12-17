@@ -180,13 +180,20 @@ GridView {
             const mainWindow = (root.Controls.ApplicationWindow.window as Main);
             for (let i in root.selectionModel.selectedIndexes) {
                 feeds[i] = root.model.data(root.selectionModel.selectedIndexes[i], FeedsModel.FeeduidRole);
-                if (mainWindow.lastFeeduid === feeds[i]) {
-                    while (mainWindow.pageStack.depth > 1) {
-                        mainWindow.pageStack.pop();
-                    }
-                }
+                // if (mainWindow.lastFeeduid === feeds[i]) {
+                //     while (mainWindow.pageStack.depth > 1) {
+                //         mainWindow.pageStack.pop();
+                //     }
+                // }
             }
-            DataManager.removeFeeds(feeds);
+            console.log(feeds);
+            console.log(Qt.createComponent("org.kde.kasts", "RemoveFeedsDialog").createObject(Controls.Overlay.overlay, {
+                feeduids: feeds
+            }));
+            (Qt.createComponent("org.kde.kasts", "RemoveFeedsDialog").createObject(Controls.Overlay.overlay, {
+                    feeduids: feeds
+                }) as RemoveFeedsDialog).open();
+            // DataManager.removeFeeds(feeds);
         }
     }
 
