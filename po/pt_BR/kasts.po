@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 03:17+0000\n"
-"PO-Revision-Date: 2026-11-07 05:54-0300\n"
+"PO-Revision-Date: 2026-12-17 07:53-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2283,7 +2283,7 @@ msgstr "Senha:"
 #: qml/UpdateNotification.qml:91 qml/UpdateNotification.qml:92
 #, kde-format
 msgid "Abort"
-msgstr "Abortar"
+msgstr "Cancelar"
 
 #: qml/VolumeSlider.qml:46
 #, kde-format
