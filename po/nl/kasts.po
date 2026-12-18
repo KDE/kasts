@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:59+0000\n"
-"PO-Revision-Date: 2026-12-16 15:53+0100\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"PO-Revision-Date: 2026-12-17 17:55+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -45,7 +45,7 @@ msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
 msgstr "Ongeldig medium voor aflevering: %1"
 
-#: database.cpp:947 utils/updatefeedjob.cpp:1134
+#: database.cpp:947 utils/updatefeedjob.cpp:1142
 #, kde-format
 msgctxt ""
 "Database error message combining the error description (%1) and the DB query "
@@ -377,40 +377,33 @@ msgstr "Podcasttitel: Z → A"
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
-msgstr ""
+msgstr "Geen"
 
 #: models/feedsproxymodel.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related to automatic syncing"
-#| msgid "Automatic syncing"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "Automatische synchronisatie"
+msgstr "Automatisch"
 
 #: models/feedsproxymodel.cpp:168
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "Niet-afgespeelde episoden"
 
 #: models/feedsproxymodel.cpp:170
-#, fuzzy, kde-format
-#| msgid "No new episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "Geen nieuwe episoden"
+msgstr "Nieuwe episoden"
 
 #: models/feedsproxymodel.cpp:172
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "Aan Favorieten toevoegen"
+msgstr "Favorieten"
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -496,11 +489,10 @@ msgid "Always Allow"
 msgstr "Altijd toestaan"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "Databasefout"
+msgstr "Kritieke databasefout"
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -510,6 +502,10 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"De meest waarschijnlijke oorzaak is een discrepantie in de databaseversie, "
+"ontstaan ​​doordat de toepassing is teruggezet naar een eerdere versie. "
+"Doorgaan zal waarschijnlijk leiden tot (verdere) beschadiging van de "
+"database."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -517,7 +513,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr ""
+msgstr "'Afbreken' zal de toepassing sluiten."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -529,10 +525,12 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
+"'Herstellen' probeert terug te keren naar een opgeslagen kopie van vóór de "
+"vorige opwaardering van de database. Hierbij gaan alle wijzigingen verloren "
+"die na het maken van die reservekopie zijn doorgevoerd."
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
 msgstr "Afbreken"
@@ -541,55 +539,55 @@ msgstr "Afbreken"
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Restore DB backup"
-msgstr ""
+msgstr "DB-reservekopie terugzetten"
 
 #: qml/DatabaseErrorDialog.qml:68
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Continue anyway"
-msgstr ""
+msgstr "Toch doorgaan"
 
 #: qml/DatabaseErrorDialog.qml:85
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Are you sure you want to continue?"
-msgstr ""
+msgstr "Wilt u echt doorgaan?"
 
 #: qml/DatabaseErrorDialog.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "This will likely cause database corruption."
-msgstr ""
+msgstr "Dit zal waarschijnlijk leiden tot beschadiging van de database."
 
 #: qml/DatabaseErrorDialog.qml:102
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Select a database backup to restore"
-msgstr ""
+msgstr "Selecteer een reservekopie van de database om te herstellen"
 
 #: qml/DatabaseErrorDialog.qml:110
 #, kde-format
 msgctxt "@info in a dialog box regarding picking a database backup to restore"
 msgid "The backups are sorted from newest to oldest."
-msgstr ""
+msgstr "De reservekopieën zijn gesorteerd van nieuwste tot oudste."
 
 #: qml/DatabaseErrorDialog.qml:151
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database succeeded"
-msgstr ""
+msgstr "Reservekopie van database herstellen is gelukt"
 
 #: qml/DatabaseErrorDialog.qml:152
 #, kde-format
 msgctxt "@info"
 msgid "Kasts will now be closed. Please restart."
-msgstr ""
+msgstr "Kasts zal nu gesloten worden. Start opnieuw."
 
 #: qml/DatabaseErrorDialog.qml:168
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database failed"
-msgstr ""
+msgstr "Reservekopie van database herstellen is mislukt"
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -1019,13 +1017,13 @@ msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
 "items (e.g. number of unplayed episodes)"
 msgid "Counter"
-msgstr ""
+msgstr "Teller"
 
 #: qml/FeedListPage.qml:172
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
-msgstr ""
+msgstr "Selecteer welk nummer in de teller te tonen"
 
 #: qml/FeedListPage.qml:186
 #, kde-format

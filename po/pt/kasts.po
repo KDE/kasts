@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:59+0000\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
 "PO-Revision-Date: 2023-06-10 10:20+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -51,7 +51,7 @@ msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
 msgstr "Ficheiro de Conteúdos Inválido"
 
-#: database.cpp:947 utils/updatefeedjob.cpp:1134
+#: database.cpp:947 utils/updatefeedjob.cpp:1142
 #, fuzzy, kde-format
 #| msgid "error: %1"
 msgctxt ""

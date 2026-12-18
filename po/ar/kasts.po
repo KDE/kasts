@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:59+0000\n"
-"PO-Revision-Date: 2026-12-03 14:33+0400\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"PO-Revision-Date: 2026-12-17 10:49+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -46,7 +46,7 @@ msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
 msgstr "وسائط غير صالحة للحلقة: %1"
 
-#: database.cpp:947 utils/updatefeedjob.cpp:1134
+#: database.cpp:947 utils/updatefeedjob.cpp:1142
 #, kde-format
 msgctxt ""
 "Database error message combining the error description (%1) and the DB query "
@@ -861,14 +861,14 @@ msgstr "ابحث في الحلقات…"
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
-msgstr ""
+msgstr "وضع التحديد: انقر على العناصر لتحديدها أو إلغاء تحديدها."
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
 #: qml/FeedListPage.qml:235 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
-msgstr ""
+msgstr "اخرج"
 
 #: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
 #, kde-format
@@ -994,7 +994,7 @@ msgstr "تفاصيل المدونة الصوتية"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
-msgstr ""
+msgstr "ادخل وضع التحديد"
 
 #: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35

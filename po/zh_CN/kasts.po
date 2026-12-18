@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:59+0000\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -46,7 +46,7 @@ msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
 msgstr ""
 
-#: database.cpp:947 utils/updatefeedjob.cpp:1134
+#: database.cpp:947 utils/updatefeedjob.cpp:1142
 #, kde-format
 msgctxt ""
 "Database error message combining the error description (%1) and the DB query "
@@ -155,10 +155,9 @@ msgid "Podcast Player"
 msgstr "播客播放器"
 
 #: main.cpp:113
-#, fuzzy, kde-format
-#| msgid "© 2020–2025 KDE Community"
+#, kde-format
 msgid "© 2020–2026 KDE Community"
-msgstr "© 2020-2025 KDE Community"
+msgstr ""
 
 #: main.cpp:114
 #, kde-format
@@ -382,38 +381,30 @@ msgid "None"
 msgstr ""
 
 #: models/feedsproxymodel.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "Label for the GUI mode selection"
-#| msgid "Auto"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "自动"
+msgstr ""
 
 #: models/feedsproxymodel.cpp:168
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
-msgstr "未播放的单集："
+msgstr ""
 
 #: models/feedsproxymodel.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Played episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "已播放的单集："
+msgstr ""
 
 #: models/feedsproxymodel.cpp:172
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "加入收藏"
+msgstr ""
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -498,11 +489,10 @@ msgid "Always Allow"
 msgstr "总是允许"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "数据库异常"
+msgstr ""
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -533,11 +523,10 @@ msgid ""
 msgstr ""
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
-msgstr "中止"
+msgstr ""
 
 #: qml/DatabaseErrorDialog.qml:60
 #, kde-format
@@ -2718,6 +2707,3 @@ msgstr ""
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr ""
-
-#~ msgid "Remove Podcast"
-#~ msgstr "移除播客"

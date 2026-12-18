@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:59+0000\n"
-"PO-Revision-Date: 2026-12-16 12:45+0100\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"PO-Revision-Date: 2026-12-17 19:44+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -52,7 +52,7 @@ msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
 msgstr "Fitxer multimèdia no vàlid de l'episodi: %1"
 
-#: database.cpp:947 utils/updatefeedjob.cpp:1134
+#: database.cpp:947 utils/updatefeedjob.cpp:1142
 #, kde-format
 msgctxt ""
 "Database error message combining the error description (%1) and the DB query "
@@ -384,41 +384,33 @@ msgstr "Títol del pòdcast: Z → A"
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
-msgstr ""
+msgstr "Sense"
 
 #: models/feedsproxymodel.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related to automatic syncing"
-#| msgid "Automatic syncing"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "Sincronització automàtica"
+msgstr "Automàtic"
 
 #: models/feedsproxymodel.cpp:168
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "Episodis sense reproduir"
 
 #: models/feedsproxymodel.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Played episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "Episodis reproduïts"
+msgstr "Episodis nous"
 
 #: models/feedsproxymodel.cpp:172
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "Afegeix als preferits"
+msgstr "Preferits"
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -506,11 +498,10 @@ msgid "Always Allow"
 msgstr "Permet sempre"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "Error de la base de dades"
+msgstr "Error crític de la base de dades"
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -520,6 +511,9 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"El motiu més probable és que no coincideixi una versió de la base de dades, "
+"causada per la desactualització de l'aplicació a una versió anterior.\n"
+"Continuar probablement portarà a (més) corrupció de la base de dades."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -527,7 +521,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr ""
+msgstr "«Interromp» tancarà l'aplicació."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -539,10 +533,12 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
+"«Restaura» intentarà tornar a una còpia desada abans de l'actualització "
+"anterior de la base de dades. Això esborrarà els canvis fets des que es va "
+"fer la còpia de seguretat."
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
 msgstr "Interromp"
@@ -551,55 +547,55 @@ msgstr "Interromp"
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Restore DB backup"
-msgstr ""
+msgstr "Restaura una còpia de seguretat de la base de dades"
 
 #: qml/DatabaseErrorDialog.qml:68
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Continue anyway"
-msgstr ""
+msgstr "Continua igualment"
 
 #: qml/DatabaseErrorDialog.qml:85
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Are you sure you want to continue?"
-msgstr ""
+msgstr "Segur que voleu continuar?"
 
 #: qml/DatabaseErrorDialog.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "This will likely cause database corruption."
-msgstr ""
+msgstr "Això probablement provocarà corrupció a la base de dades."
 
 #: qml/DatabaseErrorDialog.qml:102
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Select a database backup to restore"
-msgstr ""
+msgstr "Seleccioneu una còpia de seguretat a restaurar"
 
 #: qml/DatabaseErrorDialog.qml:110
 #, kde-format
 msgctxt "@info in a dialog box regarding picking a database backup to restore"
 msgid "The backups are sorted from newest to oldest."
-msgstr ""
+msgstr "Les còpies de seguretat estan ordenades de més nova a més antiga."
 
 #: qml/DatabaseErrorDialog.qml:151
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database succeeded"
-msgstr ""
+msgstr "La restauració de la còpia de seguretat ha estat correcta"
 
 #: qml/DatabaseErrorDialog.qml:152
 #, kde-format
 msgctxt "@info"
 msgid "Kasts will now be closed. Please restart."
-msgstr ""
+msgstr "El Kasts ara es tancarà. Reinicieu-lo."
 
 #: qml/DatabaseErrorDialog.qml:168
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database failed"
-msgstr ""
+msgstr "La restauració de la còpia de seguretat ha fallat"
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -1030,13 +1026,13 @@ msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
 "items (e.g. number of unplayed episodes)"
 msgid "Counter"
-msgstr ""
+msgstr "Comptador"
 
 #: qml/FeedListPage.qml:172
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
-msgstr ""
+msgstr "Seleccioneu quin número es mostrarà en el comptador"
 
 #: qml/FeedListPage.qml:186
 #, kde-format
