@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:02+0000\n"
-"PO-Revision-Date: 2026-12-14 13:33+0100\n"
+"PO-Revision-Date: 2026-12-18 09:50+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -155,10 +155,9 @@ msgid "Podcast Player"
 msgstr "Přehrávač podcastů"
 
 #: main.cpp:113
-#, fuzzy, kde-format
-#| msgid "© 2020–2025 KDE Community"
+#, kde-format
 msgid "© 2020–2026 KDE Community"
-msgstr "© 2020–2025 KDE Community"
+msgstr "© 2020–2026 Komunita KDE"
 
 #: main.cpp:114
 #, kde-format
@@ -375,45 +374,38 @@ msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
 msgid "Podcast title: Z → A"
 msgstr "Název podcastu: Z → A"
 
+# žádné parametry funkce v inspektoru funkcí
 #: models/feedsproxymodel.cpp:164
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
-msgstr ""
+msgstr "Žádný"
 
 #: models/feedsproxymodel.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related to automatic syncing"
-#| msgid "Automatic syncing"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "Automatická synchronizace"
+msgstr "Automaticky"
 
 #: models/feedsproxymodel.cpp:168
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "Nepřehrané epizody"
 
 #: models/feedsproxymodel.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Played episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "Přehrané epizody"
+msgstr "Nové epizody"
 
 #: models/feedsproxymodel.cpp:172
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "Přidat do oblíbených"
+msgstr "Oblíbené"
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -500,11 +492,10 @@ msgid "Always Allow"
 msgstr "Vždy povolit"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "Chyba databáze"
+msgstr "Kritická chyba databáze"
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -514,6 +505,9 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"Nejpravděpodobnější příčinou je nesoulad verzí databáze způsobený přechodem "
+"aplikace na starší verzi.\n"
+"Pokračování pravděpodobně povede k (dalšímu) poškození databáze."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -521,7 +515,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr ""
+msgstr "Tlačítko 'Přerušit' aplikaci zavře."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -533,10 +527,12 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
+"'Obnovit' se pokusí vrátit k uložené kopii z doby před předchozí aktualizací "
+"databáze. Tím dojde k vymazání všech změn provedených od vytvoření této "
+"zálohy."
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
 msgstr "Přerušit"
@@ -545,55 +541,55 @@ msgstr "Přerušit"
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Restore DB backup"
-msgstr ""
+msgstr "Obnovit zálohu databáze"
 
 #: qml/DatabaseErrorDialog.qml:68
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Continue anyway"
-msgstr ""
+msgstr "Přesto pokračovat"
 
 #: qml/DatabaseErrorDialog.qml:85
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Are you sure you want to continue?"
-msgstr ""
+msgstr "Opravdu chcete pokračovat?"
 
 #: qml/DatabaseErrorDialog.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "This will likely cause database corruption."
-msgstr ""
+msgstr "To pravděpodobně způsobí poškození databáze."
 
 #: qml/DatabaseErrorDialog.qml:102
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Select a database backup to restore"
-msgstr ""
+msgstr "Vyberte zálohu databáze, kterou chcete obnovit"
 
 #: qml/DatabaseErrorDialog.qml:110
 #, kde-format
 msgctxt "@info in a dialog box regarding picking a database backup to restore"
 msgid "The backups are sorted from newest to oldest."
-msgstr ""
+msgstr "Zálohy jsou seřazeny od nejnovějších po nejstarší."
 
 #: qml/DatabaseErrorDialog.qml:151
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database succeeded"
-msgstr ""
+msgstr "Obnovení záložní databáze proběhlo úspěšně"
 
 #: qml/DatabaseErrorDialog.qml:152
 #, kde-format
 msgctxt "@info"
 msgid "Kasts will now be closed. Please restart."
-msgstr ""
+msgstr "Kasts bude nyní uzavřen. Prosím, restartujte systém."
 
 #: qml/DatabaseErrorDialog.qml:168
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database failed"
-msgstr ""
+msgstr "Obnovení záložní databáze se nezdařilo"
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -1026,13 +1022,13 @@ msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
 "items (e.g. number of unplayed episodes)"
 msgid "Counter"
-msgstr ""
+msgstr "Počítadlo"
 
 #: qml/FeedListPage.qml:172
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
-msgstr ""
+msgstr "Vyberte číslo, které se má zobrazit v počítadle"
 
 #: qml/FeedListPage.qml:186
 #, kde-format
