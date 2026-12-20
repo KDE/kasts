@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 10:49+0400\n"
+"PO-Revision-Date: 2026-12-19 08:23+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -155,10 +155,9 @@ msgid "Podcast Player"
 msgstr "مشغل مدونات صوتية"
 
 #: main.cpp:113
-#, fuzzy, kde-format
-#| msgid "© 2020–2025 KDE Community"
+#, kde-format
 msgid "© 2020–2026 KDE Community"
-msgstr "© 2020–2025 مجتمع كيدي"
+msgstr "© 2020–2026 مجتمع كيدي"
 
 #: main.cpp:114
 #, kde-format
@@ -379,41 +378,33 @@ msgstr "عنوان المدونة الصوتية: ي ← أ"
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
-msgstr ""
+msgstr "لا شيء"
 
 #: models/feedsproxymodel.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related to automatic syncing"
-#| msgid "Automatic syncing"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "مزامنة آليّة"
+msgstr "آلي"
 
 #: models/feedsproxymodel.cpp:168
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "الحلقات غير المشغلة"
 
 #: models/feedsproxymodel.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Played episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "الحلقات المشغلة"
+msgstr "الحلقات الجديدة"
 
 #: models/feedsproxymodel.cpp:172
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "أضف إلى المفضلات"
+msgstr "المفضلة"
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -499,11 +490,10 @@ msgid "Always Allow"
 msgstr "السماح دائما"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "خطأ في قاعدة البيانات"
+msgstr "خطأ حرج في قاعدة البيانات"
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -513,6 +503,9 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"السبب الأرجح هو عدم توافق إصدار قاعدة البيانات، الناجم عن الرجوع بالتطبيق "
+"إلى إصدار أقدم.\n"
+"ومن المرجح أن يؤدي الاستمرار في ذلك إلى (مزيد من) تلف قاعدة البيانات."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -520,7 +513,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr ""
+msgstr "سيغلق 'إحباط' التطبيق."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -532,10 +525,11 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
+"سيحاول 'استعادة' الرجوع إلى نسخة محفوظة من قبل ترقية قاعدة البيانات السابقة. "
+"سيؤدي هذا إلى محو أي تغييرات أُجريت منذ إنشاء تلك النسخة الاحتياطية."
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
 msgstr "أجهض"
@@ -544,55 +538,55 @@ msgstr "أجهض"
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Restore DB backup"
-msgstr ""
+msgstr "استعادة نسخة قاعدة البيانات الاحتياطية"
 
 #: qml/DatabaseErrorDialog.qml:68
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Continue anyway"
-msgstr ""
+msgstr "المتابعة على أي حال"
 
 #: qml/DatabaseErrorDialog.qml:85
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Are you sure you want to continue?"
-msgstr ""
+msgstr "هل أنت متأكد من أنك تريد المتابعة؟"
 
 #: qml/DatabaseErrorDialog.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "This will likely cause database corruption."
-msgstr ""
+msgstr "قد يؤدي هذا إلى تلف قاعدة البيانات."
 
 #: qml/DatabaseErrorDialog.qml:102
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Select a database backup to restore"
-msgstr ""
+msgstr "اختر نسخة احتياطية لقاعدة البيانات لاستعادتها"
 
 #: qml/DatabaseErrorDialog.qml:110
 #, kde-format
 msgctxt "@info in a dialog box regarding picking a database backup to restore"
 msgid "The backups are sorted from newest to oldest."
-msgstr ""
+msgstr "النسخ الاحتياطية مرتبة من الأحدث إلى الأقدم."
 
 #: qml/DatabaseErrorDialog.qml:151
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database succeeded"
-msgstr ""
+msgstr "نجحت استعادة قاعدة البيانات الاحتياطية"
 
 #: qml/DatabaseErrorDialog.qml:152
 #, kde-format
 msgctxt "@info"
 msgid "Kasts will now be closed. Please restart."
-msgstr ""
+msgstr "سيُغلق Kasts الآن. يُرجى إعادة التشغيل."
 
 #: qml/DatabaseErrorDialog.qml:168
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database failed"
-msgstr ""
+msgstr "فشلت استعادة قاعدة البيانات الاحتياطية"
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -1033,13 +1027,13 @@ msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
 "items (e.g. number of unplayed episodes)"
 msgid "Counter"
-msgstr ""
+msgstr "العداد"
 
 #: qml/FeedListPage.qml:172
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
-msgstr ""
+msgstr "اختر الرقم الذي سيُعرض في العداد"
 
 #: qml/FeedListPage.qml:186
 #, kde-format
