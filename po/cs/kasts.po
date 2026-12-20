@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 03:17+0000\n"
-"PO-Revision-Date: 2026-11-07 11:03+0100\n"
+"PO-Revision-Date: 2026-12-18 09:50+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -172,7 +172,7 @@ msgstr "Přehrávač podcastů"
 #: main.cpp:159
 #, kde-format
 msgid "© 2020–2025 KDE Community"
-msgstr "© 2020–2025 KDE Community"
+msgstr "© 2020–2025 Komunita KDE"
 
 #: main.cpp:160
 #, kde-format
