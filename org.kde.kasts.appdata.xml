@@ -41,6 +41,7 @@
   <name xml:lang="sv">Kasts</name>
   <name xml:lang="tr">Kasts</name>
   <name xml:lang="uk">Kasts</name>
+  <name xml:lang="uz">Kasts</name>
   <name xml:lang="zh-CN">Kasts</name>
   <name xml:lang="zh-TW">Kasts</name>
   <summary>Podcast application</summary>
@@ -76,6 +77,7 @@
   <summary xml:lang="sv">Poddsändningsprogram</summary>
   <summary xml:lang="tr">Pod yayını uygulaması</summary>
   <summary xml:lang="uk">Програма для трансляцій</summary>
+  <summary xml:lang="uz">Podkast ilovasi</summary>
   <summary xml:lang="zh-TW">Podcast 應用程式</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-or-later</project_license>
@@ -126,6 +128,7 @@
     <p xml:lang="sv">Kasts är ett konvergent poddsändningsprogram som ser bra ut på skrivbordsdatorer och mobiler.</p>
     <p xml:lang="tr">Kasts, hem masaüstü hem de taşınabilirde iyi çalışan, yakınsak bir pod yayını uygulamasıdır.</p>
     <p xml:lang="uk">Kasts — універсальна програма для роботи із трансляціями (подкастами), яка однаково добре виглядає на комп'ютерах і мобільних пристроях.</p>
+    <p xml:lang="uz">Kasts — iş stoli va mobil qurilmalarda yaxşi körinadigan konvergent podkast ilovasi.</p>
     <p xml:lang="zh-TW">Kasts 是一個跨平台的 Podcast 應用程式，在桌面上或手機上都好看。</p>
     <p>Its main features are:</p>
     <p xml:lang="ar">مزاياه الرئيسة هي:</p>
@@ -161,6 +164,7 @@
     <p xml:lang="tr">Temel özellikleri:</p>
     <p xml:lang="ug">ئاساسىي ئىقتىدارى:</p>
     <p xml:lang="uk">Його основні можливості:</p>
+    <p xml:lang="uz">Asosiy imkoniyatlari:</p>
     <p xml:lang="zh-TW">它的主要功能有：</p>
     <ul>
       <li>Episode management through play queue</li>
@@ -195,6 +199,7 @@
       <li xml:lang="sv">Avsnittshantering via uppspelningskö</li>
       <li xml:lang="tr">Çalma kuyruğu üzerinden bölüm yönetimi</li>
       <li xml:lang="uk">Керування епізодами за допомогою черги відтворення</li>
+      <li xml:lang="uz">Ijro navbati orqali epizodlarni boşqariş</li>
       <li xml:lang="zh-TW">透過播放佇列管理集數</li>
       <li>Sync playback positions with other clients through gpodder.net or gpodder-nextcloud</li>
       <li xml:lang="ar">مزامنة مواضع التشغيل مع العملاء الآخرين من خلال gpodder.net أو gpodder-nextcloud</li>
@@ -228,6 +233,7 @@
       <li xml:lang="sv">Synkronisera uppspelningsposition med andra klienter via gpodder.net eller gpodder-nextcloud</li>
       <li xml:lang="tr">Çalma konumlarını, gpodder.net veya gpodder-nextcloud üzerinden eşzamanlama</li>
       <li xml:lang="uk">Синхронізація позицій відтворення із іншими клієнтами за допомогою gpodder.net або gpodder-nextcloud</li>
+      <li xml:lang="uz">gpodder.net yoki gpodder-nextcloud orqali boşqa mijozlar bilan ijro joylaşuvini sinxronlaş</li>
       <li xml:lang="zh-TW">透過 gpodder.net 或 gpodder-nextcloud 與其他用戶端同步播放位置</li>
       <li>Variable playback speed</li>
       <li xml:lang="ar">سرعة تشغيل متغيرة</li>
@@ -262,6 +268,7 @@
       <li xml:lang="sv">Variabel uppspelningshastighet</li>
       <li xml:lang="tr">Değişken çalma hızı</li>
       <li xml:lang="uk">Змінна швидкість відтворення</li>
+      <li xml:lang="uz">Özgaruvçan ijro tezligi</li>
       <li xml:lang="zh-TW">可變動的播放速度</li>
       <li>Search for podcasts</li>
       <li xml:lang="ar">ابحث عن مدونات صوتية</li>
@@ -296,6 +303,7 @@
       <li xml:lang="sv">Sök efter poddsändning</li>
       <li xml:lang="tr">Pod yayını arama</li>
       <li xml:lang="uk">Пошук подкастів</li>
+      <li xml:lang="uz">Podkastlarni qidiriş</li>
       <li xml:lang="zh-TW">搜尋 Podcast</li>
       <li>Full system integration: e.g. inhibit system suspend while listening</li>
       <li xml:lang="ar">تكامل كامل مع النظام: منع توقف النظام أثناء الاستماع</li>
@@ -329,6 +337,7 @@
       <li xml:lang="sv">Fullständig systemintegrering: t.ex. förhindra att systemet går till viloläge under uppspelning</li>
       <li xml:lang="tr">Tam sistem tümleşimi; örn. dinlerken sistem uykusunu engelleme</li>
       <li xml:lang="uk">Повна інтеграція із системою, зокрема заборона присипляння пристрою під час прослуховування</li>
+      <li xml:lang="uz">Töliq tizim integratsiyasi: masalan, tinglaş vaqtida tizimning kutib turiş rejimiga ötişini bloklaş</li>
       <li xml:lang="zh-TW">完整系統整合：例如聆聽時阻擋系統暫停</li>
     </ul>
   </description>
@@ -378,6 +387,7 @@
       <caption xml:lang="sv">Kasts på skrivbordet med vanlig huvudrad</caption>
       <caption xml:lang="tr">Öntanımlı başlık çubuğuyla masaüstünde Kasts</caption>
       <caption xml:lang="uk">Kasts на стільниці із типовою смужкою заголовка</caption>
+      <caption xml:lang="uz">Kasts iş stolida standart sarlavha paneli bilan</caption>
       <caption xml:lang="zh-TW">桌面上的 Kasts，使用預設標頭列</caption>
       <image>https://cdn.kde.org/screenshots/kasts/kasts-desktop.png</image>
     </screenshot>
@@ -414,6 +424,7 @@
       <caption xml:lang="sv">Kasts på skrivbordet med minimerad huvudrad</caption>
       <caption xml:lang="tr">Küçültülmüş başlık çubuğuyla masaüstünde Kasts</caption>
       <caption xml:lang="uk">Kasts на стільниці із мінімізованою смужкою заголовка</caption>
+      <caption xml:lang="uz">Kasts iş stolida kiçraytirilgan sarlavha paneli bilan</caption>
       <caption xml:lang="zh-TW">桌面上的 Kasts，使用最小化標頭列</caption>
       <image>https://cdn.kde.org/screenshots/kasts/kasts-desktop-minimized-header.png</image>
     </screenshot>
@@ -452,6 +463,7 @@
       <caption xml:lang="sv">Kasts på en telefon</caption>
       <caption xml:lang="tr">Telefonda Kasts</caption>
       <caption xml:lang="uk">Kasts на телефоні</caption>
+      <caption xml:lang="uz">Kasts telefonda</caption>
       <caption xml:lang="zh-CN">在手机上运行的 Kasts</caption>
       <caption xml:lang="zh-TW">手機上的 Kasts</caption>
       <image>https://cdn.kde.org/screenshots/kasts/kasts-mobile.png</image>
@@ -490,6 +502,7 @@
       <caption xml:lang="sv">Kasts kontroller för mediaspelare</caption>
       <caption xml:lang="tr">Kasts taşınabilir çalar denetimleri</caption>
       <caption xml:lang="uk">Засоби керування мобільним програвачем Kasts</caption>
+      <caption xml:lang="uz">Kasts mobil pleyer boşqaruv elementlari</caption>
       <caption xml:lang="zh-TW">Kasts 行動版播放器控制</caption>
       <image>https://cdn.kde.org/screenshots/kasts/kasts-mobile-player.png</image>
     </screenshot>
@@ -528,6 +541,7 @@
         <p xml:lang="sv">Nya funktioner i den här utgåvan:</p>
         <p xml:lang="tr">Bu sürümdeki yeni özellikler:</p>
         <p xml:lang="uk">Нові можливості у цьому випуску:</p>
+        <p xml:lang="uz">Uşbu relizdagi yangi imkoniyatlar:</p>
         <ul>
           <li>A large part of the app backend (e.g. database storage) has been rewritten to use unique identifiers for podcasts and episodes. This solves several known issues (e.g. database conflicts) and paves the way to future improvements in UI speed and memory/cpu consumption.</li>
           <li xml:lang="ar">أعيدت كتابة جزء كبير من البنية الخلفية للتطبيق (مثل تخزين قاعدة البيانات) بحيث تستخدم معرّفات فريدة للبودكاست والحلقات. ويحل هذا العديد من المشكلات المعروفة (مثل تعارضات قاعدة البيانات) ويمهد الطريق لتحسينات مستقبلية في سرعة واجهة المستخدم واستهلاك الذاكرة/وحدة المعالجة المركزية.</li>
@@ -549,6 +563,7 @@
           <li xml:lang="sv">En stor del av programmets gränssnitt (t.ex. databaslagring) har skrivits om för att använda unika identifierare för poddsändningar och avsnitt. Det löser flera kända problem (t.ex. databaskonflikter) och banar väg för framtida förbättringar av gränssnittshastighet och minnes-/processoranvändning.</li>
           <li xml:lang="tr">Uygulama arka planının büyük bir kısmı (örneğin verit abanı depolaması) pod yayınları ve bölümler için benzersiz tanımlayıcılar kullanacak şekilde yeniden yazıldı. Bu, bilinen çeşitli sorunları (örneğin veri tabanı çakışmaları) çözüyor ve kullanıcı arayüzü hızı ile bellek/işlemci tüketiminde gelecekteki iyileştirmelerin önünü açıyor.</li>
           <li xml:lang="uk">Значну частину серверної частини програми (наприклад, сховище бази даних) було переписано з метою використання унікальних ідентифікаторів для трансляцій та епізодів. Це вирішує кілька відомих проблем (наприклад, конфлікти бази даних) та прокладає шлях до майбутніх покращень швидкості інтерфейсу користувача та споживання пам'яті/процесора.</li>
+          <li xml:lang="uz">Ilova backendining katta qismi (masalan, maʼlumotlar bazasi saqlovi) podkastlar va epizodlar uçun noyob identifikatorlardan foydalaniş uçun qayta yozildi. Bu bir neçta maʼlum muammolarni (masalan, maʼlumotlar bazasi ziddiyatlarini) hal qiladi hamda kelajakda interfeys tezligi va xotira/protsessor sarfini yaxşilaşga zamin yaratadi.</li>
           <li>Due to this rewrite, bulk episode actions (e.g. add/remove from queue, mark as favorite) should now be much faster on large selections.</li>
           <li xml:lang="ar">بفضل هذه التعديلات، من المفترض أن تصبح الإجراءات الجماعية المتعلقة بالحلقات (مثل الإضافة إلى قائمة الانتظار أو الحذف منها، أو وضع علامة ”مفضلة“) أسرع بكثير عند التعامل مع مجموعات كبيرة من الحلقات.</li>
           <li xml:lang="ca">A causa d'aquesta reescriptura, les accions en massa d'episodis (p. ex. afegir/eliminar de la cua, marcar com a favorit) ara haurien de ser molt més ràpides en seleccions grans.</li>
@@ -569,6 +584,7 @@
           <li xml:lang="sv">På grund av omskrivningen bör åtgärder för flera avsnitt (t.ex. lägg till/ta bort från kön, markera som favorit) nu gå mycket snabbare för stora markeringar.</li>
           <li xml:lang="tr">Bu yeniden yazım sayesinde, toplu bölüm işlemleri (örneğin, sıraya ekleme/çıkarma, favori olarak imleme) artık büyük seçimlerde çok daha hızlı gerçekleşecektir.</li>
           <li xml:lang="uk">Завдяки цьому переписуванню, пакетні дії з епізодами (наприклад, додавання/вилучення з черги, позначення улюбленим) тепер мають бути набагато швидшими для великих вибраних списків.</li>
+          <li xml:lang="uz">Uşbu qayta yoziş tufayli ommaviy epizod amallari (masalan, navbatga qöşiş/olib taşlaş, sevimli sifatida belgilaş) endi katta tanlovlarda ança tezroq işlaydi.</li>
           <li>There is now a setting that controls the maximum amount of parallel episode downloads (the default is 2).</li>
           <li xml:lang="ar">يوجد الآن إعداد يحدد الحد الأقصى لعدد الحلقات التي يمكن تنزيلها في وقت واحد (القيمة المبدئية هي 2).</li>
           <li xml:lang="ca">Ara hi ha una opció que controla la quantitat màxima de descàrregues d'episodis en paral·lel (el valor predeterminat és 2).</li>
@@ -589,6 +605,7 @@
           <li xml:lang="sv">Det finns nu en inställning som bestämmer det maximala antalet parallella avsnittsnerladdningar (standardinställningen är 2).</li>
           <li xml:lang="tr">Artık eşzamanlı olarak indirilebilecek en çok bölüm sayısını kontrol eden bir ayar var (öntanımlı değer 2’dir).</li>
           <li xml:lang="uk">У новій версії передбачено параметр, який контролює максимальну кількість паралельних завантажень епізодів (типово — 2).</li>
+          <li xml:lang="uz">Endi bir vaqtda yuklab olinadigan parallel epizodlar maksimal sonini boşqaradigan sozlama mavjud (standart qiymati — 2).</li>
           <li>Podcast updates that are hosted on the same server will now be processed sequentially. This is done to avoid triggering server limits, e.g. maximum allowed parallel connections. Podcasts hosted on different servers are still processed in parallel.</li>
           <li xml:lang="ar">أصبحت تحديثات البودكاست المستضافة على نفس الخادم تُعالج الآن بشكل متسلسل. ويهدف ذلك إلى تجنب تجاوز حدود الخادم، مثل الحد الأقصى المسموح به للاتصالات المتوازية. أما البودكاست المستضافة على خوادم مختلفة، فلا تزال تُعالج بشكل متوازٍ.</li>
           <li xml:lang="ca">Les actualitzacions de pòdcast que estan allotjades en el mateix servidor ara es processaran seqüencialment. Això es fa per a evitar l'activació dels límits del servidor, p. ex. el màxim permès de connexions en paral·lel. Els pòdcasts allotjats en diferents servidors encara es processen en paral·lel.</li>
@@ -609,6 +626,7 @@
           <li xml:lang="sv">Poddsändningsuppdateringar som lagras på samma server bearbetas nu sekventiellt. Det görs för att undvika att nå servergränser, t.ex. maximalt antal tillåtna parallella anslutningar. Poddsändningar som lagras på olika servrar bearbetas fortfarande parallellt.</li>
           <li xml:lang="tr">Aynı sunucuda barındırılan pod yayınları güncellemeleri artık sırayla işlenecektir. Bu, sunucu sınırlarının (örneğin, izin verilen en çok paralel bağlantı sayısı) tetiklenmesini önlemek için yapılır. Farklı sunucularda barındırılan pod yayınları ise paralel olarak işlenmeyi sürdürecektir.</li>
           <li xml:lang="uk">Оновлення трансляцій, розміщені на одному сервері, тепер обробляються послідовно. Це зроблено для того, щоб уникнути спрацьовування обмежень сервера, наприклад, максимально дозволеної кількості паралельних з'єднань. Трансляції, розміщені на різних серверах, все одно оброблятимуться паралельно.</li>
+          <li xml:lang="uz">Bir xil serverda joylaşgan podkast yangilanişlari endi ketma-ket qayta işlanadi. Bu server çeklovlariga, masalan ruxsat etilgan maksimal parallel ulanişlar soniga duç kelmaslik uçun qilinadi. Turli serverlarda joylaşgan podkastlar esa hamon parallel ravişda qayta işlanadi.</li>
           <li>Long episode titles will now be fully visible on the episode details page. The text will be wrapped rather than elided.</li>
           <li xml:lang="ar">ستظهر عناوين الحلقات الطويلة الآن بالكامل في صفحة تفاصيل الحلقة. سيُلف النص بدلًا من حذفه.</li>
           <li xml:lang="ca">Els títols llargs d'episodis ara seran completament visibles a la pàgina de detalls de l'episodi. El text s'ajustarà en lloc d'elidir-se.</li>
@@ -629,6 +647,7 @@
           <li xml:lang="sv">Långa avsnittstitlar är nu helt synliga på avsnittets informationssida. Texten radbryts istället för att avkortas.</li>
           <li xml:lang="tr">Uzun bölüm başlıkları artık bölüm ayrıntıları sayfasında tamamen görünür olacak. Metin kısaltılmak yerine satır sonuna kadar kaydırılır.</li>
           <li xml:lang="uk">У новій версії довгі назви епізодів будуть повністю видимими сторінці параметрів епізоду. Текст буде перенесено на наступний рядок, а не пропущено.</li>
+          <li xml:lang="uz">Uzun epizod sarlavhalari endi epizod tafsilotlari sahifasida töliq körinadi. Matn qisqartirilmay, keyingi qatorga ötkaziladi.</li>
         </ul>
         <p>Bugfixes in this release:</p>
         <p xml:lang="ar">إصلاحات علل في هذا الإصدار:</p>
@@ -652,6 +671,7 @@
         <p xml:lang="sv">Felrättningar i den här utgåvan:</p>
         <p xml:lang="tr">Bu sürümdeki hata düzeltmeleri:</p>
         <p xml:lang="uk">Виправлення вад у цьому випуску:</p>
+        <p xml:lang="uz">Uşbu relizda tuzatilgan xatolar:</p>
         <ul>
           <li>Fix the issue where the dialogs for setting up synchronization would show up in the wrong window.</li>
           <li xml:lang="ar">إصلاح المشكلة التي كانت تؤدي إلى ظهور نوافذ الحوار الخاصة بإعداد المزامنة في النافذة الخاطئة.</li>
@@ -673,6 +693,7 @@
           <li xml:lang="sv">Fixade problemet där dialogrutorna för att ställa in synkronisering visades i fel fönster.</li>
           <li xml:lang="tr">Eşzamanlama ayarlarını yapmak için kullanılan iletişim kutularının yanlış pencerede görünmesi sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено проблему, через яку діалогові вікна для налаштування синхронізації було показано не у тому вікні.</li>
+          <li xml:lang="uz">Sinxronizatsiyani sozlaş muloqot oynalari notöğri oynada paydo bölişi bilan boğliq muammo tuzatildi.</li>
           <li>Fix and optimize the scaling of podcast and episode images throughout the app.</li>
           <li xml:lang="ar">إصلاح وتحسين حجم صور البودكاست والحلقات في جميع أنحاء التطبيق.</li>
           <li xml:lang="ca">Corregeix i optimitza l'escalat d'imatges de pòdcast i episodi a tota l'aplicació.</li>
@@ -693,6 +714,7 @@
           <li xml:lang="sv">Rätta och optimera skalningen av poddsändningar- och avsnittsbilder i hela programmet.</li>
           <li xml:lang="tr">Uygulama genelinde pod yayını ve bölüm görsellerinin ölçeklendirmesi düzeltildi ve eniyilendi.</li>
           <li xml:lang="uk">Виправлено та оптимізовано масштабування зображень трансляцій та епізодів у всій програмі.</li>
+          <li xml:lang="uz">Ilova böylab podkast va epizod rasmlarining masştablaşi tuzatildi va optimallaştirildi.</li>
           <li>Fix an issue where an invalid image URL in an episode description could make the app crash.</li>
           <li xml:lang="ar">إصلاح مشكلة كانت تؤدي إلى تعطل التطبيق بسبب وجود عنوان URL غير صالح لصورة في وصف الحلقة.</li>
           <li xml:lang="ca">Corregeix un problema en què un URL d'imatge no vàlid en una descripció d'episodi podria fer que l'aplicació falli.</li>
@@ -713,6 +735,7 @@
           <li xml:lang="sv">Fixade ett problem där en ogiltig bildwebbadress i en avsnittsbeskrivning kunde få programmet att krascha.</li>
           <li xml:lang="tr">Bölüm açıklamasındaki geçersiz görsel URL’lerinin uygulamanın çökmesine neden olabileceği bir sorun düzeltildi.</li>
           <li xml:lang="uk">Виправлено проблему, через яку нечинна адреса зображення в описі епізоду могла призвести до аварійного завершення роботи програми.</li>
+          <li xml:lang="uz">Epizod tavsifidagi notöğri rasm URL manzili ilovaning qulab tuşişiga olib kelişi mumkin bölgan muammo tuzatildi.</li>
           <li>When streaming episodes, first try the original episode URL. If that one fails, try again with the URL obtained after following all redirects. For some reason either one can fail (for any of the available audio backends), so let's try both.</li>
           <li xml:lang="ar">عند بث الحلقات، جرب أولًا رابط الحلقة الأصلي. إذا لم ينجح ذلك، فجرب مرة أخرى باستخدام الرابط الذي حصلت عليه بعد اتباع جميع عمليات إعادة التوجيه. قد يفشل أي منهما لسبب ما (بالنسبة لأي من الخوادم الصوتية المتاحة)، لذا دعنا نجرب كليهما.</li>
           <li xml:lang="ca">Quan es transmeten episodis, primer intenta l'URL de l'episodi original. Si això falla, ho torna a intentar amb l'URL obtingut després de seguir totes les redireccions. Pot fallar per algun motiu qualsevol (per a qualsevol dels dorsals d'àudio disponibles), així que prova tots dos.</li>
@@ -733,6 +756,7 @@
           <li xml:lang="sv">När avsnitt strömmas, försök först med den ursprungliga avsnittswebbadressen. Om det misslyckas, försök igen med webbadressen som erhålls efter att ha följt alla omdirigeringar. Av någon anledning kan endera misslyckas (för vilken som helst av de tillgängliga ljudbakgrundsfunktionerna), så låt oss prova båda.</li>
           <li xml:lang="tr">Bölümleri yayınlarken, önce özgün bölüm URL’sini deneyin. Eğer bu başarısız olursa tüm yönlendirmeleri takip ettikten sonra elde ettiğiniz URL ile yeniden deneyin. Herhangi bir ses arka ucu için (kullanılabilir ses arka uçlarının herhangi biri için) her iki URL de başarısız olabilir, bu yüzden ikisini de deneyelim.</li>
           <li xml:lang="uk">Під час потокового передавання епізодів реалізовано початкове використання оригінальної адреси епізоду. Якщо ця спроба не спрацює, спробуйте ще раз з адресою, отриманою після виконання всіх переспрямовувань. З якоїсь причини будь-яка з цих спроб може не спрацювати (для будь-якого з доступних аудіосерверів), тому програма намагається спробувати обидві.</li>
+          <li xml:lang="uz">Epizodlarni strim qilişda avval asl epizod URL manzili sinab köriladi. Agar u muvaffaqiyatsiz bölsa, barça qayta yönaltirişlardan keyin olingan URL bilan qayta urinib köriladi. Baʼzi sabablarga köra (mavjud audio backendlarning istalgan biri uçun) ikkalasidan biri işlamay qolişi mumkin, şuning uçun ikkalasini ham sinab köramiz.</li>
           <li>Fix issues with the layout on android version 15 or higher.</li>
           <li xml:lang="ar">إصلاح المشكلات المتعلقة بالتصميم في إصدار أندرويد 15 أو الأحدث.</li>
           <li xml:lang="ca">Corregeix els problemes amb la disposició a la versió 15 o superior d'Android.</li>
@@ -753,6 +777,7 @@
           <li xml:lang="sv">Rätta problem med layouten på Android version 15 eller senare.</li>
           <li xml:lang="tr">Android sürüm 15 ve üzerinde yerleşim sorunları düzeltildi.</li>
           <li xml:lang="uk">Виправлено вади з компонуванням вікна у версіях android 15 та новіших.</li>
+          <li xml:lang="uz">Android 15 yoki undan yuqori versiyalardagi joylaşuv muammolari tuzatildi.</li>
           <li>Use 'episode' instead of 'track' in the UI.</li>
           <li xml:lang="ar">استخدم كلمة ”حلقة“ بدلًا من ”مقطع“ في واجهة المستخدم.</li>
           <li xml:lang="ca">Utilitza «episode» en lloc de «track» a la interfície d'usuari.</li>
@@ -773,6 +798,7 @@
           <li xml:lang="sv">Använd 'avsnitt' istället för 'spår' i användargränssnittet.</li>
           <li xml:lang="tr">Arayüzde artık “parça” yerine “bölüm” kullanılıyor.</li>
           <li xml:lang="uk">В інтерфейсі програми здійснено перехід від терміна «доріжка» до терміна «епізод».</li>
+          <li xml:lang="uz">Interfeysda «trek» örniga «epizod» atamasi işlatildi.</li>
         </ul>
       </description>
     </release>
@@ -811,6 +837,7 @@
           <li xml:lang="sv">Fixade enstaka krascher vid uppdatering av poddsändningar efter att programmet har varit öppet ett tag.</li>
           <li xml:lang="tr">Uygulama bir süre açık kaldıktan sonra pod yayınları güncellenirken ara sıra yaşanan çökmeler düzeltildi.</li>
           <li xml:lang="uk">Усунено рідкісні аварійні завершення роботи при оновленні трансляцій після того, як програма пропрацює певний час.</li>
+          <li xml:lang="uz">Ilova bir muddat oçiq turgandan söng podkastlarni yangilaşda baʼzan yuz beradigan qulab tuşişlar tuzatildi.</li>
           <li>Fixed a crash happening when resetting the sleep timer.</li>
           <li xml:lang="ar">إصلاح انهيار يحدث عند إعادة ضبط مؤقت النوم.</li>
           <li xml:lang="ca">S'ha corregit un error en restablir el temporitzador de son.</li>
@@ -831,6 +858,7 @@
           <li xml:lang="sv">Fixade en krasch som inträffade vid återställning av insomningstidtagningen.</li>
           <li xml:lang="tr">Uyku zamanlayıcısı sıfırlanırken oluşan bir çökme düzeltildi.</li>
           <li xml:lang="uk">Усунено аварійне завершення роботи при скиданні таймера присипляння.</li>
+          <li xml:lang="uz">Uyqu taymerini tiklaşda yuz beradigan qulab tuşiş tuzatildi.</li>
           <li>Fixed the sort order functionality on episode lists.</li>
           <li xml:lang="ar">إصلاح وظيفة ترتيب الفرز في قوائم الحلقات.</li>
           <li xml:lang="ca">S'ha corregit la funcionalitat d'ordenació a les llistes d'episodis.</li>
@@ -851,6 +879,7 @@
           <li xml:lang="sv">Fixade sorteringsfunktionen för avsnittslistor.</li>
           <li xml:lang="tr">Bölüm listelerindeki sıralama işlevi düzeltildi.</li>
           <li xml:lang="uk">Виправлено можливість зміни упорядкування у списках епізодів.</li>
+          <li xml:lang="uz">Epizodlar röyxatidagi saralaş tartibi funksiyasi tuzatildi.</li>
           <li>Fixed visual glitches in the header image and in the subscription list.</li>
           <li xml:lang="ar">إصلاح مشكلات بصرية في صورة الترويسة وقائمة الاشتراكات.</li>
           <li xml:lang="ca">S'han corregit els errors visuals a la imatge de capçalera i a la llista de subscripcions.</li>
@@ -871,6 +900,7 @@
           <li xml:lang="sv">Fixade visuella problem i rubrikbilden och i prenumerationslistan.</li>
           <li xml:lang="tr">Başlık görselindeki ve abonelik listesindeki görsel bozukluklar düzeltildi.</li>
           <li xml:lang="uk">Виправлено візуальні недоліки у зображення заголовка та у списку підписок.</li>
+          <li xml:lang="uz">Sarlavha rasmi va obunalar röyxatidagi vizual nuqsonlar tuzatildi.</li>
         </ul>
       </description>
     </release>
@@ -910,6 +940,7 @@
         <p xml:lang="sv">Viktiga ändringar i 24.02.0:</p>
         <p xml:lang="tr">24.02.0 sürümündeki öne çıkan değişiklikler:</p>
         <p xml:lang="uk">Акценти змін у 24.02.0:</p>
+        <p xml:lang="uz">24.02.0 versiyasidagi asosiy özgarişlar:</p>
         <ul>
           <li>Kasts has been ported to Qt6 and KDE Frameworks 6.</li>
           <li xml:lang="ar">نُقل كاست إلى Qt6 وأطر عمل كيدي 6.</li>
@@ -932,6 +963,7 @@
           <li xml:lang="sv">Kasts har konverterats till Qt6 och KDE Ramverk 6.</li>
           <li xml:lang="tr">Kasts’ın Qt6 ve KDE Frameworks 6 geçişi yapıldı.</li>
           <li xml:lang="uk">Kasts портовано на Qt6 і KDE Frameworks 6.</li>
+          <li xml:lang="uz">Kasts Qt6 va KDE Frameworks 6 ga köçirildi.</li>
           <li>The color scheme can now be selected manually.</li>
           <li xml:lang="ar">أصبح بالإمكان اختيار مخطط الألوان يدويًا.</li>
           <li xml:lang="ca">L'esquema de color ara es pot seleccionar manualment.</li>
@@ -952,6 +984,7 @@
           <li xml:lang="sv">Färgschemat kan nu väljas manuellt.</li>
           <li xml:lang="tr">Renk şeması artık elle seçilebilir.</li>
           <li xml:lang="uk">Схему кольорів у новій версії можна вибирати вручну.</li>
+          <li xml:lang="uz">Endi rang sxemasini qölda tanlaş mumkin.</li>
           <li>Fixed several bugs related to images and playback controls.</li>
           <li xml:lang="ar">إصلاح عدة علل متعلقة بالصور ومتحكمات التشغيل.</li>
           <li xml:lang="ca">S'han corregit diversos errors relacionats amb les imatges i els controls de reproducció.</li>
@@ -972,6 +1005,7 @@
           <li xml:lang="sv">Åtgärdade flera fel relaterade till bilder och uppspelningskontroller.</li>
           <li xml:lang="tr">Görseller ve dinleme denetimleriyle ilgili çeşitli hatalar düzeltildi.</li>
           <li xml:lang="uk">Виправлено декілька вад, пов'язаних із зображеннями та керуванням відтворенням.</li>
+          <li xml:lang="uz">Rasmlar va ijro boşqaruvlari bilan boğliq bir neçta xatolar tuzatildi.</li>
           <li>Network checks for metered connections can now be fully disabled.</li>
           <li xml:lang="ar">أصبح بالإمكان تعطيل فحص الشبكة للاتصالات المحدودة بالكامل.</li>
           <li xml:lang="ca">Les comprovacions de xarxa per a connexions mesurades ara es poden desactivar completament.</li>
@@ -992,6 +1026,7 @@
           <li xml:lang="sv">Nätverkets kontroller av uppmätta anslutningar kan nu inaktiveras helt.</li>
           <li xml:lang="tr">Kotalı bağlantılar için ağ denetimleri artık tümüyle devre dışı bırakılabilir.</li>
           <li xml:lang="uk">У новій версії можна повністю вимкнути перевірки мережі для з'єднань з тарифікацією.</li>
+          <li xml:lang="uz">Tariflangan ulanişlar uçun tarmoq tekşiruvlarini endi töliq öçiriş mumkin.</li>
           <li>Updating podcasts should now be significantly faster on slow hardware.</li>
           <li xml:lang="ar">أصبح تحديث المدونات الصوتية أسرع بكثير على الأجهزة البطيئة.</li>
           <li xml:lang="ca">L'actualització dels pòdcasts ara hauria de ser significativament més ràpida en maquinari lent.</li>
@@ -1012,6 +1047,7 @@
           <li xml:lang="sv">Uppdatering av poddsändningar borde nu gå betydligt snabbare på långsam maskinvara.</li>
           <li xml:lang="tr">Pod yayınlarının güncellenmesi yavaş donanımlarda artık önemli ölçüde daha hızlı olmalıdır.</li>
           <li xml:lang="uk">У новій версії має бути значно швидшим оновлення списку трансляцій на повільному обладнанні.</li>
+          <li xml:lang="uz">Sekin uskunalarda podkastlarni yangilaş endi sezilarli darajada tezroq bölişi kerak.</li>
         </ul>
       </description>
     </release>
@@ -1048,6 +1084,7 @@
         <p xml:lang="sv">Nya funktioner och felrättningar i den här utgåvan:</p>
         <p xml:lang="tr">Bu sürümdeki yeni özellikler ve hata düzeltmeleri:</p>
         <p xml:lang="uk">Нові можливості і виправлення вад у цьому випуску:</p>
+        <p xml:lang="uz">Uşbu relizdagi yangi imkoniyatlar va tuzatilgan xatolar:</p>
         <ul>
           <li>The header bar player controls have been redesigned, partly based on the design of Elisa. The header bar is resizeable and can be fully collapsed to just a minimal toolbar.</li>
           <li xml:lang="ar">أُعيد تصميم متحكمات مشغل شريط الترويسة، استنادًا جزئيًا إلى تصميم إليزا. شريط الترويسة قابل لتغيير الحجم ويمكن طيه بالكامل ليصبح شريط أدوات أدنى.</li>
@@ -1069,6 +1106,7 @@
           <li xml:lang="sv">Kontrollerna i rubrikfältet har omdesignats, delvis baserat på designen från Elisa. Rubrikfältet kan ändras i storlek och komprimeras helt till en minimal verktygsrad.</li>
           <li xml:lang="tr">Başlık çubuğundaki dinleme denetimleri, kısmen Elisa’nın tasarımına dayanarak yeniden tasarlandı. Başlık çubuğu yeniden boyutlandırılabilir ve sadece küçük bir araç çubuğu olacak şekilde tümüyle daraltılabilir.</li>
           <li xml:lang="uk">Елементи керування у заголовку програвача було перероблено, частково на основі дизайну Elisa. Розмір заголовка можна змінювати, і його можна повністю згорнути до мінімальної панелі інструментів.</li>
+          <li xml:lang="uz">Sarlavha panelidagi pleyer boşqaruvlari qisman Elisa dizayniga asoslanib qayta işlandi. Sarlavha panelining ölçami özgaruvçan bölib, faqat minimal asboblar paneligaça töliq yiğilişi mumkin.</li>
           <li>The left sidebar menu in desktop mode has been redesigned. It's now using similar buttons to the ones used in the bottom navigation bar in mobile mode.</li>
           <li xml:lang="ar">أُعيد تصميم قائمة الشريط الجانبي الأيسر في وضع الحاسوب. وهي تستخدم الآن أزرارًا مشابهة لتلك المستخدمة في شريط التنقل السفلي في وضع الهاتف.</li>
           <li xml:lang="ca">S'ha redissenyat el menú de la barra lateral esquerra en el mode d'escriptori. Ara utilitza botons similars als utilitzats a la barra de navegació inferior en el mode mòbil.</li>
@@ -1089,6 +1127,7 @@
           <li xml:lang="sv">Den vänstra sidoraden i skrivbordsläge har fått en ny design. Den använder nu liknande knappar som de som används i den nedre navigeringsraden i mobilläge.</li>
           <li xml:lang="tr">Masaüstü kipinde sol kenar çubuğu menüsü yeniden tasarlandı. Artık taşınabilir kipte alt dolaşma çubuğunda kullanılanlara benzer düğmeler kullanıyor.</li>
           <li xml:lang="uk">Ліве бічне меню в режимі для робочих станцій було перероблено. У новій версії у ньому використано кнопки, схожі на ті, що використовуються в нижній панелі навігації у мобільному режимі.</li>
+          <li xml:lang="uz">Iş stoli rejimidagi çap yon panel menyusi qayta işlandi. Endi u mobil rejimdagi pastki navigatsiya panelida işlatiladigan tugmalarga öxşaş tugmalardan foydalanadi.</li>
           <li>The audio backend has been re-written from scratch. It can now handle multiple backends: libVLC, gstreamer and Qt Multimedia. Kasts will use libVLC as default backend when available, which should solve common issues: volume control is now available through the main toolbar and seeking should no longer make the audio hang.</li>
           <li xml:lang="ar">أُعيدت كتابة خلفية الصوت من الصفر. يمكنها الآن التعامل مع خلفيات متعددة: libVLC وgstreamer وQt Multimedia. سيستخدم كاست libVLC كخلفية مبدئية عند توفرها، مما سيحل مشكلات شائعة: التحكم في الصوت متاح الآن عبر شريط الأدوات الرئيسي، ولن يؤدي السعي في المسار إلى تعليق الصوت.</li>
           <li xml:lang="ca">El dorsal d'àudio s'ha reescrit des de zero. Ara pot gestionar diversos dorsals: libVLC, gstreamer i Qt Multimedia. El Kasts utilitzarà la libVLC com a dorsal predeterminat quan estigui disponible, cosa que hauria de resoldre problemes habituals: el control de volum ara està disponible a través de la barra d'eines principal i la cerca ja no hauria de fer que l'àudio es pengi.</li>
@@ -1109,6 +1148,7 @@
           <li xml:lang="sv">Ljudgränssnittet har skrivits om från grunden. Den kan nu hantera flera gränssnitt: libVLC, gstreamer och Qt Multimedia. Kasts använder libVLC som standardgränssnitt när det är tillgängligt, vilket borde lösa vanliga problem: Volymkontroll är nu tillgänglig via huvudverktygsraden och sökning borde inte längre få ljudet att hänga sig.</li>
           <li xml:lang="tr">Ses arka ucu sıfırdan yeniden yazıldı. Artık birden fazla arka ucu işleyebilir: libVLC, gstreamer ve Qt Multimedia. Kasts, uygun olduğunda libVLC’yi öntanımlı arka uç olarak kullanacak ve bu da yaygın sorunları çözecektir: Ses denetimi artık ana araç çubuğu aracılığıyla kullanılabilir ve kaydırma işlemi artık sesin takılmasına neden olmamalıdır.</li>
           <li xml:lang="uk">Модуль обробки звуку було переписано з нуля. Тепер він може працювати із декількома модулями: libVLC, gstreamer та Qt Multimedia. Kasts використовуватиме libVLC як типовий модуль, коли він доступний, що має вирішити поширені проблеми: керування гучністю у новій версії доступне через головну панель інструментів, а пошук більше не повинен призводити до зависання звуку.</li>
+          <li xml:lang="uz">Audio backend noldan qayta yozildi. Endi u bir neçta backendni qöllab-quvvatlaydi: libVLC, gstreamer va Qt Multimedia. Kasts mavjud bölganda standart backend sifatida libVLC dan foydalanadi, bu umumiy muammolarni hal qilişi kerak: endi asosiy asboblar paneli orqali ovoz balandligini boşqariş mumkin va ötkazib yuboriş audioning qotib qolişiga olib kelmasligi kerak.</li>
           <li>The settings menu was ported to the new form components.</li>
           <li xml:lang="ar">نُقلت قائمة الإعدادات إلى مكونات النماذج الجديدة.</li>
           <li xml:lang="ca">El menú de configuració s'ha adaptat als components nous de formulari.</li>
@@ -1129,6 +1169,7 @@
           <li xml:lang="sv">Inställningsmenyn konverterades till de nya formulärkomponenterna.</li>
           <li xml:lang="tr">Ayarlar menüsü yeni form bileşenlerine uyarlandı.</li>
           <li xml:lang="uk">Меню параметрів було портовано на нові компоненти форми.</li>
+          <li xml:lang="uz">Sozlamalar menyusi yangi forma komponentlariga köçirildi.</li>
           <li>Support for chapter images was added.</li>
           <li xml:lang="ar">أُضيفت ميزة دعم صور الفصول.</li>
           <li xml:lang="ca">S'ha afegit la implementació per a les imatges de capítols.</li>
@@ -1149,6 +1190,7 @@
           <li xml:lang="sv">Stöd för kapitelbilder har lagts till.</li>
           <li xml:lang="tr">Bölüm görselleri için destek eklendi.</li>
           <li xml:lang="uk">Було додано підтримку зображень для глав.</li>
+          <li xml:lang="uz">Bob rasmlarini qöllab-quvvatlaş qöşildi.</li>
           <li>Timestamps mentioned in episode descriptions are now clickable, which will make the audio jump to that point in the episode.</li>
           <li xml:lang="ar">أصبحت الأختام الزمنية المذكورة في أوصاف الحلقات قابلة للنقر، مما يجعل الصوت يقفز إلى تلك النقطة في الحلقة.</li>
           <li xml:lang="ca">Les marques de temps esmentades a les descripcions dels episodis ara s'hi pot fer clic, cosa que farà que l'àudio salti a aquest punt de l'episodi.</li>
@@ -1169,6 +1211,7 @@
           <li xml:lang="sv">Tidsstämplar som nämns i avsnittsbeskrivningar är nu klickbara, vilket gör att ljudet hoppar till den punkten i avsnittet.</li>
           <li xml:lang="tr">Bölüm açıklamalarında bahsedilen zaman damgaları artık tıklanabilir, bu da sesin bölümde o noktaya atlamasını sağlayacaktır.</li>
           <li xml:lang="uk">Позначки часу, згадані в описах епізодів, тепер можна натискати, що перемикати звук на потрібний момент в епізоді.</li>
+          <li xml:lang="uz">Epizod tavsiflarida keltirilgan vaqt belgilari endi bosiladigan böldi, bu audioni epizodning öşa nuqtasiga sakratadi.</li>
           <li>Images in headers are now clickable. This will open a fullscreen view of the image in question.</li>
           <li xml:lang="ar">أصبحت الصور في الترويسات قابلة للنقر. سيفتح هذا عرضًا بملء الشاشة للصورة المعنية.</li>
           <li xml:lang="ca">Les imatges de les capçaleres ara s'hi pot fer clic. Això obrirà una vista a pantalla completa de la imatge en qüestió.</li>
@@ -1189,6 +1232,7 @@
           <li xml:lang="sv">Bilder i rubriker är nu klickbara. Det öppnar en fullskärmsvisning av bilden i fråga.</li>
           <li xml:lang="tr">Başlıklardaki görseller artık tıklanabilir. Bu, söz konusu görselin tam ekran görünümünü açacaktır.</li>
           <li xml:lang="uk">Зображення у заголовках можна натискати. У результаті буде відкрито повноекранний перегляд відповідного зображення.</li>
+          <li xml:lang="uz">Sarlavhalardagi rasmlar endi bosiladigan böldi. Bu tegişli rasmning töliq ekranli körinişini oçadi.</li>
           <li>The subscribe button is now disabled when a podcast has just been added.</li>
           <li xml:lang="ar">زُر الاشتراك معطل الآن عند إضافة مدونة صوتية للتو.</li>
           <li xml:lang="ca">El botó de subscripció ara està desactivat quan s'acaba d'afegir un pòdcast.</li>
@@ -1209,6 +1253,7 @@
           <li xml:lang="sv">Prenumerationsknappen är nu inaktiverad när en poddsändning precis har lagts till.</li>
           <li xml:lang="tr">Yeni bir pod yayını eklendiğinde abone ol düğmesi artık devre dışıdır.</li>
           <li xml:lang="uk">У новій версії кнопку підписки буде вимкнено, якщо подкаст було додано щойно.</li>
+          <li xml:lang="uz">Podkast endigina qöşilganda obuna böliş tugmasi endi faolsizlantiriladi.</li>
           <li>Several issues with right-to-left language layouts were solved.</li>
           <li xml:lang="ar">حُلّت عدة مشكلات في تخطيطات اللغات التي تُكتب من اليمين إلى اليسار.</li>
           <li xml:lang="ca">S'han resolt diversos problemes amb les disposicions d'idiomes de dreta a esquerra.</li>
@@ -1229,6 +1274,7 @@
           <li xml:lang="sv">Flera problem med språklayouter som skrivs från höger till vänster har lösts.</li>
           <li xml:lang="tr">Sağdan sola dil yerleşimleriyle ilgili çeşitli sorunlar çözüldü.</li>
           <li xml:lang="uk">Виправлено декілька проблем із компонуваннями для мов із записом справа ліворуч.</li>
+          <li xml:lang="uz">Öngdan çapga yoziladigan tillar joylaşuvidagi bir neçta muammolar hal qilindi.</li>
         </ul>
       </description>
     </release>
@@ -1259,6 +1305,7 @@
           <li xml:lang="sv">Gränssnittet förenklas genom att bara visa en sida i taget istället för att lägga till kolumner, och genom att kombinera poddsändningssidan med listan över poddsändningsavsnitt.</li>
           <li xml:lang="tr">Sütunlar eklemek yerine aynı anda yalnızca bir sayfa gösterilerek ve pod yayını sayfası ile pod yayını bölüm listesi sayfası birleştirilerek arayüz basitleştirildi.</li>
           <li xml:lang="uk">Інтерфейс спрощено завдяки показу лише однієї сторінки за раз замість додавання стовпців, а також поєднанню сторінки подкасту зі сторінкою списку епізодів подкасту.</li>
+          <li xml:lang="uz">Interfeys ustunlar qöşiş örniga bir vaqtda faqat bitta sahifani körsatiş va podkast sahifasini podkast epizodlari röyxati sahifasi bilan birlaştiriş orqali soddalaştirildi.</li>
           <li>The podcast and episode info pages are improved by adding a button toolbar (moving actions out of the app header) and by reworking the information layout.</li>
           <li xml:lang="ar">حُسّنت صفحات معلومات المدونة والحلقات عبر إضافة شريط أدوات للأزرار (نقل الإجراءات خارج ترويسة التطبيق) وإعادة صياغة تخطيط المعلومات.</li>
           <li xml:lang="ca">Les pàgines d'informació del pòdcast i d'episodis s'han millorat afegint una barra d'eines de botons (moure accions fora de la capçalera de l'aplicació) i refent la disposició de la informació.</li>
@@ -1279,6 +1326,7 @@
           <li xml:lang="sv">Informationssidorna för poddsändningar och avsnitt har förbättrats genom att lägga till en knappverktygsrad (som flyttar åtgärder från programmets rubrik) och genom att omarbeta informationslayouten.</li>
           <li xml:lang="tr">Pod yayını ve bölüm bilgisi sayfaları, bir düğme araç çubuğu eklenerek (eylemler uygulama başlığının dışına taşınarak) ve bilgi yerleşimi yeniden çalışılarak iyileştirildi.</li>
           <li xml:lang="uk">Сторінки інформації про подкасти та епізоди удосконалено шляхом додавання панелі інструментів із кнопками (переміщення кнопок за межі заголовка програми) та переробки компонування відомостей.</li>
+          <li xml:lang="uz">Podkast va epizod maʼlumot sahifalari tugmalar asboblar panelini qöşiş (amallarni ilova sarlavhasidan çiqariş) va maʼlumot joylaşuvini qayta işlaş orqali yaxşilandi.</li>
           <li>A sleep timer has been implemented.</li>
           <li xml:lang="ar">نُفّذ مؤقت للنوم.</li>
           <li xml:lang="ca">S'ha implementat un temporitzador de son.</li>
@@ -1299,6 +1347,7 @@
           <li xml:lang="sv">Insomningstidtagning har implementerats.</li>
           <li xml:lang="tr">Bir uyku zamanlayıcısı gerçeklendi.</li>
           <li xml:lang="uk">Реалізовано таймер присипляння.</li>
+          <li xml:lang="uz">Uyqu taymeri joriy etildi.</li>
           <li>The app will now remember the position and size of its window.</li>
           <li xml:lang="ar">سيحفظ التطبيق الآن موضع وحجم نافذته.</li>
           <li xml:lang="ca">L'aplicació recordarà ara la posició i la mida de la seva finestra.</li>
@@ -1319,6 +1368,7 @@
           <li xml:lang="sv">Programmet kommer nu ihåg fönstrets position och storlek.</li>
           <li xml:lang="tr">Uygulama artık penceresinin konumunu ve boyutunu anımsıyor.</li>
           <li xml:lang="uk">У новій версії програма запам'ятовує розташування та розміри свого вікна.</li>
+          <li xml:lang="uz">Ilova endi öz oynasining joylaşuvi va ölçamini eslab qoladi.</li>
           <li>Kasts now has the ability to push all local episode states to the sync server.</li>
           <li xml:lang="ar">يمتلك كاست الآن القدرة على دفع جميع حالات الحلقات المحلية إلى خادم المزامنة.</li>
           <li xml:lang="ca">El Kasts ara té la capacitat d'empènyer tots els estats dels episodis locals al servidor de sincronització.</li>
@@ -1339,6 +1389,7 @@
           <li xml:lang="sv">Kasts har nu möjlighet att skicka alla lokala avsnittstillstånd till synkroniseringsservern.</li>
           <li xml:lang="tr">Kasts, artık tüm yerel bölüm durumlarını eşzamanlama sunucusuna gönderme yeteneğine sahip.</li>
           <li xml:lang="uk">Нова версія Kasts здатна надсилати усі локальні стани епізодів на сервер синхронізації.</li>
+          <li xml:lang="uz">Kasts endi barça mahalliy epizod holatlarini sinxronizatsiya serveriga yuboriş imkoniyatiga ega.</li>
           <li>A setting has been added to tell Kasts how many recent episodes should be marked as unplayed when adding a new podcast.</li>
           <li xml:lang="ar">أُضيف إعداد لإخبار كاست بعدد الحلقات الأخيرة التي يجب وسمها كغير مشغلة عند إضافة مدونة صوتية جديدة.</li>
           <li xml:lang="ca">S'ha afegit una opció per a indicar al Kasts quants episodis recents s'han de marcar com a no reproduïts en afegir un pòdcast nou.</li>
@@ -1359,6 +1410,7 @@
           <li xml:lang="sv">En inställning har lagts till för att tala om för Kasts hur många nya avsnitt som ska markeras som ospelade när en ny podsändning läggs till.</li>
           <li xml:lang="tr">Yeni bir pod yayını eklerken kaç tane son bölümün dinlenmiş olarak imlenmesi gerektiğini Kasts’a söyleyen bir ayar eklendi.</li>
           <li xml:lang="uk">Додано пункт параметрів, який повідомляє Kasts, скільки нещодавніх епізодів слід позначити як невідтворені під час додавання нового подкасту.</li>
+          <li xml:lang="uz">Yangi podkast qöşayotganda neçta oxirgi epizod tinglanmagan deb belgilanişini Kasts ga aytadigan sozlama qöşildi.</li>
           <li>Several small UI bugs and glitches were solved.</li>
           <li xml:lang="ar">حُلّت عدة علل ومشكلات صغيرة في واجهة المستخدم.</li>
           <li xml:lang="ca">S'han solucionat diversos errors petits d'interfície d'usuari i errors visuals.</li>
@@ -1379,6 +1431,7 @@
           <li xml:lang="sv">Flera små fel och problem i gränssnittet har rättats.</li>
           <li xml:lang="tr">Çeşitli küçük arayüz hataları ve aksaklıklar çözüldü.</li>
           <li xml:lang="uk">Виправлено декілька невеличких вад та недоліків інтерфейсу.</li>
+          <li xml:lang="uz">Interfeysdagi bir neçta kiçik xatolar va nuqsonlar hal qilindi.</li>
         </ul>
       </description>
     </release>
@@ -1406,6 +1459,7 @@
           <li xml:lang="sv">Uppdateringsrutinen för poddsändningar har genomgått en fullständig omarbetning, vilket har åtgärdat flera fel. Den använder nu multitrådning och uppdaterar även befintlig avsnittsinformation.</li>
           <li xml:lang="tr">Pod yayını güncelleme yordamı tamamen elden geçirildi ve çeşitli hatalar çözüldü. Artık çoklu iş parçacığı kullanıyor ve var olan bölüm bilgilerini de güncelleyecek.</li>
           <li xml:lang="uk">Процедуру оновлення подкастів було повністю перероблено, що усунуло декілька вад. У новій версії використано багатопотоковість, а також оновлення відомостей про наявні епізоди.</li>
+          <li xml:lang="uz">Podkastni yangilaş jarayoni töliq qayta körilib, bir neçta xatolar hal qilindi. Endi u köp oqimli (multithreading) rejimdan foydalanadi va mavjud epizod maʼlumotlarini ham yangilaydi.</li>
           <li>General improvements were made to make sure that the app fits well on small screens in both portrait and landscape mode.</li>
           <li xml:lang="ar">أُجريت تحسينات عامة للتأكد من أن التطبيق يناسب الشاشات الصغيرة في كلا الوضعين الطولي والعرضي.</li>
           <li xml:lang="ca">S'han fet millores generals per a assegurar-se que l'aplicació s'ajusta bé en pantalles petites tant en el mode retrat com en l'apaïsat.</li>
@@ -1426,6 +1480,7 @@
           <li xml:lang="sv">Allmänna förbättringar har gjorts för att säkerställa att programmet fungerar bra på små skärmar i både stående och liggande läge.</li>
           <li xml:lang="tr">Uygulamanın küçük ekranlarda hem dikey hem de yatay kipte iyi oturmasını sağlamak için genel iyileştirmeler yapıldı.</li>
           <li xml:lang="uk">Програму було удосконалено так, щоб забезпечити добрі умови показу вікна програми на малих екранах як у портретному, так і в альбомному режимі.</li>
+          <li xml:lang="uz">Ilova kiçik ekranlarda ham portret, ham albom rejimida yaxşi joylaşişini taʼminlaş uçun umumiy yaxşilanişlar qilindi.</li>
           <li>Episode images will now be retrieved from id3v2tag if available.</li>
           <li xml:lang="ar">ستُجلب صور الحلقات الآن من وسم id3v2tag إن وجد.</li>
           <li xml:lang="ca">Les imatges dels episodis ara es recuperaran de «id3v2tag» si estan disponibles.</li>
@@ -1446,6 +1501,7 @@
           <li xml:lang="sv">Avsnittsbilder hämtas nu från id3v2tag om tillgängliga.</li>
           <li xml:lang="tr">Bölüm görselleri artık kullanılabiliyorlarsa id3v2tag’den alınacak.</li>
           <li xml:lang="uk">Зображення для епізодів буде отримати з id3v2tag, якщо такі доступні.</li>
+          <li xml:lang="uz">Epizod rasmlari endi mavjud bölsa id3v2tag dan olinadi.</li>
           <li>New episodes will be added to the queue in ascending chronological order (rather than descending) per podcast.</li>
           <li xml:lang="ar">ستُضاف الحلقات الجديدة إلى الطابور بترتيب زمني تصاعدي (بدلًا من التنازلي) لكل مدونة صوتية.</li>
           <li xml:lang="ca">Els episodis nous s'afegiran a la cua en ordre cronològic ascendent (en lloc de descendent) per pòdcast.</li>
@@ -1466,6 +1522,7 @@
           <li xml:lang="sv">Nya avsnitt läggs till i kön i stigande kronologisk ordning (snarare än fallande) per poddsändning.</li>
           <li xml:lang="tr">Yeni bölümler, her bir pod yayını için azalan yerine artan kronolojik sırayla kuyruğa eklenecek.</li>
           <li xml:lang="uk">Нові епізоди будуть додаватися до черги у порядку зростання (а не спадання) за часом для кожного подкасту.</li>
+          <li xml:lang="uz">Yangi epizodlar har bir podkast uçun navbatga kamayiş emas, balki ösiş xronologik tartibida qöşiladi.</li>
           <li>A switch has been introduced to optionally adjust the time left on episodes based on the current playback rate.</li>
           <li xml:lang="ar">قُدّم مفتاح لضبط الوقت المتبقي في الحلقات اختياريًا بناءً على معدل التشغيل الحالي.</li>
           <li xml:lang="ca">S'ha introduït un commutador per a ajustar opcionalment el temps que queda dels episodis en funció de la velocitat de reproducció actual.</li>
@@ -1486,6 +1543,7 @@
           <li xml:lang="sv">Ett alternativ har introducerats för att valfritt justera återstående tid för avsnitt baserat på aktuell uppspelningshastighet.</li>
           <li xml:lang="tr">Bölümlerde kalan süreyi geçerli dinleme hızına göre isteğe bağlı olarak ayarlamak için bir anahtar sunuldu.</li>
           <li xml:lang="uk">Було впроваджено перемикач, який надає змогу додатково налаштувати час, що залишився до кінця епізодів, залежно від поточної швидкості відтворення.</li>
+          <li xml:lang="uz">Joriy ijro tezligiga qarab epizodlarda qolgan vaqtni ixtiyoriy ravişda moslaştiriş uçun kalit qöşildi.</li>
           <li>The episode details pages now have a context action to go straight to the list of episodes for that podcast.</li>
           <li xml:lang="ar">تمتلك صفحات تفاصيل الحلقة الآن إجراء سياق للذهاب مباشرة إلى قائمة حلقات تلك المدونة.</li>
           <li xml:lang="ca">Les pàgines de detall dels episodis ara tenen una acció contextual per anar directament a la llista d'episodis d'aquest pòdcast.</li>
@@ -1506,6 +1564,7 @@
           <li xml:lang="sv">Avsnittssidorna har nu en sammanhangsberoende åtgärd för att gå direkt till listan över avsnitt för den poddsändningen.</li>
           <li xml:lang="tr">Bölüm ayrıntıları sayfaları, artık söz konusu pod yayını için bölüm listesine doğrudan gitmek için bir bağlam eylemine sahip.</li>
           <li xml:lang="uk">Для сторінок з параметрами епізоду реалізовано контекстну дію для переходу безпосередньо до списку епізодів цього подкасту.</li>
+          <li xml:lang="uz">Epizod tafsilotlari sahifalarida endi töğridan-töğri öşa podkast epizodlari röyxatiga ötiş uçun kontekst amali mavjud.</li>
           <li>It's now possible to sync with custom GPodder servers (i.e. other than the official gpodder.net instance).</li>
           <li xml:lang="ar">أصبح من الممكن المزامنة مع خوادم GPodder مخصصة (أي غير النسخة الرسمية gpodder.net).</li>
           <li xml:lang="ca">Ara és possible sincronitzar amb servidors GPodder personalitzats (és a dir, diferents de la instància oficial de gpodder.net).</li>
@@ -1526,6 +1585,7 @@
           <li xml:lang="sv">Det är nu möjligt att synkronisera med anpassade GPodder-servrar (dvs. andra än den officiella instansen gpodder.net).</li>
           <li xml:lang="tr">Artık özel GPodder sunucularıyla (örn. resmî gpodder.net örneği dışındakilerle) eşzamanlama yapmak olanaklı.</li>
           <li xml:lang="uk">У новій версії можна синхронізувати дані з нетиповими серверами GPodder (тобто відмінними від офіційного екземпляра gpodder.net).</li>
+          <li xml:lang="uz">Endi maxsus GPodder serverlari (yaʼni rasmiy gpodder.net nusxasidan boşqalari) bilan sinxronlaş mumkin.</li>
           <li>Podcasts can now again be updated even when the sync server is unavailable. This was a bug in previous versions.</li>
           <li xml:lang="ar">أصبح بالإمكان تحديث المدونات الصوتية مرة أخرى حتى عند عدم توفر خادم المزامنة. كانت هذه علة في الإصدارات السابقة.</li>
           <li xml:lang="ca">Els pòdcasts ara es poden actualitzar de nou fins i tot quan el servidor de sincronització no està disponible. Això era un error a les versions anteriors.</li>
@@ -1546,6 +1606,7 @@
           <li xml:lang="sv">Poddsändningar kan nu uppdateras igen även när synkroniseringsservern inte är tillgänglig. Det var ett fel i tidigare versioner.</li>
           <li xml:lang="tr">Pod yayınları artık eşzamanlama sunucusu kullanılamadığında bile güncellenebilecek. Bu, önceki sürümlerdeki bir hataydı.</li>
           <li xml:lang="uk">Подкасти у новій версії можна оновлювати, навіть якщо сервер синхронізації недоступний. Цим виправлено помилку у попередніх версіях.</li>
+          <li xml:lang="uz">Sinxronizatsiya serveri mavjud bölmasa ham podkastlarni yana yangilaş mumkin. Bu oldingi versiyalardagi xato edi.</li>
         </ul>
       </description>
     </release>
@@ -1574,6 +1635,7 @@
           <li xml:lang="sv">Allmänna förbättringar av kodkvalitet och felrättningar</li>
           <li xml:lang="tr">Genel kod kalitesi iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Загальне удосконалення програмного коду та виправлення вад</li>
+          <li xml:lang="uz">Umumiy kod sifatini yaxşilaş va xatolarni tuzatiş</li>
         </ul>
       </description>
     </release>
@@ -1602,6 +1664,7 @@
           <li xml:lang="sv">Diverse förbättringar av användargränssnitt</li>
           <li xml:lang="tr">Çeşitli kullanıcı arayüzü iyileştirmeleri</li>
           <li xml:lang="uk">Різноманітні удосконалення інтерфейсу користувача</li>
+          <li xml:lang="uz">Turli foydalanuvçi interfeysi yaxşilanişlari</li>
           <li>Keep fetching episode actions until we get the current timestamp</li>
           <li xml:lang="ar">الاستمرار في جلب إجراءات الحلقات حتى الحصول على الختم الزمني الحالي</li>
           <li xml:lang="ca">Continua recuperant les accions d'episodis fins que s'obté la marca horària actual</li>
@@ -1622,6 +1685,7 @@
           <li xml:lang="sv">Fortsätt hämta avsnittet tills vi får den aktuella tidsstämpeln</li>
           <li xml:lang="tr">Geçerli zaman damgasını alana kadar bölüm eylemlerini getirmeyi sürdür</li>
           <li xml:lang="uk">Отримання епізоду у новій версії триває до моменту, коли буде досягнуто поточної часової позначки</li>
+          <li xml:lang="uz">Joriy vaqt belgisini olgunimizça epizod amallarini olişda davom etiş</li>
           <li>Re-enable icons for gpodder and nextcloud</li>
           <li xml:lang="ar">إعادة تفعيل أيقونات gpodder وnextcloud</li>
           <li xml:lang="ca">Torna a habilitar les icones del «gpodder» i «nextcloud»</li>
@@ -1642,6 +1706,7 @@
           <li xml:lang="sv">Återaktivera ikoner för gpodder och nextcloud</li>
           <li xml:lang="tr">Gpodder ve Nextcloud için simgeleri yeniden etkinleştir</li>
           <li xml:lang="uk">Знову увімкнено піктограми для gpodder і nextcloud</li>
+          <li xml:lang="uz">gpodder va nextcloud uçun belgiçalarni qayta yoqiş</li>
         </ul>
       </description>
     </release>
@@ -1669,6 +1734,7 @@
         <p xml:lang="sv">Nya funktioner i den här utgåvan:</p>
         <p xml:lang="tr">Bu sürümdeki yeni özellikler:</p>
         <p xml:lang="uk">Нові можливості у цьому випуску:</p>
+        <p xml:lang="uz">Uşbu relizdagi yangi imkoniyatlar:</p>
         <ul>
           <li>Support for chapters, both RSS feed and MP3 tags encoded chapters are supported</li>
           <li xml:lang="ar">دعم الفصول، كلًا من فصول خلاصة RSS وفصول وسوم MP3 المرمزة مدعومة</li>
@@ -1690,6 +1756,7 @@
           <li xml:lang="sv">Stöd för kapitel, både kapitel kodade som RSS-kanaler och MP3-taggar stöds</li>
           <li xml:lang="tr">Fasıllar için destek, hem RSS beslemesi hem de MP3 künyeleriyle kodlanmış fasıllar desteklenir</li>
           <li xml:lang="uk">Підтримка розділів, передбачено підтримку розділів, закодовані як у RSS-каналі, так і у мітках MP3</li>
+          <li xml:lang="uz">Boblar uçun qöllab-quvvatlaş: ham RSS tasmasi, ham MP3 teglarida kodlangan boblar qöllab-quvvatlanadi</li>
           <li>Several improvements in user interface</li>
           <li xml:lang="ar">عدة تحسينات في واجهة المستخدم</li>
           <li xml:lang="ca">Diverses millores a la interfície d'usuari</li>
@@ -1710,6 +1777,7 @@
           <li xml:lang="sv">Flera förbättringar i användargränssnittet</li>
           <li xml:lang="tr">Kullanıcı arayüzünde çeşitli iyileştirmeler</li>
           <li xml:lang="uk">Декілька удосконалень у інтерфейсі користувача</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysida bir neçta yaxşilanişlar</li>
           <li>Optimization and improvements for backend</li>
           <li xml:lang="ar">تحسين وتطوير للخلفية</li>
           <li xml:lang="ca">Optimització i millores del dorsal</li>
@@ -1731,6 +1799,7 @@
           <li xml:lang="sv">Optimering och förbättringar för gränssnitt</li>
           <li xml:lang="tr">Arka uç için eniyileme ve iyileştirmeler</li>
           <li xml:lang="uk">Оптимізація та удосконалення у модулі обробки</li>
+          <li xml:lang="uz">Backend uçun optimallaştiriş va yaxşilanişlar</li>
           <li>Reworked settings page</li>
           <li xml:lang="ar">إعادة صياغة لصفحة الإعدادات</li>
           <li xml:lang="ca">Pàgina de configuració reelaborada</li>
@@ -1753,6 +1822,7 @@
           <li xml:lang="sv">Omarbetade inställningssidan</li>
           <li xml:lang="tr">Yeniden çalışılmış ayarlar sayfası</li>
           <li xml:lang="uk">Перероблено сторінку параметрів</li>
+          <li xml:lang="uz">Qayta işlangan sozlamalar sahifasi</li>
           <li>Support for syncing subscriptions and episode play position using gpodder.net or nextcloud-gpodder app</li>
           <li xml:lang="ar">دعم مزامنة الاشتراكات وموضع تشغيل الحلقات باستخدام gpodder.net أو تطبيق nextcloud-gpodder</li>
           <li xml:lang="ca">Suport per a sincronitzar subscripcions i posició de reproducció d'episodis utilitzant gpodder.net o l'aplicació nextcloud-gpodder</li>
@@ -1773,6 +1843,7 @@
           <li xml:lang="sv">Stöd för att synkronisera prenumerationer och avsnittens uppspelningsposition med hjälp av gpodder.net eller nextcloud-gpodder-programmet.</li>
           <li xml:lang="tr">Abonelikleri ve bölüm çalma konumunu gpodder.net veya nextcloud-gpodder uygulaması kullanarak eşzamanlama desteği</li>
           <li xml:lang="uk">Реалізовано підтримку синхронізацію підписок та позицій відтворення у епізодах за допомогою програми gpodder.net або nextcloud-gpodder</li>
+          <li xml:lang="uz">gpodder.net yoki nextcloud-gpodder ilovasi yordamida obunalar va epizod ijro joylaşuvini sinxronlaşni qöllab-quvvatlaş</li>
           <li>Several bugfixes.</li>
           <li xml:lang="ar">إصلاح عدة علل.</li>
           <li xml:lang="ca">Diverses correccions d'errors.</li>
@@ -1796,6 +1867,7 @@
           <li xml:lang="sv">Flera felrättningar.</li>
           <li xml:lang="tr">Çeşitli hata düzeltmeleri</li>
           <li xml:lang="uk">Декілька виправлень вад.</li>
+          <li xml:lang="uz">Bir neçta xatolar tuzatildi.</li>
         </ul>
       </description>
       <url>https://www.plasma-mobile.org/2021/12/07/plasma-mobile-gear-21-12/</url>
@@ -1822,6 +1894,7 @@
         <p xml:lang="sv">Förutom några mindre felrättningar är det nu möjligt att ändra platsen där nerladdade poddavsnitt och cachade bilder sparas. Filerna kan uppta mycket diskutrymme, så det är bra att kunna lagra dem någon annanstans på system med begränsat diskutrymme i hemkatalogen. De relaterade inställningarna visar nu diskutrymmet som används av avsnitt och bilder och gör det möjligt att rensa bildcachen.</p>
         <p xml:lang="tr">Bazı küçük hata düzeltmelerinin yanı sıra, artık indirilen pod yayını bölümlerinin ve önbelleğe alınmış görsellerin kaydedildiği konumu değiştirmek olanaklı. Bu dosyalar çok fazla disk alanı kaplayabilir, bu nedenle ev dizininde sınırlı disk alanı olan sistemlerde bunları başka bir yerde depolayabilmek güzeldir. İlgili ayarlar artık bölümler ve görseller tarafından kullanılan disk alanını gösterir ve görsel önbelleğini temizlemeye izin verir.</p>
         <p xml:lang="uk">Окрім деяких незначних виправлень вад, тепер можна змінити місце, де зберігаються завантажені епізоди подкастів та кешовані зображення. Ці файли можуть займати багато місця на диску, тому зручно мати можливість зберігати їх в іншому місці на системах з обмеженим дисковим простором домашньої теки. У пов'язаних параметрах тепер буде показано місце на диску, яке використовується епізодами та зображеннями, і можна буде очистити кеш зображень.</p>
+        <p xml:lang="uz">Ayrim kiçik xatolarni tuzatişdan taşqari, endi yuklab olingan podkast epizodlari va keşlangan rasmlar saqlanadigan joyni özgartiriş mumkin. Bu fayllar diskda köp joy egallaşi mumkin, şuning uçun uy jildida disk joyi çeklangan tizimlarda ularni boşqa joyda saqlaş qulay. Tegişli sozlamalar endi epizodlar va rasmlar tomonidan işlatilgan disk joyini körsatadi va rasm keşini tozalaş imkonini beradi.</p>
       </description>
       <url>https://www.plasma-mobile.org/2021/08/31/plasma-mobile-gear-21-08/</url>
     </release>
@@ -1849,6 +1922,7 @@
         <p xml:lang="sv">Nya funktioner i den här utgåvan:</p>
         <p xml:lang="tr">Bu sürümdeki yeni özellikler:</p>
         <p xml:lang="uk">Нові можливості у цьому випуску:</p>
+        <p xml:lang="uz">Uşbu relizdagi yangi imkoniyatlar:</p>
         <ul>
           <li>Discover page to search for podcasts on podcastindex.org</li>
           <li xml:lang="ar">صفحة الاكتشاف للبحث عن المدونات الصوتية على podcastindex.org</li>
@@ -1870,6 +1944,7 @@
           <li xml:lang="sv">Upptäcktssida för att söka efter poddsändningar på podcastindex.org</li>
           <li xml:lang="tr">podcastindex.org üzerinde pod yayınları aramak için Keşfet sayfası</li>
           <li xml:lang="uk">Реалізовано сторінку ознайомлення для пошуку подкастів на podcastindex.org</li>
+          <li xml:lang="uz">podcastindex.org da podkastlarni qidiriş uçun Kaşf etiş sahifasi</li>
           <li>Podcast downloads can now be resumed.</li>
           <li xml:lang="ar">أصبح بالإمكان استئناف تنزيل المدونات الصوتية.</li>
           <li xml:lang="ca">Ara es poden reprendre les baixades de pòdcasts.</li>
@@ -1891,6 +1966,7 @@
           <li xml:lang="sv">Nerladdningar av poddsändningar kan nu återupptas.</li>
           <li xml:lang="tr">Pod yayını indirmeleri artık sürdürülebilir.</li>
           <li xml:lang="uk">У новій версії можна відновлювати отримання подкастів.</li>
+          <li xml:lang="uz">Podkast yuklab olişlarini endi davom ettiriş mumkin.</li>
           <li>Updated playback speed settings dialog.</li>
           <li xml:lang="ar">تحديث مربع حوار إعدادات سرعة التشغيل.</li>
           <li xml:lang="ca">S'ha actualitzat el diàleg de configuració de la velocitat de reproducció.</li>
@@ -1912,6 +1988,7 @@
           <li xml:lang="sv">Uppdaterad dialogruta för inställningar för uppspelningshastighet.</li>
           <li xml:lang="tr">Güncellenmiş dinleme hızı ayarları iletişim kutusu</li>
           <li xml:lang="uk">Оновлено вікно параметрів швидкості відтворення.</li>
+          <li xml:lang="uz">Yangilangan ijro tezligi sozlamalari muloqot oynasi.</li>
           <li>Settings to allow/disallow network access on metered connections.</li>
           <li xml:lang="ar">إعدادات للسماح/عدم السماح بالوصول إلى الشبكة في الاتصالات المحدودة.</li>
           <li xml:lang="ca">Configuració per a permetre/desactivar l'accés a la xarxa en les connexions mesurades.</li>
@@ -1932,6 +2009,7 @@
           <li xml:lang="sv">Inställningar för att tillåta/förbjuda nätverksåtkomst på uppmätta anslutningar.</li>
           <li xml:lang="tr">Kotalı bağlantılarda ağ erişimine izin verme/vermeme ayarları</li>
           <li xml:lang="uk">Пункт параметрів для вмикання або вимикання доступу до мережі на тарифікованих з'єднаннях.</li>
+          <li xml:lang="uz">Tariflangan ulanişlarda tarmoqqa kirişga ruxsat beriş/taqiqlaş sozlamalari.</li>
           <li>More descriptive error notifications from which the complete list of errors can be opened.</li>
           <li xml:lang="ar">إشعارات خطأ أكثر وصفًا يمكن من خلالها فتح قائمة كاملة بالأخطاء.</li>
           <li xml:lang="ca">Notificacions d'error més descriptives de les quals es pot obrir la llista completa d'errors.</li>
@@ -1952,6 +2030,7 @@
           <li xml:lang="sv">Mer beskrivande felmeddelanden från vilka en komplett lista över fel kan öppnas.</li>
           <li xml:lang="tr">Hataların tam listesinin açılabileceği daha açıklayıcı hata bildirimleri</li>
           <li xml:lang="uk">Докладніші сповіщення про помилки, з яких можна відкрити повний список помилок.</li>
+          <li xml:lang="uz">Xatolarning töliq röyxatini oçiş mumkin bölgan batafsilroq xato bildirişnomalari.</li>
           <li>Several smaller improvements: menu item highlighting, tooltips, hotkeys</li>
           <li xml:lang="ar">عدة تحسينات أصغر: تمييز عناصر القائمة، وتلميحات الأدوات، ومفاتيح الاختصار</li>
           <li xml:lang="ca">Diverses millores més petites: ressaltat d'elements de menú, consells d'eina, dreceres</li>
@@ -1973,6 +2052,7 @@
           <li xml:lang="sv">Flera mindre förbättringar: markering av menyalternativ, verktygstips, snabbtangenter</li>
           <li xml:lang="tr">Çeşitli daha küçük iyileştirmeler: menü ögesi vurgulama, araç ipuçları, kısayol düğmeleri</li>
           <li xml:lang="uk">Декілька незначних удосконалень: підсвічування пунктів меню, підказки, клавіатурні скорочення</li>
+          <li xml:lang="uz">Bir neçta kiçikroq yaxşilanişlar: menyu bandini ajratib körsatiş, maslahatlar, tezkor tugmalar</li>
           <li>Several bugfixes.</li>
           <li xml:lang="ar">إصلاح عدة علل.</li>
           <li xml:lang="ca">Diverses correccions d'errors.</li>
@@ -1996,6 +2076,7 @@
           <li xml:lang="sv">Flera felrättningar.</li>
           <li xml:lang="tr">Çeşitli hata düzeltmeleri</li>
           <li xml:lang="uk">Декілька виправлень вад.</li>
+          <li xml:lang="uz">Bir neçta xatolar tuzatildi.</li>
         </ul>
       </description>
       <url>https://www.plasma-mobile.org/2021/07/20/plasma-mobile-gear-21-07/</url>
@@ -2023,6 +2104,7 @@
         <p xml:lang="sv">Första utgåvan av Kasts, en Kirigami-baserad konvergent poddsändningsspelare. Utgiven som en del av Plasma Mobile Gear 21.06. Den innehåller:</p>
         <p xml:lang="tr">Kirigami tabanlı, yakınsak bir pod yayını çaları olan Kasts’ın ilk sürümü. Plasma Mobile Gear 21.06’nın bir parçası olarak yayımlandı. Şunları içerir:</p>
         <p xml:lang="uk">Перший випуск Kasts, однорідного програвача подкастів на основі Kirigami. Випущено як частину Plasma Mobile Gear 21.06. У випуску:</p>
+        <p xml:lang="uz">Kirigami asosidagi konvergent podkast pleyeri — Kastsʼning birinçi relizi. Plasma Mobile Gear 21.06 tarkibida çiqarilgan. Imkoniyatlari:</p>
         <ul>
           <li>a play queue</li>
           <li xml:lang="ar">طابور تشغيل</li>
@@ -2046,6 +2128,7 @@
           <li xml:lang="sv">en uppspelningskö</li>
           <li xml:lang="tr">bir çalma kuyruğu</li>
           <li xml:lang="uk">черга відтворення</li>
+          <li xml:lang="uz">ijro navbati</li>
           <li>notification panel and lockscreen media controls</li>
           <li xml:lang="ar">لوحة إشعارات ومتحكمات وسائط لشاشة القفل</li>
           <li xml:lang="ca">controls multimèdia del plafó de notificacions i de la pantalla de bloqueig</li>
@@ -2067,6 +2150,7 @@
           <li xml:lang="sv">underrättelsepanel och mediekontroller för skärmlåsning</li>
           <li xml:lang="tr">bildirim paneli ve kilit ekranı ortam denetimleri</li>
           <li xml:lang="uk">панель сповіщень і керування відтворення з екрана блокування</li>
+          <li xml:lang="uz">bildirişnoma paneli va qulf ekranidagi media boşqaruvlari</li>
           <li>inhibits systemd suspend while listening to podcasts</li>
           <li xml:lang="ar">منع تعليق النظام عبر systemd أثناء الاستماع إلى المدونات الصوتية</li>
           <li xml:lang="ca">inhibeix la suspensió del sistema mentre s'està escoltant pòdcasts</li>
@@ -2088,6 +2172,7 @@
           <li xml:lang="sv">förhindrar viloläge från systemd medan man lyssnar på poddsändningar</li>
           <li xml:lang="tr">pod yayını dinlerken systemd’nin askıya alınmasını engeller</li>
           <li xml:lang="uk">успадковує присипляння systemd під час прослуховування трансляцій</li>
+          <li xml:lang="uz">podkastlarni tinglaş vaqtida systemd kutib turiş rejimini bloklaydi</li>
           <li xml:lang="zh-TW">例如聆聽 Podcasts 時阻擋 systemd 暫停</li>
           <li>convergent UI; looks good on mobile and desktop</li>
           <li xml:lang="ar">واجهة مستخدم متقاربة؛ تظهر بشكل جميل على الهاتف والحاسوب</li>
@@ -2110,6 +2195,7 @@
           <li xml:lang="sv">konvergent användargränssnitt ser bra ut på mobil och skrivbord</li>
           <li xml:lang="tr">yakınsak arayüz; masaüstü ve taşınabilirde iyi görünür</li>
           <li xml:lang="uk">однорідний інтерфейс; чудово виглядає на мобільних пристроях та робочих станціях</li>
+          <li xml:lang="uz">konvergent interfeys; ham mobil, ham iş stolida yaxşi körinadi</li>
         </ul>
       </description>
       <url>https://www.plasma-mobile.org/2021/06/10/plasma-mobile-update-june/</url>
