@@ -153,10 +153,9 @@ msgid "Podcast Player"
 msgstr "Podkast pleyeri"
 
 #: main.cpp:113
-#, fuzzy, kde-format
-#| msgid "© 2020–2025 KDE Community"
+#, kde-format
 msgid "© 2020–2026 KDE Community"
-msgstr "© 2020–2025 KDE hamjamiyati"
+msgstr "© 2020–2026 KDE hamjamiyati"
 
 #: main.cpp:114
 #, kde-format
@@ -377,41 +376,33 @@ msgstr "Podkast nomi: Z → A"
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
-msgstr ""
+msgstr "Yöq"
 
 #: models/feedsproxymodel.cpp:166
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related to automatic syncing"
-#| msgid "Automatic syncing"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "Avtomatik sinxronizatsiya"
+msgstr "Avtomatik"
 
 #: models/feedsproxymodel.cpp:168
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "Tinglanmagan epizodlar"
 
 #: models/feedsproxymodel.cpp:170
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Played episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "Tinglangan epizodlar"
+msgstr "Yangi epizodlar"
 
 #: models/feedsproxymodel.cpp:172
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "Sevimlilarga qöşiş"
+msgstr "Sevimlilar"
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -498,11 +489,10 @@ msgid "Always Allow"
 msgstr "Har doim ruxsat beriş"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "Maʼlumotlar bazasi xatoligi"
+msgstr "Maʼlumotlar bazasida jiddiy xatolik"
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -512,6 +502,9 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"Eng ehtimoliy sabab — ilovani eskiroq versiyaga qaytarilgani oqibatida "
+"maʼlumotlar bazasi versiyasining mos kelmasligidir.\n"
+"Davom etiş maʼlumotlar bazasining (yanada) buzilişiga olib kelişi mumkin."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -519,7 +512,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr ""
+msgstr "'Bekor qiliş' ilovani yopadi."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -531,10 +524,12 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
+"'MB zaxirasini qayta tiklaş' avvalgi maʼlumotlar bazasi yangilanişidan oldin "
+"saqlangan nusxaga qaytarişga urinib köradi. Bu uşbu zaxira nusxasi "
+"yaratilgandan keyin qilingan barça özgarişlarni öçirib yuboradi."
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
 msgstr "Bekor qiliş"
@@ -543,55 +538,55 @@ msgstr "Bekor qiliş"
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Restore DB backup"
-msgstr ""
+msgstr "MB zaxirasini qayta tiklaş"
 
 #: qml/DatabaseErrorDialog.qml:68
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Continue anyway"
-msgstr ""
+msgstr "Baribir davom etiş"
 
 #: qml/DatabaseErrorDialog.qml:85
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Are you sure you want to continue?"
-msgstr ""
+msgstr "Davom etişni xohlaysizmi?"
 
 #: qml/DatabaseErrorDialog.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "This will likely cause database corruption."
-msgstr ""
+msgstr "Bu maʼlumotlar bazasining buzilişiga olib kelişi mumkin."
 
 #: qml/DatabaseErrorDialog.qml:102
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Select a database backup to restore"
-msgstr ""
+msgstr "Qayta tiklaş uçun maʼlumotlar bazasi zaxirasini tanlang"
 
 #: qml/DatabaseErrorDialog.qml:110
 #, kde-format
 msgctxt "@info in a dialog box regarding picking a database backup to restore"
 msgid "The backups are sorted from newest to oldest."
-msgstr ""
+msgstr "Zaxira nusxalari eng yangisidan eskisiga qarab saralangan."
 
 #: qml/DatabaseErrorDialog.qml:151
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database succeeded"
-msgstr ""
+msgstr "Zaxira maʼlumotlar bazasi muvaffaqiyatli qayta tiklandi"
 
 #: qml/DatabaseErrorDialog.qml:152
 #, kde-format
 msgctxt "@info"
 msgid "Kasts will now be closed. Please restart."
-msgstr ""
+msgstr "Kasts hozir yopiladi. Iltimos, qayta işga tuşiring."
 
 #: qml/DatabaseErrorDialog.qml:168
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database failed"
-msgstr ""
+msgstr "Zaxira maʼlumotlar bazasini qayta tiklab bölmadi"
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -1022,13 +1017,13 @@ msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
 "items (e.g. number of unplayed episodes)"
 msgid "Counter"
-msgstr ""
+msgstr "Hisoblagiç"
 
 #: qml/FeedListPage.qml:172
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
-msgstr ""
+msgstr "Hisoblagiçda qaysi raqam körsatilişini tanlang"
 
 #: qml/FeedListPage.qml:186
 #, kde-format
