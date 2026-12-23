@@ -1,0 +1,2762 @@
+# Latvian translation for kasts.
+# This file is distributed under the same license as the kasts package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kasts\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: audiomanager.cpp:500
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "Streaming on metered connection not allowed for episode: %1"
+msgstr "Straumēt limitētā savienojumā nav atļauts epizodei: %1"
+
+#: audiomanager.cpp:509
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "No network connection while attempting to stream episode: %1"
+msgstr "Mēģinot straumēt epizodi, nav tīkla savienojuma: %1"
+
+#: audiomanager.cpp:668
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "Invalid Media for episode: %1"
+msgstr "Nederīgs multivides saturs epizodei: %1"
+
+#: database.cpp:947 utils/updatefeedjob.cpp:1142
+#, kde-format
+msgctxt ""
+"Database error message combining the error description (%1) and the DB query "
+"string (%2)"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: fetcher.cpp:227
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Error downloading media: %1"
+msgstr "Kļūda, lejupielādējot multivides saturu: %1"
+
+#: kmediasession/example-app/qml/Main.qml:20
+#, kde-format
+msgid "Example KMediaSession Player"
+msgstr "KMediaSession atskaņotāja piemērs"
+
+#: kmediasession/example-app/qml/Main.qml:74
+#, kde-format
+msgid "Select File…"
+msgstr "Izvēlēties datni…"
+
+#: kmediasession/example-app/qml/Main.qml:80
+#, kde-format
+msgid "Select Media File"
+msgstr "Izvēlieties multivides datni"
+
+#: kmediasession/example-app/qml/Main.qml:87
+#, kde-format
+msgid "OR"
+msgstr "VAI"
+
+#: kmediasession/example-app/qml/Main.qml:95
+#, kde-format
+msgid "Open"
+msgstr "Atvērt"
+
+#: kmediasession/example-app/qml/Main.qml:103 qml/ChapterListDelegate.qml:47
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:491
+#, kde-format
+msgid "Play"
+msgstr "Atskaņot"
+
+#: kmediasession/example-app/qml/Main.qml:111
+#: qml/Desktop/DesktopPlayerControls.qml:141 qml/GenericEntryDelegate.qml:514
+#, kde-format
+msgid "Pause"
+msgstr "Pauzēt"
+
+#: kmediasession/example-app/qml/Main.qml:119 qml/SleepTimerDialog.qml:45
+#, kde-format
+msgid "Stop"
+msgstr "Apturēt"
+
+#: kmediasession/example-app/qml/Main.qml:149
+#, kde-format
+msgid "Mute"
+msgstr "Apklusināt"
+
+#: kmediasession/example-app/qml/Main.qml:187
+#, kde-format
+msgid "Title: %1"
+msgstr "Nosaukums: %1"
+
+#: kmediasession/example-app/qml/Main.qml:190
+#, kde-format
+msgid "Artist: %1"
+msgstr "Izpildītājs: %1"
+
+#: kmediasession/example-app/qml/Main.qml:193
+#, kde-format
+msgid "Album: %1"
+msgstr "Albums: %1"
+
+#: kmediasession/example-app/qml/Main.qml:204
+#, kde-format
+msgid "Media status: %1"
+msgstr "Multivides statuss: %1"
+
+#: kmediasession/example-app/qml/Main.qml:207
+#, kde-format
+msgid "Playback status: %1"
+msgstr "Atskaņošanas statuss: %1"
+
+#: kmediasession/example-app/qml/Main.qml:210
+#, kde-format
+msgid "Error: %1"
+msgstr "Kļūda: %1"
+
+#: kmediasession/powermanagement/powermanagementinterface.cpp:188
+#: kmediasession/powermanagement/powermanagementinterface.cpp:214
+#, kde-format
+msgctxt "Explanation for sleep inhibit during media playback"
+msgid "Playing Media"
+msgstr "Atskaņo multivides saturu"
+
+#: main.cpp:109 qml/Main.qml:25
+#, kde-format
+msgid "Kasts"
+msgstr "Kasts"
+
+#: main.cpp:111
+#, kde-format
+msgid "Podcast Player"
+msgstr "Raidierakstu atskaņotājs"
+
+#: main.cpp:113
+#, kde-format
+msgid "© 2020–2026 KDE Community"
+msgstr "© 2020–2026 KDE kopiena"
+
+#: main.cpp:114
+#, kde-format
+msgid "Tobias Fella"
+msgstr "Tobias Fella"
+
+#: main.cpp:115
+#, kde-format
+msgid "Bart De Vries"
+msgstr "Bart De Vries"
+
+#: main.cpp:168
+#, kde-format
+msgid "Podcast Application"
+msgstr "Raidierakstu lietotne"
+
+#: main.cpp:170
+#, kde-format
+msgid "Adds a new podcast to subscriptions."
+msgstr "Pievieno jaunu raidierakstu abonementiem."
+
+#: main.cpp:171
+#, kde-format
+msgid "Podcast URL"
+msgstr "Raidieraksta URL"
+
+#: models/abstractepisodeproxymodel.cpp:178
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "No filter"
+msgstr "Bez filtra"
+
+#: models/abstractepisodeproxymodel.cpp:180
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Played episodes"
+msgstr "Atskaņotās epizodes"
+
+#: models/abstractepisodeproxymodel.cpp:182
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Unplayed episodes"
+msgstr "Neatskaņotās epizodes"
+
+#: models/abstractepisodeproxymodel.cpp:184
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes marked as \"New\""
+msgstr "Epizodes ar atzīmi „Jauns“"
+
+#: models/abstractepisodeproxymodel.cpp:186
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes not marked as \"New\""
+msgstr "Epizodes bez atzīmes „Jauns“"
+
+#: models/abstractepisodeproxymodel.cpp:188
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes marked as Favorite"
+msgstr "Izlasē atzīmētās epizodes"
+
+#: models/abstractepisodeproxymodel.cpp:190
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Episodes not marked as Favorite"
+msgstr "Izlasē neatzīmētās epizodes"
+
+#: models/abstractepisodeproxymodel.cpp:192
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Downloaded episodes"
+msgstr "Lejupielādētās epizodes"
+
+#: models/abstractepisodeproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:chooser Choice of filter for episode list"
+msgid "Not downloaded episodes"
+msgstr "Nelejupielādētās epizodes"
+
+#: models/abstractepisodeproxymodel.cpp:204
+#, kde-format
+msgctxt "@label:chooser Choice of fields to search for string"
+msgid "Title"
+msgstr "Nosaukums"
+
+#: models/abstractepisodeproxymodel.cpp:206
+#, kde-format
+msgctxt "@label:chooser Choice of fields to search for string"
+msgid "Description"
+msgstr "Apraksts"
+
+#: models/abstractepisodeproxymodel.cpp:208
+#, kde-format
+msgctxt "@label:chooser Choice of fields to search for string"
+msgid "Podcast title"
+msgstr "Raidieraksta nosaukums"
+
+#: models/abstractepisodeproxymodel.cpp:218
+#, kde-format
+msgctxt "@label:chooser Sort episodes by decreasing date"
+msgid "Date: newer first"
+msgstr "Datums: jaunākās vispirms"
+
+#: models/abstractepisodeproxymodel.cpp:220
+#, kde-format
+msgctxt "@label:chooser Sort episodes by increasing date"
+msgid "Date: older first"
+msgstr "Datums: vecākās vispirms"
+
+#: models/chaptermodel.cpp:200
+#, kde-format
+msgctxt "@info"
+msgid "Unnamed chapter"
+msgstr "Nenosaukta nodaļa"
+
+#: models/errorlogmodel.cpp:112
+#, kde-format
+msgid "Podcast update error"
+msgstr "Raidieraksta atjaunināšanas kļūda"
+
+#: models/errorlogmodel.cpp:114
+#, kde-format
+msgid "Media download error"
+msgstr "Multivides lejupielādes kļūda"
+
+#: models/errorlogmodel.cpp:116
+#, kde-format
+msgid "Update not allowed on metered connection"
+msgstr "Atjaunināt limitētā savienojumā nav atļauts"
+
+#: models/errorlogmodel.cpp:118
+#, kde-format
+msgid "Invalid media file"
+msgstr "Nederīga multivides datne"
+
+#: models/errorlogmodel.cpp:120
+#, kde-format
+msgid "Nothing found"
+msgstr "Nekas nav atrasts"
+
+#: models/errorlogmodel.cpp:122
+#, kde-format
+msgid "Error moving storage path"
+msgstr "Kļūda, pārvietojot krātuves ceļu"
+
+#: models/errorlogmodel.cpp:124
+#, kde-format
+msgid "Error syncing feed and/or episode status"
+msgstr "Kļūda, sinhronizējot plūsmas un/vai epizožu statusu"
+
+#: models/errorlogmodel.cpp:126
+#, kde-format
+msgid "Streaming not allowed on metered connection"
+msgstr "Straumēt limitētā savienojumā nav atļauts"
+
+#: models/errorlogmodel.cpp:128
+#, kde-format
+msgid "No network connection"
+msgstr "Nav tīkla savienojuma"
+
+#: models/errorlogmodel.cpp:130
+#, kde-format
+msgid "Database error"
+msgstr "Datubāzes kļūda"
+
+#: models/feedsproxymodel.cpp:120
+#, kde-format
+msgctxt ""
+"@label:chooser Sort podcasts by decreasing number of unplayed episodes"
+msgid "Unplayed count: descending"
+msgstr "Neatskaņoto skaits: dilstoši"
+
+#: models/feedsproxymodel.cpp:122
+#, kde-format
+msgctxt ""
+"@label:chooser Sort podcasts by increasing number of unplayed episodes"
+msgid "Unplayed count: ascending"
+msgstr "Neatskaņoto skaits: augoši"
+
+#: models/feedsproxymodel.cpp:124
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by decreasing number of new episodes"
+msgid "New count: descending"
+msgstr "Jauno skaits: dilstoši"
+
+#: models/feedsproxymodel.cpp:126
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by increasing number of new episodes"
+msgid "New count: ascending"
+msgstr "Jauno skaits: augoši"
+
+#: models/feedsproxymodel.cpp:128
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by decreasing number of favorites"
+msgid "Favorite count: descending"
+msgstr "Izlases skaits: dilstoši"
+
+#: models/feedsproxymodel.cpp:130
+#, kde-format
+msgctxt "@label:chooser Sort podcasts by increasing number of favorites"
+msgid "Favorite count: ascending"
+msgstr "Izlases skaits: augoši"
+
+#: models/feedsproxymodel.cpp:132
+#, kde-format
+msgctxt "@label:chooser Sort podcasts titles alphabetically"
+msgid "Podcast title: A → Z"
+msgstr "Raidieraksta nosaukums: A → Z"
+
+#: models/feedsproxymodel.cpp:134
+#, kde-format
+msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
+msgid "Podcast title: Z → A"
+msgstr "Raidieraksta nosaukums: Z → A"
+
+#: models/feedsproxymodel.cpp:164
+#, kde-format
+msgctxt "@label:chooser Do not show counter on podcast item"
+msgid "None"
+msgstr "Nav"
+
+#: models/feedsproxymodel.cpp:166
+#, kde-format
+msgctxt ""
+"@label:chooser Automatically decide which quantity is shown on the counter "
+"on podcast items"
+msgid "Automatic"
+msgstr "Automātiski"
+
+#: models/feedsproxymodel.cpp:168
+#, kde-format
+msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
+msgid "Unplayed episodes"
+msgstr "Neatskaņotās epizodes"
+
+#: models/feedsproxymodel.cpp:170
+#, kde-format
+msgctxt "@label:chooser Count podcasts by amount of new episodes"
+msgid "New episodes"
+msgstr "Jaunās epizodes"
+
+#: models/feedsproxymodel.cpp:172
+#, kde-format
+msgctxt "@label:chooser Count podcasts by amount of favorites"
+msgid "Favorites"
+msgstr "Izlase"
+
+#: models/itunessearchmodel.cpp:52
+#, kde-format
+msgctxt "@label:chooser Choice of search providers"
+msgid "iTunes"
+msgstr "iTunes"
+
+#: models/itunessearchmodel.cpp:57
+#, kde-format
+msgctxt "@label:textbox Placeholder text for search field"
+msgid "Search iTunes…"
+msgstr "Meklēt iTunes…"
+
+#: models/podcastindexsearchmodel.cpp:55
+#, kde-format
+msgctxt "@label:chooser Choice of search providers"
+msgid "Podcastindex"
+msgstr "Podcastindex"
+
+#: models/podcastindexsearchmodel.cpp:60
+#, kde-format
+msgctxt "@label:textbox Placeholder text for search field"
+msgid "Search podcastindex.org…"
+msgstr "Meklēt podcastindex.org…"
+
+#: qml/AddFeedSheet.qml:22
+#, kde-format
+msgid "Add New Podcast"
+msgstr "Pievienot jaunu raidierakstu"
+
+#: qml/AddFeedSheet.qml:55
+#, kde-format
+msgid "Url:"
+msgstr "URL:"
+
+#: qml/ChapterDialog.qml:24
+#, kde-format
+msgctxt "@title of dialog box showing a list of chapters"
+msgid "Chapters"
+msgstr "Nodaļas"
+
+#: qml/ConnectionCheckAction.qml:21
+#, kde-format
+msgctxt "@info:status"
+msgid "Podcast updates are currently not allowed on metered connections"
+msgstr "Raidierakstu atjaunināšana limitētos savienojumos pašlaik nav atļauta"
+
+#: qml/ConnectionCheckAction.qml:56
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Option"
+msgstr "Izvēlieties opciju"
+
+#: qml/ConnectionCheckAction.qml:56
+#, kde-format
+msgctxt "@title:window"
+msgid "Network not reachable"
+msgstr "Tīkls nav sasniedzams"
+
+#: qml/ConnectionCheckAction.qml:67
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"It seems the network cannot be reached. If this is incorrect, this check can "
+"be disabled through: Settings > Network."
+msgstr ""
+"Šķiet, ka tīkls nav sasniedzams. Ja tas nav tiesa, šo pārbaudi var izslēgt "
+"sadaļā Iestatījumi > Tīkls."
+
+#: qml/ConnectionCheckAction.qml:85
+#, kde-format
+msgid "Don't Allow"
+msgstr "Neatļaut"
+
+#: qml/ConnectionCheckAction.qml:99
+#, kde-format
+msgid "Allow Once"
+msgstr "Atļaut vienreiz"
+
+#: qml/ConnectionCheckAction.qml:113
+#, kde-format
+msgid "Always Allow"
+msgstr "Vienmēr atļaut"
+
+#: qml/DatabaseErrorDialog.qml:27
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Critical Database Error"
+msgstr "Kritiska datubāzes kļūda"
+
+#: qml/DatabaseErrorDialog.qml:34
+#, kde-format
+msgctxt "@info inside a Critical Database Error dialog"
+msgid ""
+"The most likely reason is a database version mismatch caused by downgrading "
+"the app to an earlier version.\n"
+"Continuing will likely lead to (further) database corruption."
+msgstr ""
+"Visticamākais iemesls ir datubāzes versiju neatbilstība, ko izraisījusi "
+"lietotnes atgriešana uz vecāku versiju.\n"
+"Turpinot, visticamāk, datubāze tiks bojāta (vēl vairāk)."
+
+#: qml/DatabaseErrorDialog.qml:40
+#, kde-format
+msgctxt ""
+"@info Text in a database error dialog. Abort refers to the standard 'abort' "
+"button on the dialog which should be translated the same as the button."
+msgid "'Abort' will close the app."
+msgstr "„Pārtraukt“ aizvērs lietotni."
+
+#: qml/DatabaseErrorDialog.qml:47
+#, kde-format
+msgctxt ""
+"@info Text in a database error dialog. Restore refers to the 'restore' "
+"button on this dialog and should be translated the same as the button."
+msgid ""
+"'Restore' will try to roll back to a saved copy from before the previous "
+"database upgrade. This will erase any changes made since that backup was "
+"made."
+msgstr ""
+"„Atjaunot datubāzes dublējumu“ mēģinās atgriezties pie saglabātās kopijas, "
+"kas izveidota pirms iepriekšējās datubāzes jaunināšanas. Tiks dzēstas visas "
+"izmaiņas, kas veiktas kopš šī dublējuma izveides."
+
+#: qml/DatabaseErrorDialog.qml:53
+#, kde-format
+msgctxt "@action:button on database error dialog"
+msgid "Abort"
+msgstr "Pārtraukt"
+
+#: qml/DatabaseErrorDialog.qml:60
+#, kde-format
+msgctxt "@action:button on database error dialog"
+msgid "Restore DB backup"
+msgstr "Atjaunot datubāzes dublējumu"
+
+#: qml/DatabaseErrorDialog.qml:68
+#, kde-format
+msgctxt "@action:button on database error dialog"
+msgid "Continue anyway"
+msgstr "Tomēr turpināt"
+
+#: qml/DatabaseErrorDialog.qml:85
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Are you sure you want to continue?"
+msgstr "Vai tiešām vēlaties turpināt?"
+
+#: qml/DatabaseErrorDialog.qml:86
+#, kde-format
+msgctxt "@info"
+msgid "This will likely cause database corruption."
+msgstr "Visticamāk, tas sabojās datubāzi."
+
+#: qml/DatabaseErrorDialog.qml:102
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Select a database backup to restore"
+msgstr "Izvēlieties atjaunojamo datubāzes dublējumu"
+
+#: qml/DatabaseErrorDialog.qml:110
+#, kde-format
+msgctxt "@info in a dialog box regarding picking a database backup to restore"
+msgid "The backups are sorted from newest to oldest."
+msgstr "Dublējumi ir sakārtoti no jaunākā uz vecāko."
+
+#: qml/DatabaseErrorDialog.qml:151
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Restoring backup database succeeded"
+msgstr "Datubāzes dublējums veiksmīgi atjaunots"
+
+#: qml/DatabaseErrorDialog.qml:152
+#, kde-format
+msgctxt "@info"
+msgid "Kasts will now be closed. Please restart."
+msgstr "„Kasts“ tagad tiks aizvērta. Lūdzu, palaidiet to no jauna."
+
+#: qml/DatabaseErrorDialog.qml:168
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Restoring backup database failed"
+msgstr "Datubāzes dublējumu neizdevās atjaunot"
+
+#: qml/Desktop/DesktopPlayerControls.qml:131
+#, kde-format
+msgid "Seek backward"
+msgstr "Pārtīt atpakaļ"
+
+#: qml/Desktop/DesktopPlayerControls.qml:150
+#, kde-format
+msgid "Seek forward"
+msgstr "Pārtīt uz priekšu"
+
+#: qml/Desktop/DesktopPlayerControls.qml:159
+#, kde-format
+msgid "Skip forward"
+msgstr "Pārlēkt uz priekšu"
+
+#: qml/Desktop/DesktopPlayerControls.qml:179
+#, kde-format
+msgid "Playback rate:"
+msgstr "Atskaņošanas ātrums:"
+
+#: qml/Desktop/DesktopPlayerControls.qml:234
+#, kde-format
+msgctxt "@action:button"
+msgid "Show chapter list"
+msgstr "Rādīt nodaļu sarakstu"
+
+#: qml/Desktop/DesktopPlayerControls.qml:245
+#, kde-format
+msgctxt "@action:button"
+msgid "Show episode info"
+msgstr "Rādīt epizodes informāciju"
+
+#: qml/Desktop/DesktopPlayerControls.qml:256
+#, kde-format
+msgctxt "@action:button"
+msgid "Open sleep timer settings"
+msgstr "Atvērt miega taimera iestatījumus"
+
+#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Mobile/MobilePlayerControls.qml:352
+#, kde-format
+msgctxt "@action:button"
+msgid "Open volume settings"
+msgstr "Atvērt skaļuma iestatījumus"
+
+#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Mobile/MobilePlayerControls.qml:382
+#, kde-format
+msgctxt "@action:button"
+msgid "Toggle mute"
+msgstr "Pārslēgt apklusināšanu"
+
+#: qml/Desktop/DesktopPlayerControls.qml:318
+#, kde-format
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "Rādīt vairāk"
+
+#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Chapters"
+msgstr "Nodaļas"
+
+#: qml/Desktop/DesktopPlayerControls.qml:355
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Info"
+msgstr "Rādīt informāciju"
+
+#: qml/Desktop/DesktopPlayerControls.qml:365
+#, kde-format
+msgctxt "@action:button"
+msgid "Sleep Timer"
+msgstr "Miega taimeris"
+
+#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Mobile/MobilePlayerControls.qml:188
+#, kde-format
+msgid "No Episode Title"
+msgstr "Nav epizodes nosaukuma"
+
+#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Mobile/MobilePlayerControls.qml:198
+#, kde-format
+msgid "No episode loaded"
+msgstr "Nav ielādēta neviena epizode"
+
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:138
+#: qml/KastsGlobalDrawer.qml:87
+#, kde-format
+msgctxt "@title of page allowing to search for new podcasts online"
+msgid "Discover"
+msgstr "Atklāt"
+
+#: qml/DiscoverPage.qml:93
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Select Search Provider"
+msgstr "Izvēlēties meklēšanas nodrošinātāju"
+
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#, kde-format
+msgid "Subscribe"
+msgstr "Abonēt"
+
+#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#, kde-format
+msgid "Subscribed"
+msgstr "Abonēts"
+
+#: qml/EntryPage.qml:41
+#, kde-format
+msgctxt "@title"
+msgid "Episode Details"
+msgstr "Epizodes informācija"
+
+#: qml/EntryPage.qml:87
+#, kde-format
+msgctxt "@action:intoolbar Button to open an episode URL in browser"
+msgid "Open in Browser"
+msgstr "Atvērt pārlūkā"
+
+#: qml/EntryPage.qml:95
+#, kde-format
+msgctxt "@action:intoolbar Button to start episode download"
+msgid "Download"
+msgstr "Lejupielādēt"
+
+#: qml/EntryPage.qml:104
+#, kde-format
+msgctxt "@action:intoolbar Button to cancel ongoing download of episode"
+msgid "Cancel Download"
+msgstr "Atcelt lejupielādi"
+
+#: qml/EntryPage.qml:112
+#, kde-format
+msgctxt "@action:intoolbar Button to pause the playback of the episode"
+msgid "Pause"
+msgstr "Pauzēt"
+
+#: qml/EntryPage.qml:120
+#, kde-format
+msgctxt "@action:intoolbar Button to start playback of the episode"
+msgid "Play"
+msgstr "Atskaņot"
+
+#: qml/EntryPage.qml:129
+#, kde-format
+msgctxt ""
+"@action:intoolbar Action to start playback by streaming the episode rather "
+"than downloading it first"
+msgid "Stream"
+msgstr "Straumēt"
+
+#: qml/EntryPage.qml:147
+#, kde-format
+msgctxt "@action:intoolbar Button to add an episode to the play queue"
+msgid "Add to Queue"
+msgstr "Pievienot rindai"
+
+#: qml/EntryPage.qml:147
+#, kde-format
+msgctxt "@action:intoolbar Button to remove an episode from the play queue"
+msgid "Remove from Queue"
+msgstr "Noņemt no rindas"
+
+#: qml/EntryPage.qml:163
+#, kde-format
+msgctxt "@action:intoolbar Button to remove the downloaded episode audio file"
+msgid "Delete Download"
+msgstr "Dzēst lejupielādi"
+
+#: qml/EntryPage.qml:171
+#, kde-format
+msgctxt ""
+"@action:intoolbar Button to reset the play position of an episode to the "
+"start"
+msgid "Reset Play Position"
+msgstr "Atiestatīt atskaņošanas pozīciju"
+
+#: qml/EntryPage.qml:177
+#, kde-format
+msgctxt "@action:intoolbar Button to mark eposide as not played"
+msgid "Mark as Unplayed"
+msgstr "Atzīmēt kā neatskaņotu"
+
+#: qml/EntryPage.qml:177
+#, kde-format
+msgctxt "@action:intoolbar Button to mark episode as played"
+msgid "Mark as Played"
+msgstr "Atzīmēt kā atskaņotu"
+
+#: qml/EntryPage.qml:185
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove \"New\" Label"
+msgstr "Noņemt atzīmi „Jauns“"
+
+#: qml/EntryPage.qml:185
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Label as \"New\""
+msgstr "Atzīmēt kā „Jauns“"
+
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:346
+#, kde-format
+msgctxt ""
+"@action:intoolbar Button to remove the \"favorite\" property of a podcast "
+"episode"
+msgid "Remove from Favorites"
+msgstr "Noņemt no izlases"
+
+#: qml/EntryPage.qml:193 qml/GenericEntryListView.qml:336
+#, kde-format
+msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
+msgid "Add to Favorites"
+msgstr "Pievienot izlasei"
+
+#: qml/EntryPage.qml:202
+#, kde-format
+msgctxt "@action:intoolbar Button to open the podcast URL in browser"
+msgid "Open Podcast"
+msgstr "Atvērt raidierakstu"
+
+#: qml/EntryPage.qml:208
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Episode Download URL"
+msgstr "Kopēt epizodes lejupielādes URL"
+
+#: qml/EntryPage.qml:214
+#, kde-format
+msgctxt "@info:status"
+msgid "Link Copied"
+msgstr "Saite nokopēta"
+
+#: qml/EpisodeListPage.qml:21 qml/KastsGlobalDrawer.qml:107
+#: qml/Mobile/BottomToolbar.qml:43
+#, kde-format
+msgctxt "@title of page with list of podcast episodes"
+msgid "Episodes"
+msgstr "Epizodes"
+
+#: qml/EpisodeListPage.qml:45
+#, kde-format
+msgid "Refresh All Podcasts"
+msgstr "Atsvaidzināt visus raidierakstus"
+
+#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
+#: qml/FeedListPage.qml:181
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Search"
+msgstr "Meklēt"
+
+#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:97
+#, kde-format
+msgctxt "@label:textbox Placeholder text for episode search field"
+msgid "Search episodes…"
+msgstr "Meklēt epizodes…"
+
+#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
+#: qml/FeedListPage.qml:230 qml/QueuePage.qml:91
+#, kde-format
+msgctxt "@info:status"
+msgid "Selection Mode: Click on items to select or deselect them."
+msgstr ""
+"Atlases režīms: noklikšķiniet uz vienumiem, lai tos atlasītu vai noņemtu "
+"atlasi."
+
+#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
+#: qml/FeedListPage.qml:235 qml/QueuePage.qml:96
+#, kde-format
+msgctxt "@action:button to exit selection mode"
+msgid "Exit"
+msgstr "Iziet"
+
+#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
+#, kde-format
+msgid "No episodes available"
+msgstr "Nav pieejamu epizožu"
+
+#: qml/ErrorList.qml:30
+#, kde-format
+msgid "No errors logged"
+msgstr "Nav reģistrētu kļūdu"
+
+#: qml/ErrorListOverlay.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Error Log"
+msgstr "Kļūdu žurnāls"
+
+#: qml/ErrorListOverlay.qml:25
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear All Errors"
+msgstr "Notīrīt visas kļūdas"
+
+#: qml/ErrorNotification.qml:31
+#, kde-format
+msgid "Show Error Log"
+msgstr "Rādīt kļūdu žurnālu"
+
+#: qml/FeedDetailsPage.qml:32
+#, kde-format
+msgid "Podcast Details"
+msgstr "Raidieraksta informācija"
+
+#: qml/FeedDetailsPage.qml:150
+#, kde-format
+msgctxt "by <author(s)>"
+msgid "by %1"
+msgstr "autors: %1"
+
+#: qml/FeedDetailsPage.qml:181
+#, kde-format
+msgid "Refresh Podcast"
+msgstr "Atsvaidzināt raidierakstu"
+
+#: qml/FeedDetailsPage.qml:200
+#, kde-format
+msgid "Show Details"
+msgstr "Rādīt informāciju"
+
+#: qml/FeedDetailsPage.qml:263
+#, kde-format
+msgid "Podcast URL:"
+msgstr "Raidieraksta URL:"
+
+#: qml/FeedDetailsPage.qml:283
+#, kde-format
+msgid "Weblink:"
+msgstr "Tīmekļa saite:"
+
+#: qml/FeedDetailsPage.qml:302
+#, kde-format
+msgid "Subscribed since: %1"
+msgstr "Abonēts kopš: %1"
+
+#: qml/FeedDetailsPage.qml:312
+#, kde-format
+msgid "Last updated: %1"
+msgstr "Pēdējo reizi atjaunināts: %1"
+
+#: qml/FeedDetailsPage.qml:322
+#, kde-format
+msgid "1 Episode"
+msgid_plural "%1 Episodes"
+msgstr[0] "%1 epizode"
+msgstr[1] "%1 epizodes"
+msgstr[2] "%1 epizožu"
+
+#: qml/FeedDetailsPage.qml:322
+#, kde-format
+msgid "1 Unplayed"
+msgid_plural "%1 Unplayed"
+msgstr[0] "%1 neatskaņota"
+msgstr[1] "%1 neatskaņotas"
+msgstr[2] "%1 neatskaņotu"
+
+#: qml/FeedListGridView.qml:156
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Select All"
+msgstr "Atlasīt visu"
+
+#: qml/FeedListGridView.qml:166
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Deselect All"
+msgstr "Noņemt atlasi visam"
+
+#: qml/FeedListGridView.qml:176
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Noņemt raidierakstu"
+msgstr[1] "Noņemt raidierakstus"
+msgstr[2] "Noņemt raidierakstus"
+
+#: qml/FeedListGridView.qml:195
+#, kde-format
+msgctxt "@action:intoolbar Open view with more podcast details"
+msgid "Podcast Details"
+msgstr "Raidieraksta informācija"
+
+#: qml/FeedListGridView.qml:209 qml/GenericEntryListView.qml:401
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Enter Selection Mode"
+msgstr "Ieslēgt atlases režīmu"
+
+#: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
+#: qml/Mobile/BottomToolbar.qml:35
+#, kde-format
+msgctxt "@title of page with list of podcast subscriptions"
+msgid "Subscriptions"
+msgstr "Abonementi"
+
+#: qml/FeedListPage.qml:145 qml/QueuePage.qml:40
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Refresh All Podcasts"
+msgstr "Atsvaidzināt visus raidierakstus"
+
+#: qml/FeedListPage.qml:151
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Add Podcast…"
+msgstr "Pievienot raidierakstu…"
+
+#: qml/FeedListPage.qml:160
+#, kde-format
+msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
+msgid "Sort"
+msgstr "Kārtot"
+
+#: qml/FeedListPage.qml:162
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select how to sort subscriptions"
+msgstr "Izvēlieties, kā kārtot abonementus"
+
+#: qml/FeedListPage.qml:170
+#, kde-format
+msgctxt ""
+"@action:intoolbar Open menu with options to select what to count on podcast "
+"items (e.g. number of unplayed episodes)"
+msgid "Counter"
+msgstr "Skaitītājs"
+
+#: qml/FeedListPage.qml:172
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select which number to display in counter"
+msgstr "Izvēlieties, kuru skaitu rādīt skaitītājā"
+
+#: qml/FeedListPage.qml:186
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Import Podcasts…"
+msgstr "Importēt raidierakstus…"
+
+#: qml/FeedListPage.qml:192
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Export Podcasts…"
+msgstr "Eksportēt raidierakstus…"
+
+#: qml/FeedListPage.qml:221
+#, kde-format
+msgctxt "@label:textbox Placeholder text for search field"
+msgid "Search subscriptions…"
+msgstr "Meklēt abonementos…"
+
+#: qml/FeedListPage.qml:248
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Podcasts"
+msgstr "Importēt raidierakstus"
+
+#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#, kde-format
+msgctxt "@label:listbox File filter option in file dialog"
+msgid "OPML Files (*.opml)"
+msgstr "OPML datnes (*.opml)"
+
+#: qml/FeedListPage.qml:250
+#, kde-format
+msgctxt "@label:listbox File filter option in file dialog"
+msgid "XML Files (*.xml)"
+msgstr "XML datnes (*.xml)"
+
+#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#, kde-format
+msgctxt "@label:listbox File filter option in file dialog"
+msgid "All Files (*)"
+msgstr "Visas datnes (*)"
+
+#: qml/FeedListPage.qml:256
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Podcasts"
+msgstr "Eksportēt raidierakstus"
+
+#: qml/FeedListPage.qml:281
+#, kde-format
+msgctxt "@info Placeholder message for empty podcast list"
+msgid "No podcasts added yet"
+msgstr "Vēl nav pievienots neviens raidieraksts"
+
+#: qml/FeedListPage.qml:281
+#, kde-format
+msgctxt ""
+"@info Placeholder message for podcast list when no podcast matches the "
+"search criteria"
+msgid "No podcasts found"
+msgstr "Nav atrasts neviens raidieraksts"
+
+#: qml/FeedListPage.qml:282
+#, kde-format
+msgctxt "@info:tipoftheday"
+msgid "Get started by adding podcasts:"
+msgstr "Sāciet, pievienojot raidierakstus:"
+
+#: qml/FeedListPage.qml:299
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Online"
+msgstr "Meklēt tiešsaistē"
+
+#: qml/FeedListPage.qml:326
+#, kde-format
+msgctxt "@action:button"
+msgid "Synchronize"
+msgstr "Sinhronizēt"
+
+#: qml/FilterInlineMessage.qml:34
+#, kde-format
+msgctxt "@action:button Reset filters active on ListView"
+msgid "Reset"
+msgstr "Atiestatīt"
+
+#: qml/FilterInlineMessage.qml:43
+#, kde-format
+msgctxt "@info:status Name of the filter which is active on the ListView"
+msgid "Active filter: %1"
+msgstr "Aktīvais filtrs: %1"
+
+#: qml/GenericEntryDelegate.qml:324
+#, kde-format
+msgid "Played"
+msgstr "Atskaņots"
+
+#: qml/GenericEntryDelegate.qml:324
+#, kde-format
+msgid "Read"
+msgstr "Izlasīts"
+
+#: qml/GenericEntryDelegate.qml:330
+#, kde-format
+msgid "New"
+msgstr "Jauns"
+
+#: qml/GenericEntryDelegate.qml:368
+#, kde-format
+msgctxt ""
+"@info:tooltip Tooltip for an icon that can be displayed on an episode list "
+"item"
+msgid ""
+"This episode has been removed from the podcast RSS feed by the podcast "
+"author(s). Downloading and/or streaming this episode might be broken."
+msgstr ""
+"Raidieraksta autori šo epizodi ir izņēmuši no raidieraksta RSS plūsmas. Šīs "
+"epizodes lejupielāde un/vai straumēšana var nedarboties."
+
+#: qml/GenericEntryDelegate.qml:451 qml/GenericEntryListView.qml:288
+#, kde-format
+msgid "Remove from Queue"
+msgstr "Noņemt no rindas"
+
+#: qml/GenericEntryDelegate.qml:460 qml/GenericEntryListView.qml:356
+#, kde-format
+msgid "Download"
+msgstr "Lejupielādēt"
+
+#: qml/GenericEntryDelegate.qml:470
+#, kde-format
+msgid "Cancel Download"
+msgstr "Atcelt lejupielādi"
+
+#: qml/GenericEntryDelegate.qml:477
+#, kde-format
+msgid "Delete Download"
+msgstr "Dzēst lejupielādi"
+
+#: qml/GenericEntryDelegate.qml:484 qml/GenericEntryListView.qml:278
+#, kde-format
+msgid "Add to Queue"
+msgstr "Pievienot rindai"
+
+#: qml/GenericEntryDelegate.qml:501 qml/GenericEntryListView.qml:387
+#, kde-format
+msgctxt ""
+"@action:inmenu Action to start playback by streaming the episode rather than "
+"downloading it first"
+msgid "Stream"
+msgstr "Straumēt"
+
+#: qml/GenericEntryListView.qml:55
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Downloading"
+msgstr "Lejupielādē"
+
+#: qml/GenericEntryListView.qml:55
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Incomplete Downloads"
+msgstr "Nepabeigtas lejupielādes"
+
+#: qml/GenericEntryListView.qml:55
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Downloaded"
+msgstr "Lejupielādētās"
+
+#: qml/GenericEntryListView.qml:55
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Queued"
+msgstr "Rindā"
+
+#: qml/GenericEntryListView.qml:55
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Not Downloaded"
+msgstr "Nelejupielādētās"
+
+#: qml/GenericEntryListView.qml:55
+#, kde-format
+msgctxt "@title:group Status of downloaded episodes"
+msgid "Episodes without Media Files"
+msgstr "Epizodes bez multivides datnēm"
+
+#: qml/GenericEntryListView.qml:193
+#, kde-format
+msgctxt "@action:intoolbar Open menu with options to sort episodes"
+msgid "Sort"
+msgstr "Kārtot"
+
+#: qml/GenericEntryListView.qml:195
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select how to sort episodes"
+msgstr "Izvēlieties, kā kārtot epizodes"
+
+#: qml/GenericEntryListView.qml:249
+#, kde-format
+msgctxt ""
+"@action:intoolbar Button to open menu to filter episodes based on their "
+"status (played, new, etc.)"
+msgid "Filter"
+msgstr "Filtrs"
+
+#: qml/GenericEntryListView.qml:250
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Filter episodes by status"
+msgstr "Filtrēt epizodes pēc statusa"
+
+#: qml/GenericEntryListView.qml:259
+#, kde-format
+msgid "Select All"
+msgstr "Atlasīt visu"
+
+#: qml/GenericEntryListView.qml:269
+#, kde-format
+msgid "Deselect All"
+msgstr "Noņemt atlasi visam"
+
+#: qml/GenericEntryListView.qml:298
+#, kde-format
+msgid "Mark as Played"
+msgstr "Atzīmēt kā atskaņotu"
+
+#: qml/GenericEntryListView.qml:307
+#, kde-format
+msgid "Mark as Unplayed"
+msgstr "Atzīmēt kā neatskaņotu"
+
+#: qml/GenericEntryListView.qml:316
+#, kde-format
+msgid "Label as \"New\""
+msgstr "Atzīmēt kā „Jauns“"
+
+#: qml/GenericEntryListView.qml:326
+#, kde-format
+msgid "Remove \"New\" Label"
+msgstr "Noņemt atzīmi „Jauns“"
+
+#: qml/GenericEntryListView.qml:367
+#, kde-format
+msgctxt "context menu action"
+msgid "Delete Download"
+msgid_plural "Delete Downloads"
+msgstr[0] "Dzēst lejupielādi"
+msgstr[1] "Dzēst lejupielādes"
+msgstr[2] "Dzēst lejupielādes"
+
+#: qml/GenericEntryListView.qml:377
+#, kde-format
+msgctxt "context menu action"
+msgid "Cancel Download"
+msgid_plural "Cancel Downloads"
+msgstr[0] "Atcelt lejupielādi"
+msgstr[1] "Atcelt lejupielādes"
+msgstr[2] "Atcelt lejupielādes"
+
+#: qml/GlobalSearchField.qml:123
+#, kde-format
+msgctxt "@info Placeholder text in search box"
+msgid "No search results"
+msgstr "Nav meklēšanas rezultātu"
+
+#: qml/GlobalSearchField.qml:129 qml/SearchBar.qml:61
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Advanced Search Options"
+msgstr "Papildu meklēšanas opcijas"
+
+#: qml/GlobalSearchField.qml:163 qml/SearchBar.qml:122
+#, kde-format
+msgctxt "@title:menu"
+msgid "Search Preferences"
+msgstr "Meklēšanas iestatījumi"
+
+#: qml/GlobalSearchField.qml:167 qml/SearchBar.qml:126
+#, kde-format
+msgctxt "@title:group Group of fields in which can be searched"
+msgid "Search in:"
+msgstr "Meklēt:"
+
+#: qml/KastsGlobalDrawer.qml:77 qml/Mobile/BottomToolbar.qml:27
+#: qml/QueuePage.qml:21
+#, kde-format
+msgctxt ""
+"@title of page showing the list queued items; this is the noun 'the queue', "
+"not the verb"
+msgid "Queue"
+msgstr "Rinda"
+
+#: qml/KastsGlobalDrawer.qml:126 qml/Mobile/BottomToolbar.qml:51
+#, kde-format
+msgctxt "@title of dialog with app settings"
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: qml/Main.qml:199
+#, kde-format
+msgctxt "Number of Updated Podcasts"
+msgid "Updated %2 of %1 Podcast"
+msgid_plural "Updated %2 of %1 Podcasts"
+msgstr[0] "Atjaunināts %2 no %1 raidieraksta"
+msgstr[1] "Atjaunināti %2 no %1 raidierakstiem"
+msgstr[2] "Atjaunināti %2 no %1 raidierakstiem"
+
+#: qml/Main.qml:223
+#, kde-format
+msgctxt "Number of Moved Files"
+msgid "Moved %2 of %1 File"
+msgid_plural "Moved %2 of %1 Files"
+msgstr[0] "Pārvietota %2 no %1 datnes"
+msgstr[1] "Pārvietotas %2 no %1 datnēm"
+msgstr[2] "Pārvietotas %2 no %1 datnēm"
+
+#: qml/Main.qml:278
+#, kde-format
+msgctxt "@info:status"
+msgid "Podcast downloads are currently not allowed on metered connections"
+msgstr "Raidierakstu lejupielāde limitētos savienojumos pašlaik nav atļauta"
+
+#: qml/Mobile/MobilePlayerControls.qml:36
+#, kde-format
+msgid "No Episode Loaded"
+msgstr "Nav ielādēta neviena epizode"
+
+#: qml/Mobile/MobilePlayerControls.qml:158
+#, kde-format
+msgid "No Title"
+msgstr "Bez nosaukuma"
+
+#: qml/Mobile/MobilePlayerControls.qml:166
+#, kde-format
+msgid "No podcast title"
+msgstr "Nav raidieraksta nosaukuma"
+
+#: qml/Mobile/MobilePlayerControls.qml:229
+#, kde-format
+msgid "No chapters found"
+msgstr "Nav atrasta neviena nodaļa"
+
+#: qml/PlaybackRateCustomizerDialog.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Playback Rate Presets"
+msgstr "Atskaņošanas ātruma sagataves"
+
+#: qml/PlaybackRateCustomizerDialog.qml:59
+#, kde-format
+msgctxt "@info Label for controls to add new playback rate preset"
+msgid "New Preset:"
+msgstr "Jauna sagatave:"
+
+#: qml/PlaybackRateCustomizerDialog.qml:71
+#, kde-format
+msgctxt "@action:button Add new playback rate value to list"
+msgid "Add"
+msgstr "Pievienot"
+
+#: qml/PlaybackRateCustomizerDialog.qml:74
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add new playback rate value to list"
+msgstr "Pievienot sarakstam jaunu atskaņošanas ātruma vērtību"
+
+#: qml/PlaybackRateCustomizerDialog.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease playback rate"
+msgstr "Samazināt atskaņošanas ātrumu"
+
+#: qml/PlaybackRateCustomizerDialog.qml:128
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase playback rate"
+msgstr "Palielināt atskaņošanas ātrumu"
+
+#: qml/PlaybackRateCustomizerDialog.qml:133
+#, kde-format
+msgctxt "@title:group List of custom playback rates"
+msgid "Current Presets:"
+msgstr "Pašreizējās sagataves:"
+
+#: qml/PlaybackRateMenu.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Playback Rate"
+msgstr "Izvēlieties atskaņošanas ātrumu"
+
+#: qml/PlaybackRateMenu.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Customize"
+msgstr "Pielāgot"
+
+#: qml/QueuePage.qml:81
+#, kde-format
+msgctxt "@info:progress"
+msgid "1 Episode"
+msgid_plural "%1 Episodes"
+msgstr[0] "%1 epizode"
+msgstr[1] "%1 epizodes"
+msgstr[2] "%1 epizožu"
+
+#: qml/QueuePage.qml:81
+#, kde-format
+msgctxt "@info:progress"
+msgid "Time Left"
+msgstr "Atlikušais laiks"
+
+#: qml/QueuePage.qml:114
+#, kde-format
+msgctxt "@info"
+msgid "Queue is empty"
+msgstr "Rinda ir tukša"
+
+#: qml/Settings/AppearanceSettingsPage.qml:21
+#, kde-format
+msgctxt "@title Form header for settings"
+msgid "Appearance and theming"
+msgstr "Izskats un noformējums"
+
+#: qml/Settings/AppearanceSettingsPage.qml:30
+#, kde-format
+msgctxt ""
+"@label:listbox Label for selecting the type of GUI for the app (desktop, "
+"mobile or auto)"
+msgid "Optimize interface for mobile/desktop usage"
+msgstr "Optimizēt saskarni mobilajai/darbvirsmas lietošanai"
+
+#: qml/Settings/AppearanceSettingsPage.qml:31
+#, kde-format
+msgctxt "@label"
+msgid "This will require a restart of the app to take effect"
+msgstr "Lai tas stātos spēkā, lietotne jāpārstartē"
+
+#: qml/Settings/AppearanceSettingsPage.qml:38
+#, kde-format
+msgctxt "Label for the GUI mode selection"
+msgid "Auto"
+msgstr "Automātiski"
+
+#: qml/Settings/AppearanceSettingsPage.qml:42
+#, kde-format
+msgctxt "Label for the GUI mode selection"
+msgid "Desktop"
+msgstr "Darbvirsma"
+
+#: qml/Settings/AppearanceSettingsPage.qml:46
+#, kde-format
+msgctxt "Label for the GUI mode selection"
+msgid "Mobile"
+msgstr "Mobilā"
+
+#: qml/Settings/AppearanceSettingsPage.qml:62
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color theme"
+msgstr "Krāsu motīvs"
+
+#: qml/Settings/AppearanceSettingsPage.qml:72
+#, kde-format
+msgctxt "@title Form header for settings"
+msgid "Subscription information"
+msgstr "Abonementu informācija"
+
+#: qml/Settings/AppearanceSettingsPage.qml:81
+#, kde-format
+msgctxt "@option:check"
+msgid "Always show podcast titles in subscription view"
+msgstr "Abonementu skatā vienmēr rādīt raidierakstu nosaukumus"
+
+#: qml/Settings/AppearanceSettingsPage.qml:91
+#, kde-format
+msgctxt "@title Form header for settings"
+msgid "Episode information"
+msgstr "Epizožu informācija"
+
+#: qml/Settings/AppearanceSettingsPage.qml:100
+#, kde-format
+msgctxt "@option:check"
+msgid "Show episode image instead of podcast image in lists"
+msgstr "Sarakstos rādīt epizodes attēlu, nevis raidieraksta attēlu"
+
+#: qml/Settings/AppearanceSettingsPage.qml:110
+#, kde-format
+msgctxt "@option:check"
+msgid "Show podcast titles in episode lists"
+msgstr "Epizožu sarakstos rādīt raidierakstu nosaukumus"
+
+#: qml/Settings/AppearanceSettingsPage.qml:123
+#, kde-format
+msgctxt ""
+"@option:check Label for setting whether the total episode time is shown or a "
+"countdown of the remaining play time"
+msgid "Show time left instead of total episode time"
+msgstr "Rādīt atlikušo laiku, nevis kopējo epizodes laiku"
+
+#: qml/Settings/AppearanceSettingsPage.qml:134
+#, kde-format
+msgctxt "@option:check"
+msgid "Adjust time left based on current playback speed"
+msgstr "Pielāgot atlikušo laiku pašreizējam atskaņošanas ātrumam"
+
+#: qml/Settings/AppearanceSettingsPage.qml:143
+#, kde-format
+msgctxt "@title Title header for settings related to the tray icon"
+msgid "Tray icon"
+msgstr "Sistēmas ikonu joslas ikona"
+
+#: qml/Settings/AppearanceSettingsPage.qml:156
+#, kde-format
+msgctxt "@option:check"
+msgid "Show icon in system tray"
+msgstr "Rādīt ikonu sistēmas ikonu joslā"
+
+#: qml/Settings/AppearanceSettingsPage.qml:168
+#, kde-format
+msgctxt "@option:check"
+msgid "Minimize to tray instead of closing"
+msgstr "Aizverot minimizēt uz sistēmas ikonu joslu"
+
+#: qml/Settings/AppearanceSettingsPage.qml:180
+#, kde-format
+msgctxt "@option:check"
+msgid "Minimize to tray on startup"
+msgstr "Startējot minimizēt uz sistēmas ikonu joslu"
+
+#: qml/Settings/AppearanceSettingsPage.qml:192
+#, kde-format
+msgctxt "@label:listbox Label for selecting the color of the tray icon"
+msgid "Tray icon type"
+msgstr "Ikonas veids"
+
+#: qml/Settings/AppearanceSettingsPage.qml:199
+#, kde-format
+msgctxt "Label describing style of tray icon"
+msgid "Colorful"
+msgstr "Krāsaina"
+
+#: qml/Settings/AppearanceSettingsPage.qml:203
+#, kde-format
+msgctxt "Label describing style of tray icon"
+msgid "Light"
+msgstr "Gaiša"
+
+#: qml/Settings/AppearanceSettingsPage.qml:207
+#, kde-format
+msgctxt "Label describing style of tray icon"
+msgid "Dark"
+msgstr "Tumša"
+
+#: qml/Settings/AppearanceSettingsPage.qml:220
+#, kde-format
+msgctxt "@title Form header for settings related to text/fonts"
+msgid "Text"
+msgstr "Teksts"
+
+#: qml/Settings/AppearanceSettingsPage.qml:230
+#, kde-format
+msgctxt "@option:check"
+msgid "Use system default"
+msgstr "Izmantot sistēmas noklusējumu"
+
+#: qml/Settings/AppearanceSettingsPage.qml:245
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Font size"
+msgstr "Fonta izmērs"
+
+#: qml/Settings/DownloadSettingsPage.qml:22
+#, kde-format
+msgctxt "@title Form header for download related settings"
+msgid "Episode download preferences"
+msgstr "Epizožu lejupielādes iestatījumi"
+
+#: qml/Settings/DownloadSettingsPage.qml:31
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer streaming over downloading"
+msgstr "Dot priekšroku straumēšanai, nevis lejupielādei"
+
+#: qml/Settings/DownloadSettingsPage.qml:32
+#, kde-format
+msgctxt "@info Extra information related to checkbox"
+msgid "Episode lists will show streaming buttons instead of download buttons"
+msgstr "Epizožu sarakstos lejupielādes pogu vietā būs straumēšanas pogas"
+
+#: qml/Settings/DownloadSettingsPage.qml:43
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum number of parallel episode downloads"
+msgstr "Maksimālais vienlaicīgo epizožu lejupielāžu skaits"
+
+#: qml/Settings/DownloadSettingsPage.qml:58
+#, kde-format
+msgctxt "@title Form header for settings related to automated podcast updates"
+msgid "Automated feed actions"
+msgstr "Automātiskās plūsmu darbības"
+
+#: qml/Settings/DownloadSettingsPage.qml:68
+#, kde-format
+msgctxt "@option:check"
+msgid "Fetch podcast updates on startup"
+msgstr "Startējot saņemt raidierakstu atjauninājumus"
+
+#: qml/Settings/DownloadSettingsPage.qml:79
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Periodically retrieve podcast feeds"
+msgstr "Periodiski izgūt raidierakstu plūsmas"
+
+#: qml/Settings/DownloadSettingsPage.qml:84
+#, kde-format
+msgctxt "@item:inlistbox automatic podcast update interval"
+msgid "Never"
+msgstr "Nekad"
+
+#: qml/Settings/DownloadSettingsPage.qml:88
+#: qml/Settings/DownloadSettingsPage.qml:92
+#: qml/Settings/DownloadSettingsPage.qml:96
+#: qml/Settings/DownloadSettingsPage.qml:100
+#: qml/Settings/DownloadSettingsPage.qml:104
+#, kde-format
+msgctxt "@item:inlistbox automatic podcast update interval"
+msgid "Every hour"
+msgid_plural "Every %1 hours"
+msgstr[0] "Ik pēc %1 stundas"
+msgstr[1] "Ik pēc %1 stundām"
+msgstr[2] "Ik pēc %1 stundām"
+
+#: qml/Settings/DownloadSettingsPage.qml:108
+#: qml/Settings/DownloadSettingsPage.qml:112
+#, kde-format
+msgctxt "@item:inlistbox automatic podcast update interval"
+msgid "Every day"
+msgid_plural "Every %1 days"
+msgstr[0] "Ik pēc %1 dienas"
+msgstr[1] "Ik pēc %1 dienām"
+msgstr[2] "Ik pēc %1 dienām"
+
+#: qml/Settings/DownloadSettingsPage.qml:128
+#, kde-format
+msgctxt "@option:check"
+msgid "Force full subscription processing on each refresh"
+msgstr "Katrā atsvaidzināšanā piespiedu kārtā pilnībā apstrādāt abonementus"
+
+#: qml/Settings/DownloadSettingsPage.qml:129
+#, kde-format
+msgctxt "@info related to a force update subscriptions setting"
+msgid ""
+"When disabled (default), subscriptions are processed only if the "
+"subscription feed has changed since last update"
+msgstr ""
+"Ja izslēgts (noklusējums), abonementi tiek apstrādāti tikai tad, ja "
+"abonementa plūsma kopš pēdējās atjaunināšanas ir mainījusies"
+
+#: qml/Settings/DownloadSettingsPage.qml:138
+#, kde-format
+msgctxt "@title Form header for settings related to automated episode updates"
+msgid "Automated new episode actions"
+msgstr "Automātiskās darbības ar jaunām epizodēm"
+
+#: qml/Settings/DownloadSettingsPage.qml:148
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatically queue new episodes"
+msgstr "Automātiski pievienot jaunas epizodes rindai"
+
+#: qml/Settings/DownloadSettingsPage.qml:163
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatically download new episodes"
+msgstr "Automātiski lejupielādēt jaunas epizodes"
+
+#: qml/Settings/DownloadSettingsPage.qml:174
+#, kde-format
+msgctxt "@title Form header for settings related to automated episode removal"
+msgid "Automated episode removal"
+msgstr "Automātiska epizožu noņemšana"
+
+#: qml/Settings/DownloadSettingsPage.qml:183
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Played episode behavior"
+msgstr "Ko darīt ar atskaņotām epizodēm"
+
+#: qml/Settings/DownloadSettingsPage.qml:188
+#, kde-format
+msgctxt "@item:inlistbox What to do with played episodes"
+msgid "Do not delete"
+msgstr "Nedzēst"
+
+#: qml/Settings/DownloadSettingsPage.qml:192
+#, kde-format
+msgctxt "@item:inlistbox What to do with played episodes"
+msgid "Delete immediately"
+msgstr "Dzēst nekavējoties"
+
+#: qml/Settings/DownloadSettingsPage.qml:196
+#, kde-format
+msgctxt "@item:inlistbox What to do with played episodes"
+msgid "Delete at next startup"
+msgstr "Dzēst nākamajā startēšanā"
+
+#: qml/Settings/DownloadSettingsPage.qml:212
+#, kde-format
+msgctxt "@option:check Option in settings"
+msgid "Keep favorite episodes"
+msgstr "Paturēt izlases epizodes"
+
+#: qml/Settings/DownloadSettingsPage.qml:213
+#, kde-format
+msgctxt "@info Description related to the keepFavorites setting"
+msgid "Favorite episodes will not be deleted automatically"
+msgstr "Izlases epizodes netiks dzēstas automātiski"
+
+#: qml/Settings/DownloadSettingsPage.qml:226
+#, kde-format
+msgctxt "@option:check Option in settings"
+msgid "Delete episodes based on age"
+msgstr "Dzēst epizodes pēc vecuma"
+
+#: qml/Settings/DownloadSettingsPage.qml:237
+#, kde-format
+msgctxt "@label:spinbox related to the autoDeleteOnAge setting"
+msgid "Number of days before downloads are deleted"
+msgstr "Dienu skaits, pēc kura lejupielādes tiek dzēstas"
+
+#: qml/Settings/DownloadSettingsPage.qml:251
+#, kde-format
+msgctxt "@title Form header for settings triggered by adding new podcasts"
+msgid "When adding new podcasts"
+msgstr "Pievienojot jaunus raidierakstus"
+
+#: qml/Settings/DownloadSettingsPage.qml:260
+#, kde-format
+msgctxt "@option:radio"
+msgid "Mark all episodes as played"
+msgstr "Atzīmēt visas epizodes kā atskaņotas"
+
+#: qml/Settings/DownloadSettingsPage.qml:270
+#, kde-format
+msgctxt "@option:radio"
+msgid "Mark most recent episodes as unplayed"
+msgstr "Atzīmēt jaunākās epizodes kā neatskaņotas"
+
+#: qml/Settings/DownloadSettingsPage.qml:292
+#, kde-format
+msgctxt "@option:radio"
+msgid "Mark all episodes as unplayed"
+msgstr "Atzīmēt visas epizodes kā neatskaņotas"
+
+#: qml/Settings/ErrorListPage.qml:19 qml/Settings/SettingsView.qml:53
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Error Log"
+msgstr "Kļūdu žurnāls"
+
+#: qml/Settings/ErrorListPage.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear All"
+msgstr "Notīrīt visu"
+
+#: qml/Settings/NetworkSettingsPage.qml:28
+#, kde-format
+msgctxt "@title Form header for settings related to network connections"
+msgid "Network"
+msgstr "Tīkls"
+
+#: qml/Settings/NetworkSettingsPage.qml:36
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Network access delay (in seconds)"
+msgstr "Tīkla piekļuves aizture (sekundēs)"
+
+#: qml/Settings/NetworkSettingsPage.qml:37
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Time to wait after app startup before trying to access the network.\n"
+"This can help in containerized environments."
+msgstr ""
+"Cik ilgi pēc lietotnes startēšanas gaidīt, pirms mēģināt piekļūt tīklam.\n"
+"Tas var palīdzēt konteinerizētās vidēs."
+
+#: qml/Settings/NetworkSettingsPage.qml:54
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable network connection checks"
+msgstr "Ieslēgt tīkla savienojuma pārbaudes"
+
+#: qml/Settings/NetworkSettingsPage.qml:64
+#, kde-format
+msgctxt "@title Form header for settings related to metered connections"
+msgid "On metered connections"
+msgstr "Limitētos savienojumos"
+
+#: qml/Settings/NetworkSettingsPage.qml:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow podcast updates"
+msgstr "Atļaut raidierakstu atjaunināšanu"
+
+#: qml/Settings/NetworkSettingsPage.qml:85
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow episode downloads"
+msgstr "Atļaut epizožu lejupielādi"
+
+#: qml/Settings/NetworkSettingsPage.qml:96
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow image downloads"
+msgstr "Atļaut attēlu lejupielādi"
+
+#: qml/Settings/NetworkSettingsPage.qml:107
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow streaming"
+msgstr "Atļaut straumēšanu"
+
+#: qml/Settings/NetworkSettingsPage.qml:116
+#, kde-format
+msgctxt "@title Form header for settings related to network proxies"
+msgid "Network Proxy"
+msgstr "Tīkla starpniekserveris"
+
+#: qml/Settings/NetworkSettingsPage.qml:121
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "System Default"
+msgstr "Sistēmas noklusējums"
+
+#: qml/Settings/NetworkSettingsPage.qml:130
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "No Proxy"
+msgstr "Nav starpniekservera"
+
+#: qml/Settings/NetworkSettingsPage.qml:139
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "HTTP"
+msgstr "HTTP"
+
+#: qml/Settings/NetworkSettingsPage.qml:148
+#, kde-format
+msgctxt "@option:radio Network proxy selection"
+msgid "Socks5"
+msgstr "Socks5"
+
+#: qml/Settings/NetworkSettingsPage.qml:163
+#, kde-format
+msgctxt "@label:textbox Hostname for proxy config"
+msgid "Host"
+msgstr "Resursdators"
+
+#: qml/Settings/NetworkSettingsPage.qml:174
+#, kde-format
+msgctxt "@label:spinbox Port for proxy config"
+msgid "Port"
+msgstr "Ports"
+
+#: qml/Settings/NetworkSettingsPage.qml:189
+#, kde-format
+msgctxt "@label:textbox Username for proxy config"
+msgid "User"
+msgstr "Lietotājs"
+
+#: qml/Settings/NetworkSettingsPage.qml:200
+#, kde-format
+msgctxt "@label:textbox Password for proxy config"
+msgid "Password"
+msgstr "Parole"
+
+#: qml/Settings/NetworkSettingsPage.qml:214
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Lietot"
+
+#: qml/Settings/NetworkSettingsPage.qml:234
+#, kde-format
+msgctxt "@info:status Warning message related to app proxy settings"
+msgid ""
+"Your system level or app level proxy settings might be ignored by the audio "
+"backend when streaming audio. The settings should still be honored by all "
+"other network related actions, including downloading episodes."
+msgstr ""
+"Straumējot audio, audio aizmugursistēma var neņemt vērā sistēmas vai "
+"lietotnes līmeņa starpniekservera iestatījumus. Visām pārējām ar tīklu "
+"saistītajām darbībām, arī epizožu lejupielādei, iestatījumi joprojām tiek "
+"ievēroti."
+
+#: qml/Settings/PlaybackSettingsPage.qml:22
+#, kde-format
+msgctxt "@title Form header for settings related to playback"
+msgid "Playback settings"
+msgstr "Atskaņošanas iestatījumi"
+
+#: qml/Settings/PlaybackSettingsPage.qml:31
+#, kde-format
+msgctxt "@label:listbox Label for setting to select audio playback backend"
+msgid "Select audio backend"
+msgstr "Izvēlieties audio aizmugursistēmu"
+
+#: qml/Settings/PlaybackSettingsPage.qml:63
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Skip forward interval (in seconds)"
+msgstr "Pārlēciena uz priekšu intervāls (sekundēs)"
+
+#: qml/Settings/PlaybackSettingsPage.qml:76
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Skip backward interval (in seconds)"
+msgstr "Pārlēciena atpakaļ intervāls (sekundēs)"
+
+#: qml/Settings/PlaybackSettingsPage.qml:90
+#, kde-format
+msgctxt "@title Form header for settings related to the queue"
+msgid "Queue settings"
+msgstr "Rindas iestatījumi"
+
+#: qml/Settings/PlaybackSettingsPage.qml:100
+#, kde-format
+msgctxt "@option:check"
+msgid "Continue playing next episode after current one finishes"
+msgstr "Pēc pašreizējās epizodes beigām turpināt ar nākamo"
+
+#: qml/Settings/PlaybackSettingsPage.qml:115
+#, kde-format
+msgctxt "@option:check"
+msgid "Reset play position after an episode is played"
+msgstr "Pēc epizodes atskaņošanas atiestatīt atskaņošanas pozīciju"
+
+#: qml/Settings/PlaybackSettingsPage.qml:126
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Mark episodes as played when the given time is remaining (in seconds)"
+msgstr ""
+"Atzīmēt epizodes kā atskaņotas, kad atlicis norādītais laiks (sekundēs)"
+
+#: qml/Settings/SettingsView.qml:17
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Appearance"
+msgstr "Izskats"
+
+#: qml/Settings/SettingsView.qml:23
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Playback"
+msgstr "Atskaņošana"
+
+#: qml/Settings/SettingsView.qml:29
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Downloads"
+msgstr "Lejupielādes"
+
+#: qml/Settings/SettingsView.qml:35
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Network"
+msgstr "Tīkls"
+
+#: qml/Settings/SettingsView.qml:41
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Storage"
+msgstr "Krātuve"
+
+#: qml/Settings/SettingsView.qml:47
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "Synchronization"
+msgstr "Sinhronizācija"
+
+#: qml/Settings/SettingsView.qml:59
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "About Kasts"
+msgstr "Par Kasts"
+
+#: qml/Settings/SettingsView.qml:62 qml/Settings/SettingsView.qml:69
+#, kde-format
+msgctxt "@title:group"
+msgid "About"
+msgstr "Par"
+
+#: qml/Settings/SettingsView.qml:66
+#, kde-format
+msgctxt "@title:menu Category in settings"
+msgid "About KDE"
+msgstr "Par KDE"
+
+#: qml/Settings/StorageSettingsPage.qml:23
+#, kde-format
+msgctxt "@title Form header for settings related to storage paths"
+msgid "Storage path"
+msgstr "Krātuves ceļš"
+
+#: qml/Settings/StorageSettingsPage.qml:34
+#, kde-format
+msgctxt "@option:check"
+msgid "Use default path"
+msgstr "Izmantot noklusējuma ceļu"
+
+#: qml/Settings/StorageSettingsPage.qml:50
+#, kde-format
+msgctxt "@label showing path used for local storage"
+msgid "Storage path"
+msgstr "Krātuves ceļš"
+
+#: qml/Settings/StorageSettingsPage.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Select folder…"
+msgstr "Izvēlēties mapi…"
+
+#: qml/Settings/StorageSettingsPage.qml:63
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Select Storage Path"
+msgstr "Izvēlieties krātuves ceļu"
+
+#: qml/Settings/StorageSettingsPage.qml:70
+#, kde-format
+msgctxt ""
+"@title Form header for section showing information about local storage"
+msgid "Information"
+msgstr "Informācija"
+
+#: qml/Settings/StorageSettingsPage.qml:77
+#, kde-format
+msgctxt "@label showing the storage space used by local podcast downloads"
+msgid "Podcast downloads"
+msgstr "Raidierakstu lejupielādes"
+
+#: qml/Settings/StorageSettingsPage.qml:78
+#: qml/Settings/StorageSettingsPage.qml:85
+#, kde-format
+msgctxt "@label Using <amount of bytes> of disk space"
+msgid "Using %1 of disk space"
+msgstr "Aizņemti %1 diska vietas"
+
+#: qml/Settings/StorageSettingsPage.qml:84
+#, kde-format
+msgctxt "@label showing the storage space used by the image cache"
+msgid "Image cache"
+msgstr "Attēlu kešatmiņa"
+
+#: qml/Settings/StorageSettingsPage.qml:89
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear Cache"
+msgstr "Notīrīt kešatmiņu"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:37
+#, kde-format
+msgctxt "@label"
+msgid "Account"
+msgstr "Konts"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:38
+#, kde-format
+msgctxt ""
+"@info:status Shows which sync account and sync server the user is logged into"
+msgid "Logged into account “%1” on server “%2”"
+msgstr "Pieteicies kontā „%1“ serverī „%2“"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:38
+#, kde-format
+msgctxt "@info:status"
+msgid "Syncing disabled"
+msgstr "Sinhronizācija izslēgta"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Logout"
+msgstr "Izrakstīties"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Login"
+msgstr "Pieteikties"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:52
+#, kde-format
+msgctxt "@label"
+msgid "Sync manually"
+msgstr "Sinhronizēt pašrocīgi"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Sync Now"
+msgstr "Sinhronizēt tagad"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:67
+#, kde-format
+msgctxt "@info:status"
+msgid "Last full sync with server"
+msgstr "Pēdējā pilnā sinhronizācija ar serveri"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:75
+#, kde-format
+msgctxt "@info:status"
+msgid "Last quick upload to sync server"
+msgstr "Pēdējā ātrā augšupielāde uz sinhronizācijas serveri"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:81
+#, kde-format
+msgctxt "@title Form header for settings related to automatic syncing"
+msgid "Automatic syncing"
+msgstr "Automātiska sinhronizācija"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:91
+#, kde-format
+msgctxt "@option:check"
+msgid "Do full sync on startup"
+msgstr "Startējot veikt pilnu sinhronizāciju"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:101
+#, kde-format
+msgctxt "@option:check"
+msgid "Do full sync when fetching podcasts"
+msgstr "Saņemot raidierakstus, veikt pilnu sinhronizāciju"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:111
+#, kde-format
+msgctxt "@option:check"
+msgid "Upload episode play positions on play/pause toggle"
+msgstr ""
+"Pārslēdzot atskaņošanu/pauzi, augšupielādēt epizožu atskaņošanas pozīcijas"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:120
+#, kde-format
+msgctxt "@title Form header for advanced settings related to syncing"
+msgid "Advanced options"
+msgstr "Papildu opcijas"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:129
+#, kde-format
+msgctxt "@label"
+msgid "Fetch all episode states from server"
+msgstr "Saņemt no servera visu epizožu stāvokļus"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:132
+#, kde-format
+msgctxt "@action:button"
+msgid "Fetch"
+msgstr "Saņemt"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:144
+#, kde-format
+msgctxt "@label"
+msgid "Push all local episode states to server"
+msgstr "Nosūtīt uz serveri visu lokālo epizožu stāvokļus"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:148
+#, kde-format
+msgctxt "@action:button"
+msgid "Push"
+msgstr "Nosūtīt"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:186
+#, kde-format
+msgctxt "@label"
+msgid "Push all local episode states to server?"
+msgstr "Nosūtīt uz serveri visu lokālo epizožu stāvokļus?"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:210
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Please note that pushing the playback state of all local episodes to the "
+"server might take a very long time and/or might overload the server. Also "
+"note that this action will overwrite all existing episode states on the "
+"server.\n"
+"\n"
+"Continue?"
+msgstr ""
+"Ņemiet vērā, ka visu lokālo epizožu atskaņošanas stāvokļa nosūtīšana uz "
+"serveri var aizņemt ļoti ilgu laiku un/vai pārslogot serveri. Tāpat ņemiet "
+"vērā, ka šī darbība pārrakstīs visus esošos epizožu stāvokļus serverī.\n"
+"\n"
+"Turpināt?"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:234
+#, kde-format
+msgctxt "@label"
+msgid "Select Sync Provider"
+msgstr "Izvēlieties sinhronizācijas nodrošinātāju"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:242
+#, kde-format
+msgctxt "@label"
+msgid "gpodder.net"
+msgstr "gpodder.net"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:243
+#, kde-format
+msgctxt "@label"
+msgid "Synchronize with official gpodder.net server"
+msgstr "Sinhronizēt ar oficiālo gpodder.net serveri"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:248
+#, kde-format
+msgctxt "@label"
+msgid "GPodder Nextcloud"
+msgstr "GPodder Nextcloud"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:249
+#, kde-format
+msgctxt "@label"
+msgid "Synchronize with GPodder Nextcloud app"
+msgstr "Sinhronizēt ar GPodder Nextcloud lietotni"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:296
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Sync Login Credentials"
+msgstr "Sinhronizācijas pieteikšanās dati"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:329
+#, kde-format
+msgctxt "@label"
+msgid "Sync with GPodder Nextcloud app"
+msgstr "Sinhronizēt ar GPodder Nextcloud lietotni"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:329
+#, kde-format
+msgctxt "@label"
+msgid "Sync with gpodder.net service"
+msgstr "Sinhronizēt ar gpodder.net pakalpojumu"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:339
+#, kde-format
+msgctxt "@label argument is a weblink"
+msgid ""
+"Sync with a Nextcloud server that has the GPodder Sync app installed: %1.<br/"
+">It is advised to manually create an app password for Kasts through the web "
+"interface and use those credentials."
+msgstr ""
+"Sinhronizēt ar Nextcloud serveri, kurā instalēta lietotne GPodder Sync: %1."
+"<br/>Ieteicams tīmekļa saskarnē pašrocīgi izveidot Kasts lietotnes paroli un "
+"izmantot tos pieteikšanās datus."
+
+#: qml/Settings/SynchronizationSettingsPage.qml:339
+#, kde-format
+msgctxt "@label argument is a weblink"
+msgid "If you don't already have an account, you should first create one at %1"
+msgstr "Ja Jums vēl nav konta, vispirms izveidojiet to vietnē %1"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:351
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Username:"
+msgstr "Lietotājvārds:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:362
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Password:"
+msgstr "Parole:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:377
+#, kde-format
+msgctxt "@option:check"
+msgid "Use custom server"
+msgstr "Izmantot pielāgotu serveri"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:382
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Hostname:"
+msgstr "Resursdatora nosaukums:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:417
+#, kde-format
+msgctxt "@title"
+msgid "Device Sync Settings"
+msgstr "Ierīces sinhronizācijas iestatījumi"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:427
+#, kde-format
+msgctxt "@action:button"
+msgid "Create a new device"
+msgstr "Izveidot jaunu ierīci"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:433
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Device Name:"
+msgstr "Ierīces nosaukums:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:443
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Device Description:"
+msgstr "Ierīces apraksts:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:452
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Device Type:"
+msgstr "Ierīces veids:"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:461
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "other"
+msgstr "cita"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:465
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "desktop"
+msgstr "darbvirsma"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:469
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "laptop"
+msgstr "klēpjdators"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:473
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "server"
+msgstr "serveris"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:477
+#, kde-format
+msgctxt "@item:inlistbox type of device"
+msgid "mobile"
+msgstr "mobilā ierīce"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:485
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Device"
+msgstr "Izveidot ierīci"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:502
+#, kde-format
+msgctxt "@label"
+msgid "or select an existing device"
+msgstr "vai izvēlieties esošu ierīci"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:549
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Device Sync Settings"
+msgstr "Ierīces sinhronizācijas iestatījumi"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:575
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Should all podcast subscriptions on this gpodder.net account be synced "
+"across all devices?\n"
+"If you don't know what this means, you should probably select “Ok”."
+msgstr ""
+"Vai visus šī gpodder.net konta raidierakstu abonementus sinhronizēt visās "
+"ierīcēs?\n"
+"Ja nezināt, ko tas nozīmē, droši vien izvēlieties „Labi“."
+
+#: qml/Settings/SynchronizationSettingsPage.qml:597
+#, kde-format
+msgctxt "@title of dialog box"
+msgid "Sync Now?"
+msgstr "Sinhronizēt tagad?"
+
+#: qml/Settings/SynchronizationSettingsPage.qml:621
+#, kde-format
+msgctxt "@label"
+msgid "Perform the first sync now?"
+msgstr "Veikt pirmo sinhronizāciju tagad?"
+
+#: qml/SleepTimerDialog.qml:20
+#, kde-format
+msgid "Sleep Timer"
+msgstr "Miega taimeris"
+
+#: qml/SleepTimerDialog.qml:30
+#, kde-format
+msgid "Start"
+msgstr "Sākt"
+
+#: qml/SleepTimerDialog.qml:57
+#, kde-format
+msgid "Status: Active"
+msgstr "Statuss: aktīvs"
+
+#: qml/SleepTimerDialog.qml:57
+#, kde-format
+msgid "Status: Inactive"
+msgstr "Statuss: neaktīvs"
+
+#: qml/SleepTimerDialog.qml:63
+#, kde-format
+msgid "Remaining time: %1"
+msgstr "Atlikušais laiks: %1"
+
+#: qml/SleepTimerDialog.qml:82
+#, kde-format
+msgid "Seconds"
+msgstr "Sekundes"
+
+#: qml/SleepTimerDialog.qml:88
+#, kde-format
+msgid "Minutes"
+msgstr "Minūtes"
+
+#: qml/SleepTimerDialog.qml:94
+#, kde-format
+msgid "Hours"
+msgstr "Stundas"
+
+#: qml/SyncPasswordOverlay.qml:24
+#, kde-format
+msgid "Sync Password Required"
+msgstr "Nepieciešama sinhronizācijas parole"
+
+#: qml/SyncPasswordOverlay.qml:47
+#, kde-format
+msgid ""
+"The password for user “%1” on Nextcloud server “%2” could not be retrieved."
+msgstr "Neizdevās iegūt lietotāja „%1“ paroli Nextcloud serverī „%2“."
+
+#: qml/SyncPasswordOverlay.qml:47
+#, kde-format
+msgid "The password for user “%1” on “gpodder.net” could not be retrieved."
+msgstr "Neizdevās iegūt lietotāja „%1“ paroli vietnē „gpodder.net“."
+
+#: qml/SyncPasswordOverlay.qml:54
+#, kde-format
+msgid "Password:"
+msgstr "Parole:"
+
+#: qml/UpdateNotification.qml:91 qml/UpdateNotification.qml:92
+#, kde-format
+msgid "Abort"
+msgstr "Pārtraukt"
+
+#: qml/VolumeSlider.qml:46
+#, kde-format
+msgctxt "Volume as a percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+#: sync/sync.cpp:185
+#, kde-format
+msgid "Never"
+msgstr "Nekad"
+
+#: sync/sync.cpp:208
+#, kde-format
+msgctxt ""
+"Suggested description for this device on gpodder sync service; argument is "
+"the hostname"
+msgid "Kasts on %1"
+msgstr "Kasts uz %1"
+
+#: sync/sync.cpp:299
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not log into GPodder-nextcloud server; error: %1"
+msgstr "Neizdevās pieteikties GPodder-nextcloud serverī; kļūda: %1"
+
+#: sync/sync.cpp:334
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not log into GPodder server; error: %1"
+msgstr "Neizdevās pieteikties GPodder serverī; kļūda: %1"
+
+#: sync/sync.cpp:475
+#, kde-format
+msgctxt "@info:status %1 is the file name"
+msgid "I/O denied: Cannot save password to file %1"
+msgstr "I/O liegta: neizdevās saglabāt paroli datnē %1"
+
+#: sync/sync.cpp:552
+#, kde-format
+msgctxt "@info:status %1 is the file name"
+msgid "I/O denied: Cannot access password file %1"
+msgstr "I/O liegta: neizdevās piekļūt paroles datnei %1"
+
+#: sync/sync.cpp:629
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not create GPodder device; error: %1"
+msgstr "Neizdevās izveidot GPodder ierīci; kļūda: %1"
+
+#: sync/sync.cpp:651
+#, kde-format
+msgctxt "@info:status %1 is the error message"
+msgid "Could not retrieve synced device status; error: %1"
+msgstr "Neizdevās iegūt sinhronizēto ierīču statusu; kļūda: %1"
+
+#: sync/sync.cpp:698
+#, kde-format
+msgctxt "@info:status %1 is the device name, %2 is the error message"
+msgid "Could not retrieve subscriptions for device %1; error: %2"
+msgstr "Neizdevās iegūt ierīces %1 abonementus; kļūda: %2"
+
+#: sync/sync.cpp:716
+#, kde-format
+msgctxt "@info:status %1 is the device name, %2 is the error message"
+msgid "Could not upload subscriptions for device %1; error: %2"
+msgstr "Neizdevās augšupielādēt ierīces %1 abonementus; kļūda: %2"
+
+#: sync/sync.cpp:771
+#, kde-format
+msgctxt ""
+"@info:status Error message notification. First argument is an already "
+"translated error description; the second argument is the raw error string "
+"from the underlying task."
+msgid "%1; error: %2"
+msgstr "%1; kļūda: %2"
+
+#: sync/syncjob.cpp:65
+#, kde-format
+msgid "Could not retrieve subscription updates from server"
+msgstr "Neizdevās no servera iegūt abonementu atjauninājumus"
+
+#: sync/syncjob.cpp:68
+#, kde-format
+msgid "Could not upload subscription changes to server"
+msgstr "Neizdevās augšupielādēt abonementu izmaiņas uz serveri"
+
+#: sync/syncjob.cpp:71
+#, kde-format
+msgid "Could not retrieve episode updates from server"
+msgstr "Neizdevās no servera iegūt epizožu atjauninājumus"
+
+#: sync/syncjob.cpp:74
+#, kde-format
+msgid "Could not upload episode updates to server"
+msgstr "Neizdevās augšupielādēt epizožu atjauninājumus uz serveri"
+
+#: sync/syncjob.cpp:77
+#, kde-format
+msgid "Internal data error"
+msgstr "Iekšēja datu kļūda"
+
+#: sync/syncjob.cpp:872
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Start sync"
+msgstr "(%1. solis no %2) Sāk sinhronizāciju"
+
+#: sync/syncjob.cpp:875
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Requesting remote subscription updates"
+msgstr "(%1. solis no %2) Pieprasa attālos abonementu atjauninājumus"
+
+#: sync/syncjob.cpp:878
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Uploading local subscription updates"
+msgstr "(%1. solis no %2) Augšupielādē lokālos abonementu atjauninājumus"
+
+#: sync/syncjob.cpp:882
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %3 of %4) Updated %2 of %1 podcast"
+msgid_plural "(Step %3 of %4) Updated %2 of %1 podcasts"
+msgstr[0] "(%3. solis no %4) Atjaunināts %2 no %1 raidieraksta"
+msgstr[1] "(%3. solis no %4) Atjaunināti %2 no %1 raidierakstiem"
+msgstr[2] "(%3. solis no %4) Atjaunināti %2 no %1 raidierakstiem"
+
+#: sync/syncjob.cpp:890
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Requesting remote episode updates"
+msgstr "(%1. solis no %2) Pieprasa attālos epizožu atjauninājumus"
+
+#: sync/syncjob.cpp:893
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Applying remote episode changes"
+msgstr "(%1. solis no %2) Lieto attālās epizožu izmaiņas"
+
+#: sync/syncjob.cpp:896
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Uploading local episode updates"
+msgstr "(%1. solis no %2) Augšupielādē lokālos epizožu atjauninājumus"
+
+#: sync/syncjob.cpp:899
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "(Step %1 of %2) Finished sync"
+msgstr "(%1. solis no %2) Sinhronizācija pabeigta"
+
+#: sync/syncjob.cpp:902
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "Sync aborted"
+msgstr "Sinhronizācija pārtraukta"
+
+#: sync/syncjob.cpp:906
+#, kde-format
+msgctxt "Subscription/Episode sync progress step"
+msgid "Sync finished with error"
+msgstr "Sinhronizācija beidzās ar kļūdu"
+
+#: utils/enclosuredownloadjob.cpp:64
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "Download of episode %1 not allowed on metered connection"
+msgstr "Epizodes %1 lejupielāde limitētā savienojumā nav atļauta"
+
+#: utils/enclosuredownloadjob.cpp:68
+#, kde-format
+msgctxt "@info:status %1 is the episode title"
+msgid "No network connection while attempting to download episode %1"
+msgstr "Mēģinot lejupielādēt epizodi %1, nav tīkla savienojuma"
+
+#: utils/enclosuredownloadjob.cpp:93
+#, kde-format
+msgctxt "%1 is the title of the episode being downloaded"
+msgid "Downloading %1"
+msgstr "Lejupielādē %1"
+
+#: utils/entryutils.cpp:247
+#, kde-format
+msgctxt ""
+"%1 and %2 are episode or podcast author names, used when there are exactly "
+"two authors"
+msgid "%1 and %2"
+msgstr "%1 un %2"
+
+#: utils/entryutils.cpp:254
+#, kde-format
+msgctxt ""
+"%1 is a comma-separated list of episode or podcast author names, %2 is the "
+"last author name"
+msgid "%1, and %2"
+msgstr "%1 un %2"
+
+#: utils/storagemanager.cpp:99
+#, kde-format
+msgctxt ""
+"@info:status %1 is the old storage path, %2 is the new storage path, %3 is "
+"the error message"
+msgid "Error moving storage path from %1 to %2; error: %3"
+msgstr "Kļūda, pārvietojot krātuves ceļu no %1 uz %2; kļūda: %3"
+
+#: utils/storagemovejob.cpp:58
+#, kde-format
+msgid "Destination path not writable"
+msgstr "Galamērķa ceļā nevar rakstīt"
+
+#: utils/storagemovejob.cpp:75 utils/storagemovejob.cpp:96
+#, kde-format
+msgid "Operation aborted by user"
+msgstr "Lietotājs ir atcēlis darbību"
+
+#: utils/storagemovejob.cpp:112
+#, kde-format
+msgid "An error occurred while copying data"
+msgstr "Kopējot datus, radās kļūda"
+
+#: utils/systrayicon.cpp:27
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Kasts\n"
+"Middle-click to play/pause"
+msgstr ""
+"Kasts\n"
+"Vidējais klikšķis — atskaņot/pauzēt"
+
+#: utils/systrayicon.cpp:53
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Seek Backward"
+msgstr "Pārtīt atpakaļ"
+
+#: utils/systrayicon.cpp:65
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Play"
+msgstr "Atskaņot"
+
+#: utils/systrayicon.cpp:73
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pause"
+msgstr "Pauzēt"
+
+#: utils/systrayicon.cpp:92
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Seek Forward"
+msgstr "Pārtīt uz priekšu"
+
+#: utils/systrayicon.cpp:104
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Skip Forward"
+msgstr "Pārlēkt uz priekšu"
+
+#: utils/systrayicon.cpp:119
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Quit"
+msgstr "Iziet"
+
+#: utils/updatefeedjob.cpp:182
+#, kde-format
+msgctxt "@info:status %1 is the podcast url, %2 is the error message"
+msgid "Error retrieving podcast: %1; error: %2"
+msgstr "Kļūda, iegūstot raidierakstu: %1; kļūda: %2"
+
+#~ msgid "Remove Podcast"
+#~ msgstr "Noņemt raidierakstu"
