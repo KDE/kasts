@@ -221,7 +221,7 @@ void SyncJob::syncSubscriptions()
             // down or is not reachable.
             if (m_forceFetchAll) {
                 QSqlQuery query;
-                query.prepare(QStringLiteral("SELECT url FROM Feeds;"));
+                query.prepare(QStringLiteral("SELECT url FROM Feeds WHERE archived=0;"));
                 Database::instance().execute(query);
                 while (query.next()) {
                     QString url = query.value(0).toString();
@@ -281,7 +281,7 @@ void SyncJob::syncSubscriptions()
             // be updated
             if (!subscriptionTimestampExists || m_forceFetchAll) {
                 QSqlQuery query;
-                query.prepare(QStringLiteral("SELECT url FROM Feeds;"));
+                query.prepare(QStringLiteral("SELECT url FROM Feeds WHERE archived=0;"));
                 Database::instance().execute(query);
                 while (query.next()) {
                     QString url = query.value(0).toString();
