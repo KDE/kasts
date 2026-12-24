@@ -88,7 +88,7 @@
                     <value>2</value>
                 </choice>
             </choices>
-            <default>None</default>
+            <default>All</default>
         </entry>
         <entry name="markUnreadOnNewFeedCustomAmount" type="Int">
             <label>Custom number of episodes to mark as unread/unplayed when adding new feed</label>
