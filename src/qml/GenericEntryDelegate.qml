@@ -141,8 +141,8 @@ AddonDelegates.RoundedItemDelegate {
             // podcasts should only be marked read once they have been listened to, and only
             // marked as non-new once they've been downloaded
             if (enableActions && !hasEnclosure) {
-                DataManager.bulkMarkRead(true, [entryuid]);
-                DataManager.bulkMarkNew(false, [entryuid]);
+                DataManager.setRead(true, [entryuid]);
+                DataManager.setNew(false, [entryuid]);
             }
             if (enableActions && (isQueue || downloadFilterActive)) {
                 const pageStack = (root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack;
@@ -451,7 +451,7 @@ AddonDelegates.RoundedItemDelegate {
             text: KI18n.i18n("Remove from Queue")
             icon.name: "list-remove"
             onClicked: {
-                DataManager.bulkQueueStatus(false, [root.entryuid]);
+                DataManager.setQueueStatus(false, [root.entryuid]);
             }
             visible: root.showRemoveFromQueueButton
         }
@@ -469,14 +469,14 @@ AddonDelegates.RoundedItemDelegate {
         IconOnlyButton {
             text: KI18n.i18n("Cancel Download")
             icon.name: "process-stop"
-            onClicked: DataManager.bulkCancelDownloadEnclosures([root.entryuid])
+            onClicked: DataManager.cancelDownloadEnclosures([root.entryuid])
             visible: root.showCancelDownloadButton
         }
 
         IconOnlyButton {
             text: KI18n.i18n("Delete Download")
             icon.name: "delete"
-            onClicked: DataManager.bulkDeleteEnclosures([root.entryuid])
+            onClicked: DataManager.deleteEnclosures([root.entryuid])
             visible: root.showDeleteDownloadButton
         }
 
@@ -484,7 +484,7 @@ AddonDelegates.RoundedItemDelegate {
             text: KI18n.i18n("Add to Queue")
             icon.name: "media-playlist-append"
             visible: root.showAddToQueueButton
-            onClicked: DataManager.bulkQueueStatus(true, [root.entryuid])
+            onClicked: DataManager.setQueueStatus(true, [root.entryuid])
         }
 
         IconOnlyButton {
@@ -503,7 +503,7 @@ AddonDelegates.RoundedItemDelegate {
             visible: root.showStreamingPlayButton
             onClicked: {
                 if (!root.queueStatus) {
-                    DataManager.bulkQueueStatus(true, [root.entryuid]);
+                    DataManager.setQueueStatus(true, [root.entryuid]);
                 }
                 AudioManager.entryuid = root.entryuid;
                 AudioManager.play();

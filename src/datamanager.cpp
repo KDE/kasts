@@ -175,11 +175,11 @@ void DataManager::removeFeeds(const QList<qint64> &feeduids) const
             query.finish();
 
             // Remove entries from Queue
-            bulkQueueStatus(false, entries);
+            setQueueStatus(false, entries);
 
             qCDebug(kastsDataManager) << "delete entries of" << feeduid;
             // first remove downloaded enclosures
-            bulkDeleteEnclosures(entries);
+            deleteEnclosures(entries);
 
             QDir enclosureDir = QDir(StorageManager::enclosureDirPath() + feedDirName);
             if (!feedDirName.isEmpty() && enclosureDir.exists()) {
@@ -230,10 +230,10 @@ void DataManager::removeFeeds(const QList<qint64> &feeduids) const
             // Save this action to the database (including timestamp) in order to be
             // able to sync with remote services
             Sync::instance().storeRemoveFeedAction(feeduid);
-
-            Q_EMIT feedRemoved(feeduid);
         }
     }
+
+    Q_EMIT feedsRemoved(feeduids);
 
     // if settings allow, then upload these changes immediately to sync server
     Sync::instance().doQuickSync();
@@ -258,6 +258,8 @@ void DataManager::addFeeds(const QStringList &urls, const bool fetch) const
 
     if (newUrls.count() == 0)
         return;
+
+    QList<qint64> feeduids;
 
     // This method will add the relevant internal data structures, and then add
     // a preliminary entry into the database.  Those details (as well as entries,
@@ -289,6 +291,7 @@ void DataManager::addFeeds(const QStringList &urls, const bool fetch) const
             QVariant lastId = query.lastInsertId();
             if (lastId.isValid()) {
                 feeduid = lastId.toInt();
+                feeduids += feeduid;
             } else {
                 qCDebug(kastsDataManager) << "new feed did not get a valid feeduid" << url << feeduid;
                 return;
@@ -299,9 +302,9 @@ void DataManager::addFeeds(const QStringList &urls, const bool fetch) const
         // Save this action to the database (including timestamp) in order to be
         // able to sync with remote services
         Sync::instance().storeAddFeedAction(url);
-
-        Q_EMIT feedAdded(feeduid);
     }
+
+    Q_EMIT feedsAdded(feeduids);
 
     if (fetch) {
         Fetcher::instance().fetch(newUrls);
@@ -417,7 +420,7 @@ void DataManager::deletePlayedEnclosures()
             query.finish();
         }
 
-        bulkDeleteEnclosures(entriesToBeDeleted.values());
+        deleteEnclosures(entriesToBeDeleted.values());
     }
 }
 
@@ -487,12 +490,12 @@ bool DataManager::feedExists(const QString &url) const
     return false;
 }
 
-void DataManager::bulkMarkReadByIndex(bool state, const QModelIndexList &list) const
+void DataManager::setReadByIndex(bool state, const QModelIndexList &list) const
 {
-    bulkMarkRead(state, getEntryuidsFromModelIndexList(list));
+    setRead(state, getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkMarkRead(bool state, const QList<qint64> &entryuids) const
+void DataManager::setRead(bool state, const QList<qint64> &entryuids) const
 {
     QSet<qint64> feeduids;
 
@@ -519,7 +522,7 @@ void DataManager::bulkMarkRead(bool state, const QList<qint64> &entryuids) const
     // Emit the signals to also update instantiated entry/enclosure/feed objects
     Q_EMIT entryReadStatusChanged(state, entryuids);
     if (state && SettingsManager::self()->resetPositionOnPlayed()) {
-        bulkSetPlayPositions(QList<qint64>(entryuids.count(), 0), entryuids);
+        setPlayPositions(QList<qint64>(entryuids.count(), 0), entryuids);
     }
     for (const qint64 &feeduid : std::as_const(feeduids)) {
         Q_EMIT unreadEntryCountChanged(feeduid);
@@ -528,7 +531,7 @@ void DataManager::bulkMarkRead(bool state, const QList<qint64> &entryuids) const
     // Follow-up actions in case entry is marked as read
     if (state) {
         // 1) Remove item from queue (will also automatically 2) unset the new status)
-        bulkQueueStatus(false, entryuids);
+        setQueueStatus(false, entryuids);
 
         // 5) Delete episode if that setting is set
         if (SettingsManager::self()->autoDeleteOnPlayed() == 1) {
@@ -551,7 +554,7 @@ void DataManager::bulkMarkRead(bool state, const QList<qint64> &entryuids) const
                 deleteEntryuids = entryuids;
             }
 
-            bulkDeleteEnclosures(deleteEntryuids);
+            deleteEnclosures(deleteEntryuids);
         }
 
         // 6) Log a sync action to sync this state with (gpodder) server
@@ -564,12 +567,12 @@ void DataManager::bulkMarkRead(bool state, const QList<qint64> &entryuids) const
     }
 }
 
-void DataManager::bulkMarkNewByIndex(bool state, const QModelIndexList &list) const
+void DataManager::setNewByIndex(bool state, const QModelIndexList &list) const
 {
-    bulkMarkNew(state, getEntryuidsFromModelIndexList(list));
+    setNew(state, getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkMarkNew(bool state, const QList<qint64> &entryuids) const
+void DataManager::setNew(bool state, const QList<qint64> &entryuids) const
 {
     QSet<qint64> feeduids;
 
@@ -598,12 +601,12 @@ void DataManager::bulkMarkNew(bool state, const QList<qint64> &entryuids) const
     }
 }
 
-void DataManager::bulkMarkFavoriteByIndex(bool state, const QModelIndexList &list) const
+void DataManager::setFavoriteByIndex(bool state, const QModelIndexList &list) const
 {
-    bulkMarkFavorite(state, getEntryuidsFromModelIndexList(list));
+    setFavorite(state, getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkMarkFavorite(bool state, const QList<qint64> &entryuids) const
+void DataManager::setFavorite(bool state, const QList<qint64> &entryuids) const
 {
     QSet<qint64> feeduids;
 
@@ -632,60 +635,60 @@ void DataManager::bulkMarkFavorite(bool state, const QList<qint64> &entryuids) c
     }
 }
 
-void DataManager::bulkQueueStatusByIndex(bool state, const QModelIndexList &list) const
+void DataManager::setQueueStatusByIndex(bool state, const QModelIndexList &list) const
 {
-    bulkQueueStatus(state, getEntryuidsFromModelIndexList(list));
+    setQueueStatus(state, getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkQueueStatus(bool state, const QList<qint64> &entryuids) const
+void DataManager::setQueueStatus(bool state, const QList<qint64> &entryuids) const
 {
     if (state) { // i.e. add to queue
         QueueModel::instance().addToQueue(entryuids);
 
         // Follow-up action: set entry to unread
-        bulkMarkRead(false, entryuids);
+        setRead(false, entryuids);
 
     } else { // i.e. remove from queue
         QueueModel::instance().removeFromQueue(entryuids);
 
         // Unset "new" state
-        bulkMarkNew(false, entryuids);
+        setNew(false, entryuids);
     }
 
     Q_EMIT entryQueueStatusChanged(state, entryuids);
 }
 
-void DataManager::bulkDownloadEnclosuresByIndex(const QModelIndexList &list) const
+void DataManager::downloadEnclosuresByIndex(const QModelIndexList &list) const
 {
-    bulkDownloadEnclosures(getEntryuidsFromModelIndexList(list));
+    downloadEnclosures(getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkDownloadEnclosures(const QList<qint64> &entryuids) const
+void DataManager::downloadEnclosures(const QList<qint64> &entryuids) const
 {
-    bulkQueueStatus(true, entryuids);
+    setQueueStatus(true, entryuids);
     for (const qint64 &entryuid : std::as_const(entryuids)) {
         Fetcher::instance().downloadEnclosure(entryuid);
     }
 }
 
-void DataManager::bulkCancelDownloadEnclosuresByIndex(const QModelIndexList &list) const
+void DataManager::cancelDownloadEnclosuresByIndex(const QModelIndexList &list) const
 {
-    bulkCancelDownloadEnclosures(getEntryuidsFromModelIndexList(list));
+    cancelDownloadEnclosures(getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkCancelDownloadEnclosures(const QList<qint64> &entryuids) const
+void DataManager::cancelDownloadEnclosures(const QList<qint64> &entryuids) const
 {
     for (const qint64 &entryuid : std::as_const(entryuids)) {
         Fetcher::instance().cancelEnclosureDownload(entryuid);
     }
 }
 
-void DataManager::bulkDeleteEnclosuresByIndex(const QModelIndexList &list) const
+void DataManager::deleteEnclosuresByIndex(const QModelIndexList &list) const
 {
-    bulkDeleteEnclosures(getEntryuidsFromModelIndexList(list));
+    deleteEnclosures(getEntryuidsFromModelIndexList(list));
 }
 
-void DataManager::bulkDeleteEnclosures(const QList<qint64> &entryuids) const
+void DataManager::deleteEnclosures(const QList<qint64> &entryuids) const
 {
     QSqlQuery query;
     query.prepare(
@@ -722,8 +725,8 @@ void DataManager::bulkDeleteEnclosures(const QList<qint64> &entryuids) const
     // Doing this before the actual deletion to give the AudioManager a chance to
     // unload the file first; this is done through the enclosureStatusesChanged
     // signal
-    DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>(filesToBeDeleted.size(), DataTypes::EnclosureStatus::Downloadable),
-                                                     filesToBeDeleted.keys());
+    DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>(filesToBeDeleted.size(), DataTypes::EnclosureStatus::Downloadable),
+                                                 filesToBeDeleted.keys());
 
     for (auto [entryuid, enclosurePath] : filesToBeDeleted.asKeyValueRange()) {
         qCDebug(kastsDataManager) << "Trying to delete enclosure file" << enclosurePath << "for entryuid" << entryuid;
@@ -731,7 +734,7 @@ void DataManager::bulkDeleteEnclosures(const QList<qint64> &entryuids) const
     }
 }
 
-void DataManager::bulkSetPlayPositions(const QList<qint64> &playPositions, const QList<qint64> &entryuids) const
+void DataManager::setPlayPositions(const QList<qint64> &playPositions, const QList<qint64> &entryuids) const
 {
     Q_ASSERT(playPositions.count() == entryuids.count());
 
@@ -754,7 +757,7 @@ void DataManager::bulkSetPlayPositions(const QList<qint64> &playPositions, const
     Sync::instance().storePlayEpisodeActions(entryuids, playPositions, playPositions);
 }
 
-void DataManager::bulkSetEnclosureDurations(const QList<qint64> &durations, const QList<qint64> &entryuids) const
+void DataManager::setEnclosureDurations(const QList<qint64> &durations, const QList<qint64> &entryuids) const
 {
     Q_ASSERT(durations.count() == entryuids.count());
 
@@ -790,7 +793,7 @@ void DataManager::bulkSetEnclosureDurations(const QList<qint64> &durations, cons
     }
 }
 
-void DataManager::bulkSetEnclosureSizes(const QList<qint64> &sizes, const QList<qint64> &entryuids) const
+void DataManager::setEnclosureSizes(const QList<qint64> &sizes, const QList<qint64> &entryuids) const
 {
     Q_ASSERT(sizes.count() == entryuids.count());
 
@@ -826,7 +829,7 @@ void DataManager::bulkSetEnclosureSizes(const QList<qint64> &sizes, const QList<
     }
 }
 
-void DataManager::bulkSetEnclosureStatuses(const QList<DataTypes::EnclosureStatus> &statuses, const QList<qint64> &entryuids) const
+void DataManager::setEnclosureStatuses(const QList<DataTypes::EnclosureStatus> &statuses, const QList<qint64> &entryuids) const
 {
     Q_ASSERT(statuses.count() == entryuids.count());
 

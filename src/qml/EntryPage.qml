@@ -105,7 +105,7 @@ Kirigami.ScrollablePage {
                             visible: root.enableActions && root.hasEnclosure && root.enclosureStatus === DataTypes.EnclosureStatus.Downloading
                             icon.name: "process-stop"
                             onTriggered: {
-                                DataManager.bulkCancelDownloadEnclosures([root.entryuid]);
+                                DataManager.cancelDownloadEnclosures([root.entryuid]);
                             }
                         },
                         Kirigami.Action {
@@ -131,7 +131,7 @@ Kirigami.ScrollablePage {
                             icon.name: "media-playback-cloud"
                             onTriggered: {
                                 if (!root.queueStatus) {
-                                    DataManager.bulkQueueStatus(true, [root.entryuid]);
+                                    DataManager.setQueueStatus(true, [root.entryuid]);
                                 }
                                 AudioManager.entryuid = root.entryuid;
                                 AudioManager.play();
@@ -149,13 +149,13 @@ Kirigami.ScrollablePage {
                             visible: root.enableActions && (root.hasEnclosure || root.queueStatus)
                             onTriggered: {
                                 if (!root.queueStatus) {
-                                    DataManager.bulkQueueStatus(true, [root.entryuid]);
+                                    DataManager.setQueueStatus(true, [root.entryuid]);
                                 } else {
                                     // first change to next track if this one is playing
                                     if (root.hasEnclosure && root.entryuid === AudioManager.entryuid) {
                                         AudioManager.next();
                                     }
-                                    DataManager.bulkQueueStatus(false, [root.entryuid]);
+                                    DataManager.setQueueStatus(false, [root.entryuid]);
                                 }
                             }
                         },
@@ -164,7 +164,7 @@ Kirigami.ScrollablePage {
                             icon.name: "delete"
                             visible: root.enableActions && root.hasEnclosure && (root.enclosureStatus === DataTypes.EnclosureStatus.Downloaded || root.enclosureStatus === DataTypes.EnclosureStatus.PartiallyDownloaded)
                             onTriggered: {
-                                DataManager.bulkDeleteEnclosures([root.entryuid]);
+                                DataManager.deleteEnclosures([root.entryuid]);
                             }
                         },
                         Kirigami.Action {
@@ -178,7 +178,7 @@ Kirigami.ScrollablePage {
                             visible: root.enableActions
                             displayHint: Kirigami.DisplayHint.AlwaysHide
                             onTriggered: {
-                                DataManager.bulkMarkRead(!root.read, [root.entryuid]);
+                                DataManager.setRead(!root.read, [root.entryuid]);
                             }
                         },
                         Kirigami.Action {
@@ -186,7 +186,7 @@ Kirigami.ScrollablePage {
                             visible: root.enableActions
                             displayHint: Kirigami.DisplayHint.AlwaysHide
                             onTriggered: {
-                                DataManager.bulkMarkNew(!root.isNew, [root.entryuid]);
+                                DataManager.setNew(!root.isNew, [root.entryuid]);
                             }
                         },
                         Kirigami.Action {
@@ -195,7 +195,7 @@ Kirigami.ScrollablePage {
                             icon.name: !root.favorite ? "starred-symbolic" : "non-starred-symbolic"
                             displayHint: Kirigami.DisplayHint.AlwaysHide
                             onTriggered: {
-                                DataManager.bulkMarkFavorite(!root.favorite, [root.entryuid]);
+                                DataManager.setFavorite(!root.favorite, [root.entryuid]);
                             }
                         },
                         Kirigami.Action {
@@ -256,7 +256,7 @@ Kirigami.ScrollablePage {
                     if (root.enableActions && root.hasEnclosure && (root.enclosureStatus === DataTypes.EnclosureStatus.Downloaded || SettingsManager.prioritizeStreaming)) {
                         if (AudioManager.entryuid !== root.entryuid) {
                             if (!root.queueStatus) {
-                                DataManager.bulkQueueStatus(true, [root.entryuid]);
+                                DataManager.setQueueStatus(true, [root.entryuid]);
                             }
                             AudioManager.entryuid = root.entryuid;
                             AudioManager.play();

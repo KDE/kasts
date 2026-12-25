@@ -280,9 +280,9 @@ Kirigami.ApplicationWindow {
 
         function action(): void {
             if (selection) {
-                DataManager.bulkDownloadEnclosuresByIndex(selection);
+                DataManager.downloadEnclosuresByIndex(selection);
             } else if (entryuid) {
-                DataManager.bulkDownloadEnclosures([entryuid]);
+                DataManager.downloadEnclosures([entryuid]);
             }
             selection = undefined;
             entryuid = undefined;

@@ -883,9 +883,9 @@ void Sync::applyEpisodeActionsLocally(const QHash<QString, QHash<qint64, Episode
         qCDebug(kastsSync) << "episodes that need their position altered (position list):" << positions;
         qCDebug(kastsSync) << "episodes that need to be added to the queue" << queueUids;
 
-        DataManager::instance().bulkMarkRead(true, playedUids);
-        DataManager::instance().bulkSetPlayPositions(positions, playUids);
-        DataManager::instance().bulkQueueStatus(true, queueUids);
+        DataManager::instance().setRead(true, playedUids);
+        DataManager::instance().setPlayPositions(positions, playUids);
+        DataManager::instance().setQueueStatus(true, queueUids);
 
         // Finally update the play position of the currently playing track, if it's needed
         qint64 playingIndex = playUids.indexOf(AudioManager::instance().entryuid());

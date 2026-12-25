@@ -397,7 +397,7 @@ void AudioManager::setEntryuid(const qint64 entryuid)
             if (((duration() > 0) && (position() > 0) && ((duration() - position()) < SettingsManager::self()->markAsPlayedBeforeEnd() * 1000))
                 || (d->m_player.mediaStatus() == KMediaSession::EndOfMedia)) {
                 qCDebug(kastsAudio) << "Mark as read:" << oldEntry.title;
-                DataManager::instance().bulkMarkRead(true, QList<qint64>({oldEntry.entryuid}));
+                DataManager::instance().setRead(true, QList<qint64>({oldEntry.entryuid}));
                 stop();
                 d->m_continuePlayback = SettingsManager::self()->continuePlayingNextEntry();
             } else {
@@ -522,7 +522,7 @@ void AudioManager::play()
         Q_EMIT seekableChanged(d->m_isSeekable);
 
         if (d->m_entry.entryuid > 0 && d->m_entry.isNew) {
-            DataManager::instance().bulkMarkNew(false, QList<qint64>({d->m_entry.entryuid}));
+            DataManager::instance().setNew(false, QList<qint64>({d->m_entry.entryuid}));
         }
     }
 }
@@ -670,7 +670,7 @@ void AudioManager::mediaStatusChanged()
             DataManager::instance().setLastPlayingEntry(0);
             stop();
             next();
-            DataManager::instance().bulkDeleteEnclosures(QList<qint64>({badEntryuid}));
+            DataManager::instance().deleteEnclosures(QList<qint64>({badEntryuid}));
         }
     }
 }
@@ -683,7 +683,7 @@ void AudioManager::playerDurationChanged(const qint64 duration)
     if (d->m_entry.hasEnclosure) {
         if (duration > 0 && (duration / 1000) != d->m_entry.enclosure.duration) {
             qCDebug(kastsAudio) << "Correcting duration of" << d->m_entry.title << "to" << duration / 1000 << "(was" << d->m_entry.enclosure.duration << ")";
-            DataManager::instance().bulkSetEnclosureDurations(QList<qint64>({duration / 1000}), QList<qint64>({d->m_entryuid}));
+            DataManager::instance().setEnclosureDurations(QList<qint64>({duration / 1000}), QList<qint64>({d->m_entryuid}));
             // also update duration on locally stored value
             d->m_entry.enclosure.duration = duration / 1000;
         }
@@ -728,7 +728,7 @@ void AudioManager::savePlayPositionToDB(const qint64 position, const qint64 entr
 
             // Also make sure to save the current play position to the database
             // and the locally stored value in m_entry
-            DataManager::instance().bulkSetPlayPositions(QList<qint64>({position}), QList<qint64>({entryuid}));
+            DataManager::instance().setPlayPositions(QList<qint64>({position}), QList<qint64>({entryuid}));
             d->m_entry.playPosition = position;
         }
     }

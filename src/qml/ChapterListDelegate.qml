@@ -53,7 +53,7 @@ AddonDelegates.RoundedItemDelegate {
 
     onClicked: {
         if (!root.queueStatus) {
-            DataManager.bulkQueueStatus(true, [root.entryuid]);
+            DataManager.setQueueStatus(true, [root.entryuid]);
         }
         if (AudioManager.entryuid != root.entryuid) {
             AudioManager.entryuid = root.entryuid;

@@ -20,7 +20,7 @@ EpisodeModel::EpisodeModel(QObject *parent)
     // because we cannot know where the new entries will be inserted into the
     // list (or that maybe even items have been removed.
     connect(&Fetcher::instance(), &Fetcher::feedUpdated, this, &EpisodeModel::feedsChanged);
-    connect(&DataManager::instance(), &DataManager::feedRemoved, this, &EpisodeModel::feedsChanged);
+    connect(&DataManager::instance(), &DataManager::feedsRemoved, this, &EpisodeModel::feedsChanged);
     connect(&DataManager::instance(), &DataManager::feedsArchived, this, &EpisodeModel::feedsChanged);
     connect(&DataManager::instance(), &DataManager::feedsUnarchived, this, &EpisodeModel::feedsChanged);
 }

@@ -57,8 +57,6 @@ private:
     void updateFavoriteCount(const qint64 feeduid);
     void addFeeds(const QList<qint64> &feeduids);
     void removeFeeds(const QList<qint64> &feeduids);
-    void addFeed(const qint64 feeduid);
-    void removeFeed(const qint64 feeduid);
 
     bool m_archived;
     QList<qint64> m_feedOrder;

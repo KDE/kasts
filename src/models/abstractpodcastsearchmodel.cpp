@@ -25,12 +25,12 @@ AbstractPodcastSearchModel::AbstractPodcastSearchModel(QObject *parent)
 {
     qCDebug(kastsObjects) << "AbstractPodcastSearchModel constructed" << this;
 
-    connect(&DataManager::instance(), &DataManager::feedRemoved, this, [this]() {
+    connect(&DataManager::instance(), &DataManager::feedsRemoved, this, [this]() {
         if (rowCount(QModelIndex()) > 0) {
             Q_EMIT dataChanged(index(0, 0), index(rowCount(QModelIndex()) - 1, 0), {AbstractPodcastSearchModel::Roles::isSubscribedRole});
         }
     });
-    connect(&DataManager::instance(), &DataManager::feedAdded, this, [this]() {
+    connect(&DataManager::instance(), &DataManager::feedsAdded, this, [this]() {
         if (rowCount(QModelIndex()) > 0) {
             Q_EMIT dataChanged(index(0, 0), index(rowCount(QModelIndex()) - 1, 0), {AbstractPodcastSearchModel::Roles::isSubscribedRole});
         }

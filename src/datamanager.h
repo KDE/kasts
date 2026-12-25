@@ -68,30 +68,30 @@ public:
     Q_INVOKABLE void exportFeeds(const QString &path) const;
     Q_INVOKABLE bool feedExists(const QString &url) const;
 
-    Q_INVOKABLE void bulkMarkRead(bool state, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkMarkNew(bool state, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkMarkFavorite(bool state, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkQueueStatus(bool state, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkDownloadEnclosures(const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkCancelDownloadEnclosures(const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkDeleteEnclosures(const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkSetPlayPositions(const QList<qint64> &playPositions, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkSetEnclosureDurations(const QList<qint64> &durations, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkSetEnclosureSizes(const QList<qint64> &sizes, const QList<qint64> &entryuids) const;
-    Q_INVOKABLE void bulkSetEnclosureStatuses(const QList<DataTypes::EnclosureStatus> &statuses, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setRead(bool state, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setNew(bool state, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setFavorite(bool state, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setQueueStatus(bool state, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void downloadEnclosures(const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void cancelDownloadEnclosures(const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void deleteEnclosures(const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setPlayPositions(const QList<qint64> &playPositions, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setEnclosureDurations(const QList<qint64> &durations, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setEnclosureSizes(const QList<qint64> &sizes, const QList<qint64> &entryuids) const;
+    Q_INVOKABLE void setEnclosureStatuses(const QList<DataTypes::EnclosureStatus> &statuses, const QList<qint64> &entryuids) const;
 
-    Q_INVOKABLE void bulkMarkReadByIndex(bool state, const QModelIndexList &list) const;
-    Q_INVOKABLE void bulkMarkNewByIndex(bool state, const QModelIndexList &list) const;
-    Q_INVOKABLE void bulkMarkFavoriteByIndex(bool state, const QModelIndexList &list) const;
-    Q_INVOKABLE void bulkQueueStatusByIndex(bool state, const QModelIndexList &list) const;
-    Q_INVOKABLE void bulkDownloadEnclosuresByIndex(const QModelIndexList &list) const;
-    Q_INVOKABLE void bulkCancelDownloadEnclosuresByIndex(const QModelIndexList &list) const;
-    Q_INVOKABLE void bulkDeleteEnclosuresByIndex(const QModelIndexList &list) const;
+    Q_INVOKABLE void setReadByIndex(bool state, const QModelIndexList &list) const;
+    Q_INVOKABLE void setNewByIndex(bool state, const QModelIndexList &list) const;
+    Q_INVOKABLE void setFavoriteByIndex(bool state, const QModelIndexList &list) const;
+    Q_INVOKABLE void setQueueStatusByIndex(bool state, const QModelIndexList &list) const;
+    Q_INVOKABLE void downloadEnclosuresByIndex(const QModelIndexList &list) const;
+    Q_INVOKABLE void cancelDownloadEnclosuresByIndex(const QModelIndexList &list) const;
+    Q_INVOKABLE void deleteEnclosuresByIndex(const QModelIndexList &list) const;
 
 Q_SIGNALS:
     // TODO: Refactor these to emit lists of feeduids
-    void feedAdded(const qint64 feeduid) const;
-    void feedRemoved(const qint64 feeduid) const;
+    void feedsAdded(const QList<qint64> &feeduids) const;
+    void feedsRemoved(const QList<qint64> &feeduids) const;
     void feedsArchived(const QList<qint64> &feeduids) const;
     void feedsUnarchived(const QList<qint64> &feeduids) const;
 

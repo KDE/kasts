@@ -279,7 +279,7 @@ ListView {
         icon.name: "media-playlist-append"
         visible: root.enableActions && root.selectionModel.hasNotQueued
         onTriggered: {
-            DataManager.bulkQueueStatusByIndex(true, root.selectionModel.selectedIndexes);
+            DataManager.setQueueStatusByIndex(true, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -289,7 +289,7 @@ ListView {
         icon.name: "list-remove"
         visible: root.enableActions && root.selectionModel.hasQueued
         onTriggered: {
-            DataManager.bulkQueueStatusByIndex(false, root.selectionModel.selectedIndexes);
+            DataManager.setQueueStatusByIndex(false, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -298,7 +298,7 @@ ListView {
         text: KI18n.i18n("Mark as Played")
         visible: root.enableActions && root.selectionModel.hasNotPlayed
         onTriggered: {
-            DataManager.bulkMarkReadByIndex(true, root.selectionModel.selectedIndexes);
+            DataManager.setReadByIndex(true, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -307,7 +307,7 @@ ListView {
         text: KI18n.i18n("Mark as Unplayed")
         visible: root.enableActions && root.selectionModel.hasPlayed
         onTriggered: {
-            DataManager.bulkMarkReadByIndex(false, root.selectionModel.selectedIndexes);
+            DataManager.setReadByIndex(false, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -317,7 +317,7 @@ ListView {
         displayHint: Kirigami.DisplayHint.AlwaysHide
         visible: root.enableActions && root.selectionModel.hasNotNew
         onTriggered: {
-            DataManager.bulkMarkNewByIndex(true, root.selectionModel.selectedIndexes);
+            DataManager.setNewByIndex(true, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -327,7 +327,7 @@ ListView {
         displayHint: Kirigami.DisplayHint.AlwaysHide
         visible: root.enableActions && root.selectionModel.hasNew
         onTriggered: {
-            DataManager.bulkMarkNewByIndex(false, root.selectionModel.selectedIndexes);
+            DataManager.setNewByIndex(false, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -337,7 +337,7 @@ ListView {
         icon.name: "starred-symbolic"
         visible: root.enableActions && root.selectionModel.hasNotFavorite
         onTriggered: {
-            DataManager.bulkMarkFavoriteByIndex(true, root.selectionModel.selectedIndexes);
+            DataManager.setFavoriteByIndex(true, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -347,7 +347,7 @@ ListView {
         icon.name: "non-starred-symbolic"
         visible: root.enableActions && root.selectionModel.hasFavorite
         onTriggered: {
-            DataManager.bulkMarkFavoriteByIndex(false, root.selectionModel.selectedIndexes);
+            DataManager.setFavoriteByIndex(false, root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -368,7 +368,7 @@ ListView {
         icon.name: "delete"
         visible: root.enableActions && root.selectionModel.hasDownloaded
         onTriggered: {
-            DataManager.bulkDeleteEnclosuresByIndex(root.selectionModel.selectedIndexes);
+            DataManager.deleteEnclosuresByIndex(root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -378,7 +378,7 @@ ListView {
         icon.name: "process-stop"
         visible: root.enableActions && root.selectionModel.hasDownloading
         onTriggered: {
-            DataManager.bulkCancelDownloadEnclosuresByIndex(root.selectionModel.selectedIndexes);
+            DataManager.cancelDownloadEnclosuresByIndex(root.selectionModel.selectedIndexes);
             root.selectionModel.updateSelectionStatus();
         }
     }
@@ -389,7 +389,7 @@ ListView {
         visible: root.enableActions && root.selectionModel.selectedIndexes.length === 1
         onTriggered: {
             if (!root.selectionModel.selectedIndexes[0].data(AbstractEpisodeModel.QueueStatusRole)) {
-                DataManager.bulkQueueStatus(true, [root.selectionModel.selectedIndexes[0].data(AbstractEpisodeModel.EntryuidRole)]);
+                DataManager.setQueueStatus(true, [root.selectionModel.selectedIndexes[0].data(AbstractEpisodeModel.EntryuidRole)]);
             }
             AudioManager.entryuid = root.selectionModel.selectedIndexes[0].data(AbstractEpisodeModel.EntryuidRole);
             AudioManager.play();

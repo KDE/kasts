@@ -24,12 +24,12 @@ FeedsModel::FeedsModel(const bool archived, QObject *parent)
     , m_archived(archived)
 {
     if (!m_archived) {
-        connect(&DataManager::instance(), &DataManager::feedAdded, this, &FeedsModel::addFeed);
-        connect(&DataManager::instance(), &DataManager::feedRemoved, this, &FeedsModel::removeFeed);
+        connect(&DataManager::instance(), &DataManager::feedsAdded, this, &FeedsModel::addFeeds);
+        connect(&DataManager::instance(), &DataManager::feedsRemoved, this, &FeedsModel::removeFeeds);
         connect(&DataManager::instance(), &DataManager::feedsArchived, this, &FeedsModel::removeFeeds);
         connect(&DataManager::instance(), &DataManager::feedsUnarchived, this, &FeedsModel::addFeeds);
     } else {
-        connect(&DataManager::instance(), &DataManager::feedRemoved, this, &FeedsModel::removeFeed);
+        connect(&DataManager::instance(), &DataManager::feedsRemoved, this, &FeedsModel::removeFeeds);
         connect(&DataManager::instance(), &DataManager::feedsArchived, this, &FeedsModel::addFeeds);
         connect(&DataManager::instance(), &DataManager::feedsUnarchived, this, &FeedsModel::removeFeeds);
     }
@@ -246,17 +246,6 @@ void FeedsModel::removeFeeds(const QList<qint64> &feeduids)
             endRemoveRows();
         }
     }
-}
-
-// TODO: remove these methods after the signals in DataManager have been refactored
-void FeedsModel::addFeed(const qint64 feeduid)
-{
-    addFeeds({feeduid});
-}
-
-void FeedsModel::removeFeed(const qint64 feeduid)
-{
-    removeFeeds({feeduid});
 }
 
 void FeedsModel::updateEntryCount(const qint64 feeduid)

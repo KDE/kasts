@@ -41,7 +41,7 @@ EnclosureDownloadJob::EnclosureDownloadJob(const qint64 entryuid,
     , m_duration(duration)
 {
     setCapabilities(Killable);
-    DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Queued}), QList<qint64>({entryuid}));
+    DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Queued}), QList<qint64>({entryuid}));
     qCDebug(kastsObjects) << "Constructed EnclosureDownloadJob" << entryuid << url;
 }
 
@@ -78,7 +78,7 @@ void EnclosureDownloadJob::startDownload()
     m_status = EnclosureDownloadJob::Status::Downloading;
     Q_EMIT statusChanged(m_status);
 
-    DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloading}), QList<qint64>({m_entryuid}));
+    DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloading}), QList<qint64>({m_entryuid}));
 
     m_reply = getNetworkReply(m_url, m_filename);
 
@@ -93,13 +93,12 @@ void EnclosureDownloadJob::startDownload()
     Q_EMIT description(this, i18nc("%1 is the title of the episode being downloaded", "Downloading %1", m_title));
 
     connect(m_reply, &QNetworkReply::downloadProgress, this, [this, resumedAt](qint64 received, qint64 total) {
-        DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloading}),
-                                                         QList<qint64>({m_entryuid}));
+        DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloading}), QList<qint64>({m_entryuid}));
 
         if ((total > 0) && (m_size != total + resumedAt)) {
             qCDebug(kastsEnclosureDownload) << "Correct filesize for enclosure" << m_entryuid << "from" << m_size << "to" << total + resumedAt;
             m_size = total + resumedAt;
-            DataManager::instance().bulkSetEnclosureSizes(QList<qint64>({total + resumedAt}), QList<qint64>({m_entryuid}));
+            DataManager::instance().setEnclosureSizes(QList<qint64>({total + resumedAt}), QList<qint64>({m_entryuid}));
         }
 
         setProcessedAmount(Bytes, received + resumedAt);
@@ -112,11 +111,11 @@ void EnclosureDownloadJob::startDownload()
         } else {
             QFile file(m_filename);
             if (file.exists() && file.size() > 0) {
-                DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::PartiallyDownloaded}),
-                                                                 QList<qint64>({m_entryuid}));
+                DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::PartiallyDownloaded}),
+                                                             QList<qint64>({m_entryuid}));
             } else {
-                DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloadable}),
-                                                                 QList<qint64>({m_entryuid}));
+                DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloadable}),
+                                                             QList<qint64>({m_entryuid}));
             }
         }
         m_reply->deleteLater();
@@ -217,7 +216,7 @@ void EnclosureDownloadJob::processDownloadedFile()
     m_sizeOnDisk = EntryUtils::checkSizeOnDisk(m_entryuid, m_filename, m_size);
 
     if (m_sizeOnDisk == 0) {
-        DataManager::instance().bulkDeleteEnclosures(QList<qint64>({m_entryuid}));
+        DataManager::instance().deleteEnclosures(QList<qint64>({m_entryuid}));
         return;
     }
 
@@ -226,9 +225,8 @@ void EnclosureDownloadJob::processDownloadedFile()
     // otherwise the file will get deleted because of mismatch in signature
     if (m_sizeOnDisk != m_size) {
         qCDebug(kastsEnclosureDownload) << "Correcting enclosure file size mismatch for" << m_title << "from" << m_size << "to" << m_sizeOnDisk;
-        DataManager::instance().bulkSetEnclosureSizes(QList<qint64>({m_sizeOnDisk}), QList<qint64>({m_entryuid}));
-        DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloaded}),
-                                                         QList<qint64>({m_entryuid}));
+        DataManager::instance().setEnclosureSizes(QList<qint64>({m_sizeOnDisk}), QList<qint64>({m_entryuid}));
+        DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloaded}), QList<qint64>({m_entryuid}));
     }
 
     // Check the duration inside the tag, it should be more accurate than the
@@ -238,10 +236,10 @@ void EnclosureDownloadJob::processDownloadedFile()
         int fileduration = f.audioProperties()->lengthInSeconds();
         if (fileduration > 0 && fileduration != m_duration) {
             qCDebug(kastsEnclosureDownload) << "Correcting enclosure duration mismatch for" << m_title << "from" << m_duration << "to" << fileduration;
-            DataManager::instance().bulkSetEnclosureDurations(QList<qint64>({fileduration}), QList<qint64>({m_entryuid}));
+            DataManager::instance().setEnclosureDurations(QList<qint64>({fileduration}), QList<qint64>({m_entryuid}));
         }
     }
 
     // Unset "new" status of item
-    DataManager::instance().bulkMarkNew(false, QList<qint64>({m_entryuid}));
+    DataManager::instance().setNew(false, QList<qint64>({m_entryuid}));
 }

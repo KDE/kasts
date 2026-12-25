@@ -114,26 +114,26 @@ qint64 EntryUtils::checkSizeOnDisk(const qint64 entryuid, const QString &filenam
             // wasn't already registered so
             // this should, in principle, never happen unless the db was deleted
             if (updateStatus)
-                DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloaded}),
-                                                                 QList<qint64>({entryuid}));
+                DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloaded}),
+                                                             QList<qint64>({entryuid}));
         } else if (file.size() > 0) {
             // file was downloaded, but there is a size mismatch
             // set to PartiallyDownloaded such that download can be resumed
             if (updateStatus)
-                DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::PartiallyDownloaded}),
-                                                                 QList<qint64>({entryuid}));
+                DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::PartiallyDownloaded}),
+                                                             QList<qint64>({entryuid}));
         } else {
             // file is empty
             if (updateStatus)
-                DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloadable}),
-                                                                 QList<qint64>({entryuid}));
+                DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloadable}),
+                                                             QList<qint64>({entryuid}));
         }
         sizeOnDisk = file.size();
     } else {
         // file does not exist
         if (updateStatus)
-            DataManager::instance().bulkSetEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloadable}),
-                                                             QList<qint64>({entryuid}));
+            DataManager::instance().setEnclosureStatuses(QList<DataTypes::EnclosureStatus>({DataTypes::EnclosureStatus::Downloadable}),
+                                                         QList<qint64>({entryuid}));
         sizeOnDisk = 0;
     }
     return sizeOnDisk;

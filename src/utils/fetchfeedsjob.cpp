@@ -115,11 +115,11 @@ void FetchFeedsJob::monitorProgress()
             query.finish();
 
             qCDebug(kastsUpdater) << "Queueing new entries:" << entryuids;
-            DataManager::instance().bulkQueueStatus(true, entryuids);
+            DataManager::instance().setQueueStatus(true, entryuids);
 
             if (SettingsManager::self()->autoDownload()) {
                 qCDebug(kastsUpdater) << "Start downloading queued entries:" << entryuids;
-                DataManager::instance().bulkDownloadEnclosures(entryuids);
+                DataManager::instance().downloadEnclosures(entryuids);
             }
         }
 
