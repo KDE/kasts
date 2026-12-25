@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:02+0000\n"
-"PO-Revision-Date: 2026-12-22 09:41+0200\n"
+"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"PO-Revision-Date: 2026-12-24 08:46+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -54,7 +54,7 @@ msgctxt ""
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: fetcher.cpp:227
+#: fetcher.cpp:228
 #, kde-format
 msgctxt "@info:status %1 is the error message"
 msgid "Error downloading media: %1"
@@ -324,63 +324,63 @@ msgstr "אין חיבור לאינטרנט"
 msgid "Database error"
 msgstr "שגיאת מסד נתונים"
 
-#: models/feedsproxymodel.cpp:120
+#: models/feedsproxymodel.cpp:138
 #, kde-format
 msgctxt ""
 "@label:chooser Sort podcasts by decreasing number of unplayed episodes"
 msgid "Unplayed count: descending"
 msgstr "מד לא התנגנו: סדר יורד"
 
-#: models/feedsproxymodel.cpp:122
+#: models/feedsproxymodel.cpp:140
 #, kde-format
 msgctxt ""
 "@label:chooser Sort podcasts by increasing number of unplayed episodes"
 msgid "Unplayed count: ascending"
 msgstr "מד לא התנגנו: סדר עולה"
 
-#: models/feedsproxymodel.cpp:124
+#: models/feedsproxymodel.cpp:142
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by decreasing number of new episodes"
 msgid "New count: descending"
 msgstr "ספירת חדשים: סדר יורד"
 
-#: models/feedsproxymodel.cpp:126
+#: models/feedsproxymodel.cpp:144
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by increasing number of new episodes"
 msgid "New count: ascending"
 msgstr "ספירת חדשים: סדר עולה"
 
-#: models/feedsproxymodel.cpp:128
+#: models/feedsproxymodel.cpp:146
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by decreasing number of favorites"
 msgid "Favorite count: descending"
 msgstr "ספירת מועדפים: סדר יורד"
 
-#: models/feedsproxymodel.cpp:130
+#: models/feedsproxymodel.cpp:148
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by increasing number of favorites"
 msgid "Favorite count: ascending"
 msgstr "ספירת מועדפים: סדר עולה"
 
-#: models/feedsproxymodel.cpp:132
+#: models/feedsproxymodel.cpp:150
 #, kde-format
 msgctxt "@label:chooser Sort podcasts titles alphabetically"
 msgid "Podcast title: A → Z"
 msgstr "כותרת ההסכת: א ← ת"
 
-#: models/feedsproxymodel.cpp:134
+#: models/feedsproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
 msgid "Podcast title: Z → A"
 msgstr "כותרת ההסכת: ת ← א"
 
-#: models/feedsproxymodel.cpp:164
+#: models/feedsproxymodel.cpp:182
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
 msgstr "ללא"
 
-#: models/feedsproxymodel.cpp:166
+#: models/feedsproxymodel.cpp:184
 #, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
@@ -388,19 +388,19 @@ msgctxt ""
 msgid "Automatic"
 msgstr "אוטומטית"
 
-#: models/feedsproxymodel.cpp:168
+#: models/feedsproxymodel.cpp:186
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "פרקים שלא הושמעו"
 
-#: models/feedsproxymodel.cpp:170
+#: models/feedsproxymodel.cpp:188
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
 msgstr "פרקים חדשים"
 
-#: models/feedsproxymodel.cpp:172
+#: models/feedsproxymodel.cpp:190
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
@@ -501,6 +501,9 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"הסיבה ההגיונית ביותר היא חוסר תאימות גרסאות מסד נתונים שנגרמה על ידי שנמוך "
+"היישום לגרסה קודמת.\n"
+"בחירה להמשיך כנראה תוביל להשחתת מסד הנתונים (אף יותר)."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -671,7 +674,7 @@ msgstr "אין כותרת פרק"
 msgid "No episode loaded"
 msgstr "לא נטען פרק"
 
-#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:138
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:143
 #: qml/KastsGlobalDrawer.qml:87
 #, kde-format
 msgctxt "@title of page allowing to search for new podcasts online"
@@ -684,15 +687,15 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "בחירת ספק חיפוש"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
 #, kde-format
 msgid "Subscribe"
 msgstr "הרשמה"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#: qml/DiscoverPage.qml:147
 #, kde-format
-msgid "Subscribed"
-msgstr "נרשמת"
+msgid "Remove Podcast"
+msgstr "הסרת הסכת"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -832,34 +835,34 @@ msgstr "פרקים"
 msgid "Refresh All Podcasts"
 msgstr "ריענון כל ההסכתים"
 
-#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
-#: qml/FeedListPage.qml:181
+#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:73
+#: qml/FeedListPage.qml:200
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
 msgstr "חיפוש"
 
-#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:97
+#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:96
 #, kde-format
 msgctxt "@label:textbox Placeholder text for episode search field"
 msgid "Search episodes…"
 msgstr "חיפוש פרקים…"
 
-#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
-#: qml/FeedListPage.qml:230 qml/QueuePage.qml:91
+#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:106
+#: qml/FeedListPage.qml:251 qml/QueuePage.qml:91
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr "מצב בחירה: יש ללחוץ על פריטים כדי לבחור או לבטל את בחירתם."
 
-#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
-#: qml/FeedListPage.qml:235 qml/QueuePage.qml:96
+#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:111
+#: qml/FeedListPage.qml:256 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
 msgstr "יציאה"
 
-#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
+#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:386
 #, kde-format
 msgid "No episodes available"
 msgstr "אין פרקים זמינים"
@@ -886,7 +889,7 @@ msgstr "פינוי כל השגיאות"
 msgid "Show Error Log"
 msgstr "הצגת יומן שגיאות"
 
-#: qml/FeedDetailsPage.qml:32
+#: qml/FeedDetailsPage.qml:31
 #, kde-format
 msgid "Podcast Details"
 msgstr "פרטי הסכת"
@@ -902,32 +905,56 @@ msgstr "מאת %1"
 msgid "Refresh Podcast"
 msgstr "ריענון הסכת"
 
-#: qml/FeedDetailsPage.qml:200
+#: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
 msgstr "הצגת פרטים"
 
-#: qml/FeedDetailsPage.qml:263
+#: qml/FeedDetailsPage.qml:205
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@action:intoolbar Action to archive a podcast"
+msgid "Archive Podcast"
+msgstr "הוספת הסכת"
+
+#: qml/FeedDetailsPage.qml:224
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar Action to restore an archived podcast"
+msgid "Restore Podcast"
+msgstr "הסרת הסכת"
+
+#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "הסרת הסכת"
+msgstr[1] "הסרת הסכתים"
+msgstr[2] "הסרת הסכתים"
+msgstr[3] "הסרת הסכתים"
+
+#: qml/FeedDetailsPage.qml:307
 #, kde-format
 msgid "Podcast URL:"
 msgstr "כתובת הסכת:"
 
-#: qml/FeedDetailsPage.qml:283
+#: qml/FeedDetailsPage.qml:327
 #, kde-format
 msgid "Weblink:"
 msgstr "קישור אתר:"
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:346
 #, kde-format
 msgid "Subscribed since: %1"
 msgstr "מינוי מאז: %1"
 
-#: qml/FeedDetailsPage.qml:312
+#: qml/FeedDetailsPage.qml:356
 #, kde-format
 msgid "Last updated: %1"
 msgstr "עדכון אחרון: %1"
 
-#: qml/FeedDetailsPage.qml:322
+#: qml/FeedDetailsPage.qml:366
 #, kde-format
 msgid "1 Episode"
 msgid_plural "%1 Episodes"
@@ -936,7 +963,7 @@ msgstr[1] "שני פרקים"
 msgstr[2] "%1 פרקים"
 msgstr[3] "%1 פרקים"
 
-#: qml/FeedDetailsPage.qml:322
+#: qml/FeedDetailsPage.qml:366
 #, kde-format
 msgid "1 Unplayed"
 msgid_plural "%1 Unplayed"
@@ -958,59 +985,87 @@ msgid "Deselect All"
 msgstr "ביטול בחירה"
 
 #: qml/FeedListGridView.qml:176
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
 msgctxt "@action:intoolbar"
-msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
+msgid "Archive Podcast"
+msgid_plural "Archive Podcasts"
+msgstr[0] "הוספת הסכת"
+msgstr[1] "הוספת הסכת"
+msgstr[2] "הוספת הסכת"
+msgstr[3] "הוספת הסכת"
+
+#: qml/FeedListGridView.qml:192
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Remove Podcast"
+#| msgid_plural "Remove Podcasts"
+msgctxt "@action:intoolbar"
+msgid "Restore Podcast"
+msgid_plural "Restore Podcasts"
 msgstr[0] "הסרת הסכת"
 msgstr[1] "הסרת הסכתים"
 msgstr[2] "הסרת הסכתים"
 msgstr[3] "הסרת הסכתים"
 
-#: qml/FeedListGridView.qml:195
+#: qml/FeedListGridView.qml:224
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr "פרטי הסכת"
 
-#: qml/FeedListGridView.qml:209 qml/GenericEntryListView.qml:401
+#: qml/FeedListGridView.qml:238 qml/GenericEntryListView.qml:401
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
 msgstr "כניסה למצב בחירה"
 
-#: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
+#: qml/FeedListPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@title of page with list of archived podcast subscriptions"
+msgid "Archived Podcasts"
+msgstr "הוספת הסכת"
+
+#: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
 #, kde-format
 msgctxt "@title of page with list of podcast subscriptions"
 msgid "Subscriptions"
 msgstr "מינויים"
 
-#: qml/FeedListPage.qml:145 qml/QueuePage.qml:40
+#: qml/FeedListPage.qml:151 qml/QueuePage.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh All Podcasts"
 msgstr "ריענון כל ההסכתים"
 
-#: qml/FeedListPage.qml:151
+#: qml/FeedListPage.qml:158
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Add Podcast…"
 msgstr "הוספת הסכת…"
 
-#: qml/FeedListPage.qml:160
+#: qml/FeedListPage.qml:166
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@action:intoolbar"
+msgid "Archived podcasts"
+msgstr "הוספת הסכת"
+
+#: qml/FeedListPage.qml:178
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
 msgid "Sort"
 msgstr "מיון"
 
-#: qml/FeedListPage.qml:162
+#: qml/FeedListPage.qml:180
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort subscriptions"
 msgstr "בחירת אופן מיון המינויים"
 
-#: qml/FeedListPage.qml:170
+#: qml/FeedListPage.qml:189
 #, kde-format
 msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
@@ -1018,67 +1073,67 @@ msgctxt ""
 msgid "Counter"
 msgstr "מונה"
 
-#: qml/FeedListPage.qml:172
+#: qml/FeedListPage.qml:191
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
 msgstr "נא לבחור איזה מספר להציג במונה"
 
-#: qml/FeedListPage.qml:186
+#: qml/FeedListPage.qml:206
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Import Podcasts…"
 msgstr "ייבוא הסכתים…"
 
-#: qml/FeedListPage.qml:192
+#: qml/FeedListPage.qml:212
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export Podcasts…"
 msgstr "ייצוא הסכתים…"
 
-#: qml/FeedListPage.qml:221
+#: qml/FeedListPage.qml:242
 #, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search subscriptions…"
 msgstr "חיפוש מינויים…"
 
-#: qml/FeedListPage.qml:248
+#: qml/FeedListPage.qml:269
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Podcasts"
 msgstr "ייבוא הסכתים"
 
-#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#: qml/FeedListPage.qml:271 qml/FeedListPage.qml:279
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "OPML Files (*.opml)"
 msgstr "קובצי OPML‏ (‎*.opml)"
 
-#: qml/FeedListPage.qml:250
+#: qml/FeedListPage.qml:271
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "XML Files (*.xml)"
 msgstr "קובצי XML ‏(‎*.xml)"
 
-#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#: qml/FeedListPage.qml:271 qml/FeedListPage.qml:279
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "All Files (*)"
 msgstr "כל הקבצים (*)"
 
-#: qml/FeedListPage.qml:256
+#: qml/FeedListPage.qml:277
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Podcasts"
 msgstr "ייצוא הסכתים"
 
-#: qml/FeedListPage.qml:281
+#: qml/FeedListPage.qml:303
 #, kde-format
 msgctxt "@info Placeholder message for empty podcast list"
 msgid "No podcasts added yet"
 msgstr "עדיין לא נוספו הסכתים"
 
-#: qml/FeedListPage.qml:281
+#: qml/FeedListPage.qml:303
 #, kde-format
 msgctxt ""
 "@info Placeholder message for podcast list when no podcast matches the "
@@ -1086,19 +1141,19 @@ msgctxt ""
 msgid "No podcasts found"
 msgstr "לא נמצאו הסכתים"
 
-#: qml/FeedListPage.qml:282
+#: qml/FeedListPage.qml:304
 #, kde-format
 msgctxt "@info:tipoftheday"
 msgid "Get started by adding podcasts:"
 msgstr "כדאי להתחיל על ידי הוספת הסכתים:"
 
-#: qml/FeedListPage.qml:299
+#: qml/FeedListPage.qml:321
 #, kde-format
 msgctxt "@action:button"
 msgid "Search Online"
 msgstr "חיפוש באינטרנט"
 
-#: qml/FeedListPage.qml:326
+#: qml/FeedListPage.qml:348
 #, kde-format
 msgctxt "@action:button"
 msgid "Synchronize"
@@ -1327,7 +1382,7 @@ msgctxt "@title of dialog with app settings"
 msgid "Settings"
 msgstr "הגדרות"
 
-#: qml/Main.qml:199
+#: qml/Main.qml:197
 #, kde-format
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
@@ -1337,7 +1392,7 @@ msgstr[1] "עודכנו %1 מתוך שני הסכתים"
 msgstr[2] "עודכנו %2 מתוך %1 הסכתים"
 msgstr[3] "עודכנו %2 מתוך %1 הסכתים"
 
-#: qml/Main.qml:223
+#: qml/Main.qml:221
 #, kde-format
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
@@ -1347,7 +1402,7 @@ msgstr[1] "הועברו %2 מתוך שני קבצים"
 msgstr[2] "הועברו %2 מתוך %1 קבצים"
 msgstr[3] "הועברו %2 מתוך %1 קבצים"
 
-#: qml/Main.qml:278
+#: qml/Main.qml:276
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
@@ -1448,6 +1503,67 @@ msgstr "זמן שנותר"
 msgctxt "@info"
 msgid "Queue is empty"
 msgstr "התור ריק"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@title of dialog for deleting or archiving podcasts"
+msgid "Remove / Archive Podcast"
+msgid_plural "Remove / Archive Podcasts"
+msgstr[0] "הסרת הסכת"
+msgstr[1] "הסרת הסכת"
+msgstr[2] "הסרת הסכת"
+msgstr[3] "הסרת הסכת"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#, kde-format
+msgctxt "@info inside dialog box"
+msgid ""
+"Delete will completely remove all episodes, downloads, history and "
+"statistics related to the podcast."
+msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#, kde-format
+msgctxt "@info inside dialog box"
+msgid ""
+"Archive will hide the podcast and its episodes from the main lists and will "
+"stop retrieving updates. Existing downloads, play statuses and statistics "
+"will be kept."
+msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "הסרת הסכת"
+msgstr[1] "הסרת הסכת"
+msgstr[2] "הסרת הסכת"
+msgstr[3] "הסרת הסכת"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@action:button"
+msgid "Archive Podcast"
+msgid_plural "Archive Podcasts"
+msgstr[0] "הוספת הסכת"
+msgstr[1] "הוספת הסכת"
+msgstr[2] "הוספת הסכת"
+msgstr[3] "הוספת הסכת"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button"
+msgid "Restore Podcast"
+msgid_plural "Restore Podcasts"
+msgstr[0] "הסרת הסכת"
+msgstr[1] "הסרת הסכת"
+msgstr[2] "הסרת הסכת"
+msgstr[3] "הסרת הסכת"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2758,8 +2874,8 @@ msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "שגיאה במשיכת הסכת: %1; שגיאה: %2"
 
-#~ msgid "Remove Podcast"
-#~ msgstr "הסרת הסכת"
+#~ msgid "Subscribed"
+#~ msgstr "נרשמת"
 
 #~ msgctxt ""
 #~ "@action:button button next to search field to search for new podcasts"
@@ -2781,9 +2897,6 @@ msgstr "שגיאה במשיכת הסכת: %1; שגיאה: %2"
 #~ msgctxt "@title:menu Category in settings"
 #~ msgid "General"
 #~ msgstr "כללי"
-
-#~ msgid "Add Podcast"
-#~ msgstr "הוספת הסכת"
 
 #, fuzzy
 #~| msgctxt "<name> and <name>"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:02+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -54,7 +54,7 @@ msgctxt ""
 msgid "%1: %2"
 msgstr ""
 
-#: fetcher.cpp:227
+#: fetcher.cpp:228
 #, kde-format
 msgctxt "@info:status %1 is the error message"
 msgid "Error downloading media: %1"
@@ -324,63 +324,63 @@ msgstr ""
 msgid "Database error"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:120
+#: models/feedsproxymodel.cpp:138
 #, kde-format
 msgctxt ""
 "@label:chooser Sort podcasts by decreasing number of unplayed episodes"
 msgid "Unplayed count: descending"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:122
+#: models/feedsproxymodel.cpp:140
 #, kde-format
 msgctxt ""
 "@label:chooser Sort podcasts by increasing number of unplayed episodes"
 msgid "Unplayed count: ascending"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:124
+#: models/feedsproxymodel.cpp:142
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by decreasing number of new episodes"
 msgid "New count: descending"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:126
+#: models/feedsproxymodel.cpp:144
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by increasing number of new episodes"
 msgid "New count: ascending"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:128
+#: models/feedsproxymodel.cpp:146
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by decreasing number of favorites"
 msgid "Favorite count: descending"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:130
+#: models/feedsproxymodel.cpp:148
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by increasing number of favorites"
 msgid "Favorite count: ascending"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:132
+#: models/feedsproxymodel.cpp:150
 #, kde-format
 msgctxt "@label:chooser Sort podcasts titles alphabetically"
 msgid "Podcast title: A → Z"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:134
+#: models/feedsproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
 msgid "Podcast title: Z → A"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:164
+#: models/feedsproxymodel.cpp:182
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:166
+#: models/feedsproxymodel.cpp:184
 #, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
@@ -388,19 +388,19 @@ msgctxt ""
 msgid "Automatic"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:168
+#: models/feedsproxymodel.cpp:186
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:170
+#: models/feedsproxymodel.cpp:188
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
 msgstr ""
 
-#: models/feedsproxymodel.cpp:172
+#: models/feedsproxymodel.cpp:190
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
@@ -669,7 +669,7 @@ msgstr ""
 msgid "No episode loaded"
 msgstr ""
 
-#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:138
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:143
 #: qml/KastsGlobalDrawer.qml:87
 #, kde-format
 msgctxt "@title of page allowing to search for new podcasts online"
@@ -682,14 +682,14 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr ""
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
 #, kde-format
 msgid "Subscribe"
 msgstr ""
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#: qml/DiscoverPage.qml:147
 #, kde-format
-msgid "Subscribed"
+msgid "Remove Podcast"
 msgstr ""
 
 #: qml/EntryPage.qml:41
@@ -830,34 +830,34 @@ msgstr ""
 msgid "Refresh All Podcasts"
 msgstr ""
 
-#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
-#: qml/FeedListPage.qml:181
+#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:73
+#: qml/FeedListPage.qml:200
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
 msgstr ""
 
-#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:97
+#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:96
 #, kde-format
 msgctxt "@label:textbox Placeholder text for episode search field"
 msgid "Search episodes…"
 msgstr ""
 
-#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
-#: qml/FeedListPage.qml:230 qml/QueuePage.qml:91
+#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:106
+#: qml/FeedListPage.qml:251 qml/QueuePage.qml:91
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr ""
 
-#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
-#: qml/FeedListPage.qml:235 qml/QueuePage.qml:96
+#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:111
+#: qml/FeedListPage.qml:256 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
 msgstr ""
 
-#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
+#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:386
 #, kde-format
 msgid "No episodes available"
 msgstr ""
@@ -884,7 +884,7 @@ msgstr ""
 msgid "Show Error Log"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:32
+#: qml/FeedDetailsPage.qml:31
 #, kde-format
 msgid "Podcast Details"
 msgstr ""
@@ -900,39 +900,59 @@ msgstr ""
 msgid "Refresh Podcast"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:200
+#: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:263
+#: qml/FeedDetailsPage.qml:205
+#, kde-format
+msgctxt "@action:intoolbar Action to archive a podcast"
+msgid "Archive Podcast"
+msgstr ""
+
+#: qml/FeedDetailsPage.qml:224
+#, kde-format
+msgctxt "@action:intoolbar Action to restore an archived podcast"
+msgid "Restore Podcast"
+msgstr ""
+
+#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/FeedDetailsPage.qml:307
 #, kde-format
 msgid "Podcast URL:"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:283
+#: qml/FeedDetailsPage.qml:327
 #, kde-format
 msgid "Weblink:"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:346
 #, kde-format
 msgid "Subscribed since: %1"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:312
+#: qml/FeedDetailsPage.qml:356
 #, kde-format
 msgid "Last updated: %1"
 msgstr ""
 
-#: qml/FeedDetailsPage.qml:322
+#: qml/FeedDetailsPage.qml:366
 #, kde-format
 msgid "1 Episode"
 msgid_plural "%1 Episodes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/FeedDetailsPage.qml:322
+#: qml/FeedDetailsPage.qml:366
 #, kde-format
 msgid "1 Unplayed"
 msgid_plural "%1 Unplayed"
@@ -954,55 +974,81 @@ msgstr ""
 #: qml/FeedListGridView.qml:176
 #, kde-format
 msgctxt "@action:intoolbar"
-msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
+msgid "Archive Podcast"
+msgid_plural "Archive Podcasts"
 msgstr[0] ""
 msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
 
-#: qml/FeedListGridView.qml:195
+#: qml/FeedListGridView.qml:192
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Restore Podcast"
+msgid_plural "Restore Podcasts"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+
+#: qml/FeedListGridView.qml:224
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr ""
 
-#: qml/FeedListGridView.qml:209 qml/GenericEntryListView.qml:401
+#: qml/FeedListGridView.qml:238 qml/GenericEntryListView.qml:401
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
 msgstr ""
 
-#: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
+#: qml/FeedListPage.qml:27
+#, kde-format
+msgctxt "@title of page with list of archived podcast subscriptions"
+msgid "Archived Podcasts"
+msgstr ""
+
+#: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
 #, kde-format
 msgctxt "@title of page with list of podcast subscriptions"
 msgid "Subscriptions"
 msgstr ""
 
-#: qml/FeedListPage.qml:145 qml/QueuePage.qml:40
+#: qml/FeedListPage.qml:151 qml/QueuePage.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh All Podcasts"
 msgstr ""
 
-#: qml/FeedListPage.qml:151
+#: qml/FeedListPage.qml:158
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Add Podcast…"
 msgstr ""
 
-#: qml/FeedListPage.qml:160
+#: qml/FeedListPage.qml:166
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Archived podcasts"
+msgstr ""
+
+#: qml/FeedListPage.qml:178
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
 msgid "Sort"
 msgstr ""
 
-#: qml/FeedListPage.qml:162
+#: qml/FeedListPage.qml:180
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort subscriptions"
 msgstr ""
 
-#: qml/FeedListPage.qml:170
+#: qml/FeedListPage.qml:189
 #, kde-format
 msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
@@ -1010,67 +1056,67 @@ msgctxt ""
 msgid "Counter"
 msgstr ""
 
-#: qml/FeedListPage.qml:172
+#: qml/FeedListPage.qml:191
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
 msgstr ""
 
-#: qml/FeedListPage.qml:186
+#: qml/FeedListPage.qml:206
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Import Podcasts…"
 msgstr ""
 
-#: qml/FeedListPage.qml:192
+#: qml/FeedListPage.qml:212
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export Podcasts…"
 msgstr ""
 
-#: qml/FeedListPage.qml:221
+#: qml/FeedListPage.qml:242
 #, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search subscriptions…"
 msgstr ""
 
-#: qml/FeedListPage.qml:248
+#: qml/FeedListPage.qml:269
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Podcasts"
 msgstr ""
 
-#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#: qml/FeedListPage.qml:271 qml/FeedListPage.qml:279
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "OPML Files (*.opml)"
 msgstr ""
 
-#: qml/FeedListPage.qml:250
+#: qml/FeedListPage.qml:271
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "XML Files (*.xml)"
 msgstr ""
 
-#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#: qml/FeedListPage.qml:271 qml/FeedListPage.qml:279
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "All Files (*)"
 msgstr ""
 
-#: qml/FeedListPage.qml:256
+#: qml/FeedListPage.qml:277
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Podcasts"
 msgstr ""
 
-#: qml/FeedListPage.qml:281
+#: qml/FeedListPage.qml:303
 #, kde-format
 msgctxt "@info Placeholder message for empty podcast list"
 msgid "No podcasts added yet"
 msgstr ""
 
-#: qml/FeedListPage.qml:281
+#: qml/FeedListPage.qml:303
 #, kde-format
 msgctxt ""
 "@info Placeholder message for podcast list when no podcast matches the "
@@ -1078,19 +1124,19 @@ msgctxt ""
 msgid "No podcasts found"
 msgstr ""
 
-#: qml/FeedListPage.qml:282
+#: qml/FeedListPage.qml:304
 #, kde-format
 msgctxt "@info:tipoftheday"
 msgid "Get started by adding podcasts:"
 msgstr ""
 
-#: qml/FeedListPage.qml:299
+#: qml/FeedListPage.qml:321
 #, kde-format
 msgctxt "@action:button"
 msgid "Search Online"
 msgstr ""
 
-#: qml/FeedListPage.qml:326
+#: qml/FeedListPage.qml:348
 #, kde-format
 msgctxt "@action:button"
 msgid "Synchronize"
@@ -1316,7 +1362,7 @@ msgctxt "@title of dialog with app settings"
 msgid "Settings"
 msgstr ""
 
-#: qml/Main.qml:199
+#: qml/Main.qml:197
 #, kde-format
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
@@ -1324,7 +1370,7 @@ msgid_plural "Updated %2 of %1 Podcasts"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/Main.qml:223
+#: qml/Main.qml:221
 #, kde-format
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
@@ -1332,7 +1378,7 @@ msgid_plural "Moved %2 of %1 Files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/Main.qml:278
+#: qml/Main.qml:276
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
@@ -1431,6 +1477,67 @@ msgstr ""
 msgctxt "@info"
 msgid "Queue is empty"
 msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#, kde-format
+msgctxt "@title of dialog for deleting or archiving podcasts"
+msgid "Remove / Archive Podcast"
+msgid_plural "Remove / Archive Podcasts"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#, kde-format
+msgctxt "@info inside dialog box"
+msgid ""
+"Delete will completely remove all episodes, downloads, history and "
+"statistics related to the podcast."
+msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#, kde-format
+msgctxt "@info inside dialog box"
+msgid ""
+"Archive will hide the podcast and its episodes from the main lists and will "
+"stop retrieving updates. Existing downloads, play statuses and statistics "
+"will be kept."
+msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
+#, kde-format
+msgctxt "@action:button"
+msgid "Archive Podcast"
+msgid_plural "Archive Podcasts"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore Podcast"
+msgid_plural "Restore Podcasts"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format

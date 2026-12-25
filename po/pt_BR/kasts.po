@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 07:10-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -57,7 +57,7 @@ msgctxt ""
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: fetcher.cpp:227
+#: fetcher.cpp:228
 #, kde-format
 msgctxt "@info:status %1 is the error message"
 msgid "Error downloading media: %1"
@@ -327,63 +327,63 @@ msgstr "Sem conexão de rede"
 msgid "Database error"
 msgstr "Erro do banco de dados"
 
-#: models/feedsproxymodel.cpp:120
+#: models/feedsproxymodel.cpp:138
 #, kde-format
 msgctxt ""
 "@label:chooser Sort podcasts by decreasing number of unplayed episodes"
 msgid "Unplayed count: descending"
 msgstr "Contagem não reproduzida: decrescente"
 
-#: models/feedsproxymodel.cpp:122
+#: models/feedsproxymodel.cpp:140
 #, kde-format
 msgctxt ""
 "@label:chooser Sort podcasts by increasing number of unplayed episodes"
 msgid "Unplayed count: ascending"
 msgstr "Contagem não reproduzida: crescente"
 
-#: models/feedsproxymodel.cpp:124
+#: models/feedsproxymodel.cpp:142
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by decreasing number of new episodes"
 msgid "New count: descending"
 msgstr "Nova contagem: decrescente"
 
-#: models/feedsproxymodel.cpp:126
+#: models/feedsproxymodel.cpp:144
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by increasing number of new episodes"
 msgid "New count: ascending"
 msgstr "Nova contagem: crescente"
 
-#: models/feedsproxymodel.cpp:128
+#: models/feedsproxymodel.cpp:146
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by decreasing number of favorites"
 msgid "Favorite count: descending"
 msgstr "Contagem favorita: descendente"
 
-#: models/feedsproxymodel.cpp:130
+#: models/feedsproxymodel.cpp:148
 #, kde-format
 msgctxt "@label:chooser Sort podcasts by increasing number of favorites"
 msgid "Favorite count: ascending"
 msgstr "Contagem favorita: crescente"
 
-#: models/feedsproxymodel.cpp:132
+#: models/feedsproxymodel.cpp:150
 #, kde-format
 msgctxt "@label:chooser Sort podcasts titles alphabetically"
 msgid "Podcast title: A → Z"
 msgstr "Título do podcast: A → Z"
 
-#: models/feedsproxymodel.cpp:134
+#: models/feedsproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:chooser Sort podcasts titles in reverse alphabetical order"
 msgid "Podcast title: Z → A"
 msgstr "Título do podcast: Z → A"
 
-#: models/feedsproxymodel.cpp:164
+#: models/feedsproxymodel.cpp:182
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
 msgstr "Nenhum"
 
-#: models/feedsproxymodel.cpp:166
+#: models/feedsproxymodel.cpp:184
 #, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
@@ -391,19 +391,19 @@ msgctxt ""
 msgid "Automatic"
 msgstr "Automático"
 
-#: models/feedsproxymodel.cpp:168
+#: models/feedsproxymodel.cpp:186
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "Episódios não reproduzidos"
 
-#: models/feedsproxymodel.cpp:170
+#: models/feedsproxymodel.cpp:188
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
 msgstr "Novos episódios"
 
-#: models/feedsproxymodel.cpp:172
+#: models/feedsproxymodel.cpp:190
 #, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
@@ -682,7 +682,7 @@ msgstr "Episódio sem título"
 msgid "No episode loaded"
 msgstr "Nenhum episódio carregado"
 
-#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:138
+#: qml/DiscoverPage.qml:23 qml/FeedListPage.qml:143
 #: qml/KastsGlobalDrawer.qml:87
 #, kde-format
 msgctxt "@title of page allowing to search for new podcasts online"
@@ -695,15 +695,15 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Selecionar o provedor de pesquisa"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
 #, kde-format
 msgid "Subscribe"
 msgstr "Assinar"
 
-#: qml/DiscoverPage.qml:146 qml/FeedDetailsPage.qml:186
+#: qml/DiscoverPage.qml:147
 #, kde-format
-msgid "Subscribed"
-msgstr "Assinante"
+msgid "Remove Podcast"
+msgstr "Remover podcast"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -843,35 +843,35 @@ msgstr "Episódios"
 msgid "Refresh All Podcasts"
 msgstr "Atualizar todos os podcasts"
 
-#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:74
-#: qml/FeedListPage.qml:181
+#: qml/EpisodeListPage.qml:51 qml/FeedDetailsPage.qml:73
+#: qml/FeedListPage.qml:200
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Search"
 msgstr "Pesquisar"
 
-#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:97
+#: qml/EpisodeListPage.qml:81 qml/FeedDetailsPage.qml:96
 #, kde-format
 msgctxt "@label:textbox Placeholder text for episode search field"
 msgid "Search episodes…"
 msgstr "Pesquisar episódios…"
 
-#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:107
-#: qml/FeedListPage.qml:230 qml/QueuePage.qml:91
+#: qml/EpisodeListPage.qml:91 qml/FeedDetailsPage.qml:106
+#: qml/FeedListPage.qml:251 qml/QueuePage.qml:91
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
 msgstr ""
 "Modo de seleção: clique nos itens para selecioná-los ou desselecioná-los."
 
-#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:112
-#: qml/FeedListPage.qml:235 qml/QueuePage.qml:96
+#: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:111
+#: qml/FeedListPage.qml:256 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
 msgstr "Sair"
 
-#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:342
+#: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:386
 #, kde-format
 msgid "No episodes available"
 msgstr "Nenhum episódio disponível"
@@ -898,7 +898,7 @@ msgstr "Limpar todos os erros"
 msgid "Show Error Log"
 msgstr "Mostrar registro de erros"
 
-#: qml/FeedDetailsPage.qml:32
+#: qml/FeedDetailsPage.qml:31
 #, kde-format
 msgid "Podcast Details"
 msgstr "Detalhes do podcast"
@@ -914,39 +914,61 @@ msgstr "por %1"
 msgid "Refresh Podcast"
 msgstr "Atualizar podcast"
 
-#: qml/FeedDetailsPage.qml:200
+#: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
 msgstr "Mostrar detalhes"
 
-#: qml/FeedDetailsPage.qml:263
+#: qml/FeedDetailsPage.qml:205
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@action:intoolbar Action to archive a podcast"
+msgid "Archive Podcast"
+msgstr "Adicionar podcast"
+
+#: qml/FeedDetailsPage.qml:224
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar Action to restore an archived podcast"
+msgid "Restore Podcast"
+msgstr "Remover podcast"
+
+#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Remover podcast"
+msgstr[1] "Remover podcasts"
+
+#: qml/FeedDetailsPage.qml:307
 #, kde-format
 msgid "Podcast URL:"
 msgstr "URL do podcast:"
 
-#: qml/FeedDetailsPage.qml:283
+#: qml/FeedDetailsPage.qml:327
 #, kde-format
 msgid "Weblink:"
 msgstr "Link da web:"
 
-#: qml/FeedDetailsPage.qml:302
+#: qml/FeedDetailsPage.qml:346
 #, kde-format
 msgid "Subscribed since: %1"
 msgstr "Inscrito desde: %1"
 
-#: qml/FeedDetailsPage.qml:312
+#: qml/FeedDetailsPage.qml:356
 #, kde-format
 msgid "Last updated: %1"
 msgstr "Última atualização: %1"
 
-#: qml/FeedDetailsPage.qml:322
+#: qml/FeedDetailsPage.qml:366
 #, kde-format
 msgid "1 Episode"
 msgid_plural "%1 Episodes"
 msgstr[0] "1 Episódio"
 msgstr[1] "%1 Episódios"
 
-#: qml/FeedDetailsPage.qml:322
+#: qml/FeedDetailsPage.qml:366
 #, kde-format
 msgid "1 Unplayed"
 msgid_plural "%1 Unplayed"
@@ -966,57 +988,83 @@ msgid "Deselect All"
 msgstr "Desmarcar tudo"
 
 #: qml/FeedListGridView.qml:176
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
 msgctxt "@action:intoolbar"
-msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
+msgid "Archive Podcast"
+msgid_plural "Archive Podcasts"
+msgstr[0] "Adicionar podcast"
+msgstr[1] "Adicionar podcast"
+
+#: qml/FeedListGridView.qml:192
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar"
+#| msgid "Remove Podcast"
+#| msgid_plural "Remove Podcasts"
+msgctxt "@action:intoolbar"
+msgid "Restore Podcast"
+msgid_plural "Restore Podcasts"
 msgstr[0] "Remover podcast"
 msgstr[1] "Remover podcasts"
 
-#: qml/FeedListGridView.qml:195
+#: qml/FeedListGridView.qml:224
 #, kde-format
 msgctxt "@action:intoolbar Open view with more podcast details"
 msgid "Podcast Details"
 msgstr "Detalhes do podcast"
 
-#: qml/FeedListGridView.qml:209 qml/GenericEntryListView.qml:401
+#: qml/FeedListGridView.qml:238 qml/GenericEntryListView.qml:401
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
 msgstr "Entrar no modo de seleção"
 
-#: qml/FeedListPage.qml:24 qml/KastsGlobalDrawer.qml:97
+#: qml/FeedListPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@title of page with list of archived podcast subscriptions"
+msgid "Archived Podcasts"
+msgstr "Adicionar podcast"
+
+#: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
 #, kde-format
 msgctxt "@title of page with list of podcast subscriptions"
 msgid "Subscriptions"
 msgstr "Assinaturas"
 
-#: qml/FeedListPage.qml:145 qml/QueuePage.qml:40
+#: qml/FeedListPage.qml:151 qml/QueuePage.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh All Podcasts"
 msgstr "Atualizar todos os podcasts"
 
-#: qml/FeedListPage.qml:151
+#: qml/FeedListPage.qml:158
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Add Podcast…"
 msgstr "Adicionar podcast…"
 
-#: qml/FeedListPage.qml:160
+#: qml/FeedListPage.qml:166
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@action:intoolbar"
+msgid "Archived podcasts"
+msgstr "Adicionar podcast"
+
+#: qml/FeedListPage.qml:178
 #, kde-format
 msgctxt "@action:intoolbar Open menu with options to sort subscriptions"
 msgid "Sort"
 msgstr "Ordenar"
 
-#: qml/FeedListPage.qml:162
+#: qml/FeedListPage.qml:180
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select how to sort subscriptions"
 msgstr "Selecione como ordenar as assinaturas"
 
-#: qml/FeedListPage.qml:170
+#: qml/FeedListPage.qml:189
 #, kde-format
 msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
@@ -1024,67 +1072,67 @@ msgctxt ""
 msgid "Counter"
 msgstr "Contador"
 
-#: qml/FeedListPage.qml:172
+#: qml/FeedListPage.qml:191
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
 msgstr "Selecione qual número exibir no contador"
 
-#: qml/FeedListPage.qml:186
+#: qml/FeedListPage.qml:206
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Import Podcasts…"
 msgstr "Importar podcasts…"
 
-#: qml/FeedListPage.qml:192
+#: qml/FeedListPage.qml:212
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export Podcasts…"
 msgstr "Exportar podcasts…"
 
-#: qml/FeedListPage.qml:221
+#: qml/FeedListPage.qml:242
 #, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search subscriptions…"
 msgstr "Pesquisar assinaturas…"
 
-#: qml/FeedListPage.qml:248
+#: qml/FeedListPage.qml:269
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Podcasts"
 msgstr "Importar podcasts"
 
-#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#: qml/FeedListPage.qml:271 qml/FeedListPage.qml:279
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "OPML Files (*.opml)"
 msgstr "Arquivos OPML (*.opml)"
 
-#: qml/FeedListPage.qml:250
+#: qml/FeedListPage.qml:271
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "XML Files (*.xml)"
 msgstr "Arquivos XML (*.xml)"
 
-#: qml/FeedListPage.qml:250 qml/FeedListPage.qml:258
+#: qml/FeedListPage.qml:271 qml/FeedListPage.qml:279
 #, kde-format
 msgctxt "@label:listbox File filter option in file dialog"
 msgid "All Files (*)"
 msgstr "Todos os arquivos (*)"
 
-#: qml/FeedListPage.qml:256
+#: qml/FeedListPage.qml:277
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Podcasts"
 msgstr "Exportar podcasts"
 
-#: qml/FeedListPage.qml:281
+#: qml/FeedListPage.qml:303
 #, kde-format
 msgctxt "@info Placeholder message for empty podcast list"
 msgid "No podcasts added yet"
 msgstr "Nenhum podcast adicionado ainda"
 
-#: qml/FeedListPage.qml:281
+#: qml/FeedListPage.qml:303
 #, kde-format
 msgctxt ""
 "@info Placeholder message for podcast list when no podcast matches the "
@@ -1092,19 +1140,19 @@ msgctxt ""
 msgid "No podcasts found"
 msgstr "Nenhum podcast encontrado"
 
-#: qml/FeedListPage.qml:282
+#: qml/FeedListPage.qml:304
 #, kde-format
 msgctxt "@info:tipoftheday"
 msgid "Get started by adding podcasts:"
 msgstr "Comece adicionando novo podcast:"
 
-#: qml/FeedListPage.qml:299
+#: qml/FeedListPage.qml:321
 #, kde-format
 msgctxt "@action:button"
 msgid "Search Online"
 msgstr "Pesquisar online"
 
-#: qml/FeedListPage.qml:326
+#: qml/FeedListPage.qml:348
 #, kde-format
 msgctxt "@action:button"
 msgid "Synchronize"
@@ -1329,7 +1377,7 @@ msgctxt "@title of dialog with app settings"
 msgid "Settings"
 msgstr "Configurações"
 
-#: qml/Main.qml:199
+#: qml/Main.qml:197
 #, kde-format
 msgctxt "Number of Updated Podcasts"
 msgid "Updated %2 of %1 Podcast"
@@ -1337,7 +1385,7 @@ msgid_plural "Updated %2 of %1 Podcasts"
 msgstr[0] "Atualizando %2 de %1 podcast"
 msgstr[1] "Atualizando %2 de %1 podcasts"
 
-#: qml/Main.qml:223
+#: qml/Main.qml:221
 #, kde-format
 msgctxt "Number of Moved Files"
 msgid "Moved %2 of %1 File"
@@ -1345,7 +1393,7 @@ msgid_plural "Moved %2 of %1 Files"
 msgstr[0] "Movido %2 de %1 arquivo"
 msgstr[1] "Movido %2 de %1 arquivos"
 
-#: qml/Main.qml:278
+#: qml/Main.qml:276
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
@@ -1445,6 +1493,59 @@ msgstr "Tempo restante"
 msgctxt "@info"
 msgid "Queue is empty"
 msgstr "A fila está vazia"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@title of dialog for deleting or archiving podcasts"
+msgid "Remove / Archive Podcast"
+msgid_plural "Remove / Archive Podcasts"
+msgstr[0] "Remover podcast"
+msgstr[1] "Remover podcast"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#, kde-format
+msgctxt "@info inside dialog box"
+msgid ""
+"Delete will completely remove all episodes, downloads, history and "
+"statistics related to the podcast."
+msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#, kde-format
+msgctxt "@info inside dialog box"
+msgid ""
+"Archive will hide the podcast and its episodes from the main lists and will "
+"stop retrieving updates. Existing downloads, play statuses and statistics "
+"will be kept."
+msgstr ""
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Remover podcast"
+msgstr[1] "Remover podcast"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
+#, fuzzy, kde-format
+#| msgid "Add Podcast"
+msgctxt "@action:button"
+msgid "Archive Podcast"
+msgid_plural "Archive Podcasts"
+msgstr[0] "Adicionar podcast"
+msgstr[1] "Adicionar podcast"
+
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button"
+msgid "Restore Podcast"
+msgid_plural "Restore Podcasts"
+msgstr[0] "Remover podcast"
+msgstr[1] "Remover podcast"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2758,8 +2859,8 @@ msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Erro ao recuperar o podcast: %1; erro: %2"
 
-#~ msgid "Remove Podcast"
-#~ msgstr "Remover podcast"
+#~ msgid "Subscribed"
+#~ msgstr "Assinante"
 
 #~ msgctxt ""
 #~ "@action:button button next to search field to search for new podcasts"
@@ -2781,9 +2882,6 @@ msgstr "Erro ao recuperar o podcast: %1; erro: %2"
 #~ msgctxt "@title:menu Category in settings"
 #~ msgid "General"
 #~ msgstr "Geral"
-
-#~ msgid "Add Podcast"
-#~ msgstr "Adicionar podcast"
 
 #~ msgctxt ""
 #~ "%1 and %2 are feed author names, used when there are exactly two authors"
