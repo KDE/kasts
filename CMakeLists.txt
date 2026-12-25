@@ -114,7 +114,7 @@ set_package_properties(Qt6Keychain PROPERTIES
 )
 
 if(ANDROID)
-    find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS CorePrivate Svg)
+    find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS CorePrivate)
     find_package(OpenSSL REQUIRED)
     find_package(SQLite3)
     find_package(ZLIB)
