@@ -1052,7 +1052,7 @@
           <li xml:lang="ia">Verificas de rete perconnexiones a consumo pote ora esser completemente dishabilitate.</li>
           <li xml:lang="it">Ora è possibile disattivare completamente i controlli di rete per le connessioni a consumo.</li>
           <li xml:lang="ka">ახლა უკვე შესაძლებელია შეზღუდული კავშირებისთვის ქსელის შემოწმების სრულად გათიშვა.</li>
-          <li xml:lang="lv">Tīkla pārbaudes limitētiem savienojumiem tagad var pilnībā izslēgt.</li>
+          <li xml:lang="lv">Tīkla pārbaudes mērītiem savienojumiem tagad var pilnībā izslēgt.</li>
           <li xml:lang="nl">Netwerkcontroles voor verbindingen met datalimiet kunnen nu volledig worden uitgeschakeld.</li>
           <li xml:lang="pt-BR">Agora é possível desativar completamente as verificações de rede para conexões com tarifação limitada.</li>
           <li xml:lang="ru">Проверку сетевых подключений с тарификацией теперь можно полностью отключить;</li>
@@ -1201,7 +1201,7 @@
           <li xml:lang="ia">Le menu de preferentias esseva portate al nove componentes de forma.</li>
           <li xml:lang="it">Il menu delle impostazioni è stato trasferito ai nuovi componenti del modulo.</li>
           <li xml:lang="ka">მორგების მენიუ გადმოტანილია ახალი ფორმის კომპონენტებში.</li>
-          <li xml:lang="lv">Iestatījumu izvēlne ir pārnesta uz jaunajiem formu komponentiem.</li>
+          <li xml:lang="lv">Iestatījumu izvēlne ir pārnesta uz jaunajiem veidlapu komponentiem.</li>
           <li xml:lang="nl">Het instellingenmenu is overgezet naar de nieuwe formuliercomponenten.</li>
           <li xml:lang="pt-BR">O menu de configurações foi adaptado para os novos componentes do formulário.</li>
           <li xml:lang="ru">Меню настроек переведено на новые компоненты форм;</li>
@@ -2078,7 +2078,7 @@
           <li xml:lang="ia">Preferentias per permitter/non permitter accesso de rete sur connexione a consumo.</li>
           <li xml:lang="it">Impostazioni per consentire/non consentire l'accesso alla rete sulle connessioni a consumo.</li>
           <li xml:lang="ka">დაემატა პარამეტრები შეზღუდული კავშირის დროს ქსელზე წვდომის ნებართვის მისაცემად ან ასაკრძალად.</li>
-          <li xml:lang="lv">Iestatījumi, kas atļauj vai aizliedz tīkla piekļuvi limitētos savienojumos.</li>
+          <li xml:lang="lv">Iestatījumi, kas atļauj vai aizliedz tīkla piekļuvi mērītos savienojumos.</li>
           <li xml:lang="nl">Instellingen om netwerktoegang op verbindingen met datalimiet toe te staan/te weigeren.</li>
           <li xml:lang="pt-BR">Configurações para permitir/bloquear o acesso à rede em conexões limitadas.</li>
           <li xml:lang="ru">Настройки разрешения/запрета сетевого доступа при учёте трафика;</li>
