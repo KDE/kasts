@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 17:55+0100\n"
+"PO-Revision-Date: 2026-12-25 23:25+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -1505,6 +1505,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"Verwijderen zal alle afleveringen, downloads, geschiedenis en statistieken "
+"met betrekking tot de podcast volledig wissen."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1514,6 +1516,9 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Archiveren verbergt de podcast en de bijbehorende afleveringen in de "
+"hoofdlijsten en stopt het ophalen van updates. Bestaande downloads, "
+"afspeelstatussen en statistieken blijven behouden."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
 #, fuzzy, kde-format

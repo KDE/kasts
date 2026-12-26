@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 07:47+0200\n"
+"PO-Revision-Date: 2026-12-25 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -916,18 +916,16 @@ msgid "Show Details"
 msgstr "Показать подробности"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Добавить подкаст"
+msgstr "Архивировать подкаст"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Удалить подкаст"
+msgstr "Восстановить подкаст"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -990,28 +988,24 @@ msgid "Deselect All"
 msgstr "Отменить выбор"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Добавить подкаст"
-msgstr[1] "Добавить подкаст"
-msgstr[2] "Добавить подкаст"
-msgstr[3] "Добавить подкаст"
+msgstr[0] "Архивировать подкасты"
+msgstr[1] "Архивировать подкасты"
+msgstr[2] "Архивировать подкасты"
+msgstr[3] "Архивировать подкаст"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Удалить подкасты"
-msgstr[1] "Удалить подкасты"
-msgstr[2] "Удалить подкасты"
-msgstr[3] "Удалить подкаст"
+msgstr[0] "Восстановить подкасты"
+msgstr[1] "Восстановить подкасты"
+msgstr[2] "Восстановить подкасты"
+msgstr[3] "Восстановить подкаст"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1026,11 +1020,10 @@ msgid "Enter Selection Mode"
 msgstr "Перейти в режим выбора"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Добавить подкаст"
+msgstr "Подкасты в архиве"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1052,11 +1045,10 @@ msgid "Add Podcast…"
 msgstr "Добавить подкаст…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "Добавить подкаст"
+msgstr "Подкасты в архиве"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1510,15 +1502,14 @@ msgid "Queue is empty"
 msgstr "Очередь пуста"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Удалить подкаст"
-msgstr[1] "Удалить подкаст"
-msgstr[2] "Удалить подкаст"
-msgstr[3] "Удалить подкаст"
+msgstr[0] "Удаление или архивирование подкастов"
+msgstr[1] "Удаление или архивирование подкастов"
+msgstr[2] "Удаление или архивирование подкастов"
+msgstr[3] "Удаление или архивирование подкаста"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1527,6 +1518,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"При удалении будут безвозвратно удалены все выпуски, загруженные файлы, "
+"история и статистика подкаста."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1536,39 +1529,39 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"При архивировании подкаст и его выпуски будут скрыты из основных списков, а "
+"обновления перестанут загружаться. Загруженные файлы, состояние "
+"прослушивания и статистика сохранятся."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Удалить подкаст"
-msgstr[1] "Удалить подкаст"
-msgstr[2] "Удалить подкаст"
+msgstr[0] "Удалить подкасты"
+msgstr[1] "Удалить подкасты"
+msgstr[2] "Удалить подкасты"
 msgstr[3] "Удалить подкаст"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Добавить подкаст"
-msgstr[1] "Добавить подкаст"
-msgstr[2] "Добавить подкаст"
-msgstr[3] "Добавить подкаст"
+msgstr[0] "Архивировать подкасты"
+msgstr[1] "Архивировать подкасты"
+msgstr[2] "Архивировать подкасты"
+msgstr[3] "Архивировать подкаст"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Удалить подкаст"
-msgstr[1] "Удалить подкаст"
-msgstr[2] "Удалить подкаст"
-msgstr[3] "Удалить подкаст"
+msgstr[0] "Восстановить подкасты"
+msgstr[1] "Восстановить подкасты"
+msgstr[2] "Восстановить подкасты"
+msgstr[3] "Восстановить подкаст"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format

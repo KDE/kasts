@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 07:10-0300\n"
+"PO-Revision-Date: 2026-12-25 04:59-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -920,18 +920,16 @@ msgid "Show Details"
 msgstr "Mostrar detalhes"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Adicionar podcast"
+msgstr "Arquivar podcast"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Remover podcast"
+msgstr "Restaurar podcast"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -988,24 +986,20 @@ msgid "Deselect All"
 msgstr "Desmarcar tudo"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Adicionar podcast"
-msgstr[1] "Adicionar podcast"
+msgstr[0] "Arquivar podcast"
+msgstr[1] "Arquivar podcasts"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Remover podcast"
-msgstr[1] "Remover podcasts"
+msgstr[0] "Restaurar podcast"
+msgstr[1] "Restaurar podcasts"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1020,11 +1014,10 @@ msgid "Enter Selection Mode"
 msgstr "Entrar no modo de seleção"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Adicionar podcast"
+msgstr "Podcasts arquivados"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1046,11 +1039,10 @@ msgid "Add Podcast…"
 msgstr "Adicionar podcast…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "Adicionar podcast"
+msgstr "Podcasts arquivados"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1495,13 +1487,12 @@ msgid "Queue is empty"
 msgstr "A fila está vazia"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Remover podcast"
-msgstr[1] "Remover podcast"
+msgstr[0] "Remover / Arquivar podcast"
+msgstr[1] "Remover / Arquivar podcasts"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1510,6 +1501,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"A opção de excluir removerá completamente todos os episódios, downloads, "
+"histórico e estatísticas relacionados ao podcast."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1519,33 +1512,33 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Arquivar ocultará o podcast e seus episódios das listas principais e "
+"interromperá a busca por atualizações. Os downloads já realizados, o status "
+"de reprodução e as estatísticas serão mantidos."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Remover podcast"
-msgstr[1] "Remover podcast"
+msgstr[1] "Remover podcasts"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Adicionar podcast"
-msgstr[1] "Adicionar podcast"
+msgstr[0] "Arquivar podcast"
+msgstr[1] "Arquivar podcasts"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Remover podcast"
-msgstr[1] "Remover podcast"
+msgstr[0] "Restaurar podcast"
+msgstr[1] "Restaurar podcasts"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format

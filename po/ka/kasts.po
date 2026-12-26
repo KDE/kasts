@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 06:27+0100\n"
+"PO-Revision-Date: 2026-12-25 07:51+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -916,18 +916,16 @@ msgid "Show Details"
 msgstr "დეტალების ჩვენება"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "პოდკასტის დამატება"
+msgstr "პოდკასტის დაარქივება"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "პოდკასტის წაშლა"
+msgstr "პოდკასტის აღდგენა"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -984,24 +982,20 @@ msgid "Deselect All"
 msgstr "მონიშვნის მოხსნა"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "პოდკასტის დამატება"
-msgstr[1] "პოდკასტის დამატება"
+msgstr[0] "პოდკასტის დაარქივება"
+msgstr[1] "პოდკასტების დაარქივება"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "პოდკასტის წაშლა"
-msgstr[1] "პოდკასტების წაშლა"
+msgstr[0] "პოდკასტის აღდგენა"
+msgstr[1] "პოდკასტების აღდგენა"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1016,11 +1010,10 @@ msgid "Enter Selection Mode"
 msgstr "გადასვლა მონიშვნის რეჟიმში"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "პოდკასტის დამატება"
+msgstr "დაარქივებული პოდკასტები"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1042,11 +1035,10 @@ msgid "Add Podcast…"
 msgstr "პოდკასტის დამატება…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "პოდკასტის დამატება"
+msgstr "დაარქივებული პოდკასტები"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1490,13 +1482,12 @@ msgid "Queue is empty"
 msgstr "რიგი ცარიელია"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "პოდკასტის წაშლა"
-msgstr[1] "პოდკასტის წაშლა"
+msgstr[0] "პოდკასტის წაშლა / დაარქივება"
+msgstr[1] "პოდკასტების წაშლა / დაარქივება"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1505,6 +1496,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"წაშლა მთლიანად წაშლის ამ პოდკასტთან დაკავშირებულ ყველა ეპიზოდს, გადმოწერას, "
+"ისტორიას და სტატისტიკას."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1514,33 +1507,33 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"დაარქივება წაშლის პოდკასტს და მის ყველა ეპიზოდს მთავარი სიებიდან და შეწყვეტს "
+"განახლებების მიღებას. არსებული გადმოწერები, დაკვრის სტატუსები და სტატისტიკა "
+"შენარჩუნდება."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "პოდკასტის წაშლა"
-msgstr[1] "პოდკასტის წაშლა"
+msgstr[1] "პოდკასტების წაშლა"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "პოდკასტის დამატება"
-msgstr[1] "პოდკასტის დამატება"
+msgstr[0] "პოდკასტის დაარქივება"
+msgstr[1] "პოდკასტის დაარქივება"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "პოდკასტის წაშლა"
-msgstr[1] "პოდკასტის წაშლა"
+msgstr[0] "პოდკასტის აღდგენა"
+msgstr[1] "პოდკასტების აღდგენა"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 10:10+0100\n"
+"PO-Revision-Date: 2026-12-25 08:19+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -918,18 +918,16 @@ msgid "Show Details"
 msgstr "Prikaži podrobnosti"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Dodaj spletno oddajo"
+msgstr "Arhiviraj spletno oddajo"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Odstrani spletno oddajo"
+msgstr "Obnovi spletno oddajo"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -992,28 +990,24 @@ msgid "Deselect All"
 msgstr "Prekliči izbor vseh"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Dodaj spletno oddajo"
-msgstr[1] "Dodaj spletno oddajo"
-msgstr[2] "Dodaj spletno oddajo"
-msgstr[3] "Dodaj spletno oddajo"
+msgstr[0] "Arhiviraj spletne oddaje"
+msgstr[1] "Arhiviraj spletno oddajo"
+msgstr[2] "Arhiviraj spletni oddaji"
+msgstr[3] "Arhiviraj spletne oddaje"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Odstrani spletne oddaje"
-msgstr[1] "Odstrani spletno oddajo"
+msgstr[0] "Obnovi spletne oddaje"
+msgstr[1] "Obnovi spletno oddajo"
 msgstr[2] "Odstrani spletni oddaji"
-msgstr[3] "Odstrani spletne oddaje"
+msgstr[3] "Obnovi spletne oddaje"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1028,11 +1022,10 @@ msgid "Enter Selection Mode"
 msgstr "Vstopi v način izbiranja"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Dodaj spletno oddajo"
+msgstr "Arhivirane spletne oddaje"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1054,11 +1047,10 @@ msgid "Add Podcast…"
 msgstr "Dodaj spletno oddajo …"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "Dodaj spletno oddajo"
+msgstr "Arhivirane spletne oddaje"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1512,15 +1504,14 @@ msgid "Queue is empty"
 msgstr "Čakalna vrsta je prazna"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Odstrani spletno oddajo"
-msgstr[1] "Odstrani spletno oddajo"
-msgstr[2] "Odstrani spletno oddajo"
-msgstr[3] "Odstrani spletno oddajo"
+msgstr[0] "Odstrani / Arhiviraj spletne oddaje"
+msgstr[1] "Odstrani / Arhiviraj spletno oddajo"
+msgstr[2] "Odstrani / Arhiviraj spletni oddaji"
+msgstr[3] "Odstrani / Arhiviraj spletne oddaje"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1529,6 +1520,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"Z izbrisom bodo trajno odstranjene vse epizode, prenosi, zgodovina in "
+"statistika, povezani s spletno oddajo."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1538,39 +1531,39 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Arhiviranje bo skrilo spletno oddajo in njene epizode na glavnih seznamih "
+"ter ustavilo pridobivanje posodobitev. Obstoječi prenosi, statusi "
+"predvajanja in statistika bodo ohranjeni."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Odstrani spletno oddajo"
+msgstr[0] "Odstrani spletne oddaje"
 msgstr[1] "Odstrani spletno oddajo"
-msgstr[2] "Odstrani spletno oddajo"
-msgstr[3] "Odstrani spletno oddajo"
+msgstr[2] "Odstrani spletni oddaji"
+msgstr[3] "Odstrani spletne oddaje"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Dodaj spletno oddajo"
-msgstr[1] "Dodaj spletno oddajo"
-msgstr[2] "Dodaj spletno oddajo"
-msgstr[3] "Dodaj spletno oddajo"
+msgstr[0] "Arhiviraj spletne oddaje"
+msgstr[1] "Arhiviraj spletno oddajo"
+msgstr[2] "Arhiviraj spletni oddaji"
+msgstr[3] "Arhiviraj spletne oddaje"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Odstrani spletno oddajo"
-msgstr[1] "Odstrani spletno oddajo"
-msgstr[2] "Odstrani spletno oddajo"
-msgstr[3] "Odstrani spletno oddajo"
+msgstr[0] "Obnovi spletne oddaje"
+msgstr[1] "Obnovi spletno oddajo"
+msgstr[2] "Obnovi spletni oddaji"
+msgstr[3] "Obnovi spletne oddaje"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format

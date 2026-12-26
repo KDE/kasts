@@ -32,7 +32,7 @@ msgstr "rprieditis@gmail.com"
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
-msgstr "Straumēt limitētā savienojumā nav atļauts epizodei: %1"
+msgstr "Straumēt mērītā savienojumā nav atļauts epizodei: %1"
 
 #: audiomanager.cpp:509
 #, kde-format
@@ -287,7 +287,7 @@ msgstr "Multivides lejupielādes kļūda"
 #: models/errorlogmodel.cpp:116
 #, kde-format
 msgid "Update not allowed on metered connection"
-msgstr "Atjaunināt limitētā savienojumā nav atļauts"
+msgstr "Atjaunināt mērītā savienojumā nav atļauts"
 
 #: models/errorlogmodel.cpp:118
 #, kde-format
@@ -312,7 +312,7 @@ msgstr "Kļūda, sinhronizējot plūsmas un/vai epizožu statusu"
 #: models/errorlogmodel.cpp:126
 #, kde-format
 msgid "Streaming not allowed on metered connection"
-msgstr "Straumēt limitētā savienojumā nav atļauts"
+msgstr "Straumēt mērītā savienojumā nav atļauts"
 
 #: models/errorlogmodel.cpp:128
 #, kde-format
@@ -450,7 +450,7 @@ msgstr "Nodaļas"
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast updates are currently not allowed on metered connections"
-msgstr "Raidierakstu atjaunināšana limitētos savienojumos pašlaik nav atļauta"
+msgstr "Raidierakstu atjaunināšana mērītos savienojumos pašlaik nav atļauta"
 
 #: qml/ConnectionCheckAction.qml:56
 #, kde-format
@@ -1403,7 +1403,7 @@ msgstr[2] "Pārvietotas %2 no %1 datnēm"
 #, kde-format
 msgctxt "@info:status"
 msgid "Podcast downloads are currently not allowed on metered connections"
-msgstr "Raidierakstu lejupielāde limitētos savienojumos pašlaik nav atļauta"
+msgstr "Raidierakstu lejupielāde mērītos savienojumos pašlaik nav atļauta"
 
 #: qml/Mobile/MobilePlayerControls.qml:36
 #, kde-format
@@ -1938,7 +1938,7 @@ msgstr "Ieslēgt tīkla savienojuma pārbaudes"
 #, kde-format
 msgctxt "@title Form header for settings related to metered connections"
 msgid "On metered connections"
-msgstr "Limitētos savienojumos"
+msgstr "Mērītos savienojumos"
 
 #: qml/Settings/NetworkSettingsPage.qml:74
 #, kde-format
@@ -2213,7 +2213,7 @@ msgstr "Konts"
 msgctxt ""
 "@info:status Shows which sync account and sync server the user is logged into"
 msgid "Logged into account “%1” on server “%2”"
-msgstr "Pieteicies kontā „%1“ serverī „%2“"
+msgstr "Pierakstījies kontā „%1“ serverī „%2“"
 
 #: qml/Settings/SynchronizationSettingsPage.qml:38
 #, kde-format
@@ -2231,7 +2231,7 @@ msgstr "Izrakstīties"
 #, kde-format
 msgctxt "@action:button"
 msgid "Login"
-msgstr "Pieteikties"
+msgstr "Pierakstīties"
 
 #: qml/Settings/SynchronizationSettingsPage.qml:52
 #, kde-format
@@ -2369,7 +2369,7 @@ msgstr "Sinhronizēt ar GPodder Nextcloud lietotni"
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Sync Login Credentials"
-msgstr "Sinhronizācijas pieteikšanās dati"
+msgstr "Sinhronizācijas pierakstīšanās dati"
 
 #: qml/Settings/SynchronizationSettingsPage.qml:329
 #, kde-format
@@ -2399,7 +2399,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label argument is a weblink"
 msgid "If you don't already have an account, you should first create one at %1"
-msgstr "Ja Jums vēl nav konta, vispirms izveidojiet to vietnē %1"
+msgstr "Ja jums vēl nav konta, vispirms izveidojiet to vietnē %1"
 
 #: qml/Settings/SynchronizationSettingsPage.qml:351
 #, kde-format
@@ -2761,7 +2761,7 @@ msgstr "Sinhronizācija beidzās ar kļūdu"
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Download of episode %1 not allowed on metered connection"
-msgstr "Epizodes %1 lejupielāde limitētā savienojumā nav atļauta"
+msgstr "Epizodes %1 lejupielāde mērītā savienojumā nav atļauta"
 
 #: utils/enclosuredownloadjob.cpp:68
 #, kde-format
@@ -2865,6 +2865,3 @@ msgstr "Iziet"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Kļūda, iegūstot raidierakstu: %1; kļūda: %2"
-
-#~ msgid "Subscribed"
-#~ msgstr "Abonēts"

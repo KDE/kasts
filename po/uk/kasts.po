@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 19:06+0200\n"
+"PO-Revision-Date: 2026-12-25 14:27+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -922,18 +922,16 @@ msgid "Show Details"
 msgstr "Показати подробиці"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Додати трансляцію"
+msgstr "Архівувати трансляцію"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Вилучити трансляцію"
+msgstr "Відновити трансляцію"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -996,28 +994,24 @@ msgid "Deselect All"
 msgstr "Зняти позначення з усіх"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Додати трансляцію"
-msgstr[1] "Додати трансляцію"
-msgstr[2] "Додати трансляцію"
-msgstr[3] "Додати трансляцію"
+msgstr[0] "Архівувати трансляції"
+msgstr[1] "Архівувати трансляції"
+msgstr[2] "Архівувати трансляції"
+msgstr[3] "Архівувати трансляцію"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Вилучити трансляції"
-msgstr[1] "Вилучити трансляції"
-msgstr[2] "Вилучити трансляції"
-msgstr[3] "Вилучити трансляцію"
+msgstr[0] "Відновити трансляції"
+msgstr[1] "Відновити трансляції"
+msgstr[2] "Відновити трансляції"
+msgstr[3] "Відновити трансляцію"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1032,11 +1026,10 @@ msgid "Enter Selection Mode"
 msgstr "Увійти до режиму позначення"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Додати трансляцію"
+msgstr "Архівовані трансляції"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1058,11 +1051,10 @@ msgid "Add Podcast…"
 msgstr "Додати трансляцію"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "Додати трансляцію"
+msgstr "Архівовані трансляції"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1518,15 +1510,14 @@ msgid "Queue is empty"
 msgstr "Черга порожня"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Вилучити трансляцію"
-msgstr[1] "Вилучити трансляцію"
-msgstr[2] "Вилучити трансляцію"
-msgstr[3] "Вилучити трансляцію"
+msgstr[0] "Вилучити або архівувати трансляції"
+msgstr[1] "Вилучити або архівувати трансляції"
+msgstr[2] "Вилучити або архівувати трансляції"
+msgstr[3] "Вилучити або архівувати трансляцію"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1535,6 +1526,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"Вилучення призведе до вилучення всіх епізодів, отриманих даних, журналу і "
+"статистики, які пов'язано із трансляцією."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1544,39 +1537,39 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Архівування приховає трансляцію і її епізоди з основних списків і зупинить "
+"отримання оновлень. Наявні отримані дані, стан відтворення і статистичні "
+"дані будуть збережені."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Вилучити трансляцію"
-msgstr[1] "Вилучити трансляцію"
-msgstr[2] "Вилучити трансляцію"
+msgstr[0] "Вилучити трансляції"
+msgstr[1] "Вилучити трансляції"
+msgstr[2] "Вилучити трансляції"
 msgstr[3] "Вилучити трансляцію"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Додати трансляцію"
-msgstr[1] "Додати трансляцію"
-msgstr[2] "Додати трансляцію"
-msgstr[3] "Додати трансляцію"
+msgstr[0] "Архівувати трансляції"
+msgstr[1] "Архівувати трансляції"
+msgstr[2] "Архівувати трансляції"
+msgstr[3] "Архівувати трансляцію"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Вилучити трансляцію"
-msgstr[1] "Вилучити трансляцію"
-msgstr[2] "Вилучити трансляцію"
-msgstr[3] "Вилучити трансляцію"
+msgstr[0] "Відновити трансляції"
+msgstr[1] "Відновити трансляції"
+msgstr[2] "Відновити трансляції"
+msgstr[3] "Відновити трансляцію"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
