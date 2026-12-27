@@ -689,10 +689,7 @@ msgid "Subscribe"
 msgstr "订阅"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgid "Remove Podcast"
 msgstr "移除播客"
 
@@ -910,22 +907,16 @@ msgid "Show Details"
 msgstr "显示详情"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "移除播客"
+msgstr ""
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "移除播客"
+msgstr ""
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -979,24 +970,18 @@ msgid "Deselect All"
 msgstr "全部不选"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1011,12 +996,10 @@ msgid "Enter Selection Mode"
 msgstr ""
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Add Podcast…"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "添加播客..."
+msgstr ""
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1478,14 +1461,11 @@ msgid "Queue is empty"
 msgstr "播放列表为空"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1505,34 +1485,25 @@ msgid ""
 msgstr ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2819,6 +2790,3 @@ msgstr ""
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr ""
-
-#~ msgid "Subscribed"
-#~ msgstr "已订阅"

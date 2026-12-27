@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-25 23:25+0100\n"
+"PO-Revision-Date: 2026-12-26 09:48+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -915,18 +915,16 @@ msgid "Show Details"
 msgstr "Details tonen"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Podcast toevoegen"
+msgstr "Podcast archiveren"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Podcast verwijderen"
+msgstr "Podcast herstellen"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -983,24 +981,20 @@ msgid "Deselect All"
 msgstr "Alles deselecteren"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Podcast toevoegen"
-msgstr[1] "Podcast toevoegen"
+msgstr[0] "Podcast archiveren"
+msgstr[1] "Podcasts archiveren"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Podcast verwijderen"
-msgstr[1] "Podcast verwijderen"
+msgstr[0] "Podcast herstellen"
+msgstr[1] "Podcasts herstellen"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1015,11 +1009,10 @@ msgid "Enter Selection Mode"
 msgstr "Selectiemodus ingaan"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Podcast toevoegen"
+msgstr "Gearchiveerde podcasts"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1041,11 +1034,10 @@ msgid "Add Podcast…"
 msgstr "Podcast toevoegen…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "Podcast toevoegen"
+msgstr "Gearchiveerde podcasts"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1490,13 +1482,12 @@ msgid "Queue is empty"
 msgstr "Wachtrij is leeg"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Podcast verwijderen"
-msgstr[1] "Podcast verwijderen"
+msgstr[0] "Podcast verwijderen / archiveren"
+msgstr[1] "Podcasts verwijderen / archiveren"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1521,8 +1512,7 @@ msgstr ""
 "afspeelstatussen en statistieken blijven behouden."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
@@ -1530,22 +1520,20 @@ msgstr[0] "Podcast verwijderen"
 msgstr[1] "Podcast verwijderen"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Podcast toevoegen"
-msgstr[1] "Podcast toevoegen"
+msgstr[0] "Podcast archiveren"
+msgstr[1] "Podcasts archiveren"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Podcast verwijderen"
-msgstr[1] "Podcast verwijderen"
+msgstr[0] "Podcast herstellen"
+msgstr[1] "Podcasts herstellen"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
