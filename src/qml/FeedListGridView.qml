@@ -205,7 +205,7 @@ GridView {
 
     property Kirigami.Action deleteFeedAction: Kirigami.Action {
         icon.name: "delete"
-        text: KI18n.i18ncp("@action:intoolbar", "Remove Podcast", "Remove Podcasts", root.selectionModel.selectedIndexes.length)
+        text: KI18n.i18ncp("@action:intoolbar on podcast subscription list", "Remove Podcast", "Remove Podcasts", root.selectionModel.selectedIndexes.length)
         visible: root.selectionModel.hasSelection
         onTriggered: {
             var feeduids = [];

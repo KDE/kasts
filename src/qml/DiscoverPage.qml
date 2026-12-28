@@ -144,7 +144,7 @@ Kirigami.ScrollablePage {
 
                 Controls.ToolButton {
                     id: subscribeAction
-                    text: listItem.isSubscribed ? KI18n.i18n("Remove Podcast") : KI18n.i18n("Subscribe")
+                    text: listItem.isSubscribed ? KI18n.i18nc("@action:button on discover page delegate", "Remove Podcast") : KI18n.i18nc("@action:button on discover page delegate", "Subscribe")
                     icon.name: listItem.isSubscribed ? "delete" : "kt-add-feeds"
                     display: Controls.ToolButton.IconOnly
 

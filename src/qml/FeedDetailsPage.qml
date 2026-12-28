@@ -240,7 +240,7 @@ Kirigami.ScrollablePage {
                             visible: root.feed.isSubscribed
                             displayHint: Kirigami.DisplayHint.AlwaysHide
                             icon.name: "delete"
-                            text: KI18n.i18nc("@action:intoolbar", "Remove Podcast")
+                            text: KI18n.i18nc("@action:intoolbar on podcast details page", "Remove Podcast")
                             onTriggered: {
                                 (Qt.createComponent("org.kde.kasts", "RemoveArchiveRestoreFeedsDialog").createObject(Controls.Overlay.overlay, {
                                         feeduids: [root.feed.feeduid],

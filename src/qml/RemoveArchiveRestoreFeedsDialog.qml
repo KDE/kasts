@@ -60,7 +60,7 @@ Kirigami.PromptDialog {
     customFooterActions: [
         Kirigami.Action {
             icon.name: "delete"
-            text: KI18n.i18ncp("@action:button", "Remove Podcast", "Remove Podcasts", root.feeduids.length)
+            text: KI18n.i18ncp("@action:button on a dialog box", "Remove Podcast", "Remove Podcasts", root.feeduids.length)
             onTriggered: {
                 root.closePages();
                 DataManager.removeFeeds(root.feeduids);
@@ -70,7 +70,7 @@ Kirigami.PromptDialog {
         Kirigami.Action {
             visible: !root.archived
             icon.name: "archive-insert"
-            text: KI18n.i18ncp("@action:button", "Archive Podcast", "Archive Podcasts", root.feeduids.length)
+            text: KI18n.i18ncp("@action:button on a dialog box", "Archive Podcast", "Archive Podcasts", root.feeduids.length)
             onTriggered: {
                 root.closePages();
                 DataManager.archiveFeeds(root.feeduids);
@@ -80,7 +80,7 @@ Kirigami.PromptDialog {
         Kirigami.Action {
             visible: root.archived
             icon.name: "archive-extract"
-            text: KI18n.i18ncp("@action:button", "Restore Podcast", "Restore Podcasts", root.feeduids.length)
+            text: KI18n.i18ncp("@action:button on a dialog box", "Restore Podcast", "Restore Podcasts", root.feeduids.length)
             onTriggered: {
                 root.closePages();
                 DataManager.unarchiveFeeds(root.feeduids);
