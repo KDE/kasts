@@ -244,6 +244,24 @@ bool KMediaSession::seekable() const
     return false;
 }
 
+bool KMediaSession::canSkipSilence() const
+{
+    qCDebug(KMediaSessionLog) << "KMediaSession::canSkipSilence()";
+    if (d->m_player) {
+        return d->m_player->canSkipSilence();
+    }
+    return false;
+}
+
+bool KMediaSession::skipSilence() const
+{
+    qCDebug(KMediaSessionLog) << "KMediaSession::skipSilence()";
+    if (d->m_player) {
+        return d->m_player->skipSilence();
+    }
+    return false;
+}
+
 MetaData *KMediaSession::metaData() const
 {
     qCDebug(KMediaSessionLog) << "KMediaSession::metaData()";
@@ -432,6 +450,17 @@ void KMediaSession::setPlaybackRate(qreal rate)
         d->m_player->setPlaybackRate(clippedRate);
         QTimer::singleShot(0, this, [this, clippedRate]() {
             Q_EMIT playbackRateChanged(clippedRate);
+        });
+    }
+}
+
+void KMediaSession::setSkipSilence(bool skip)
+{
+    qCDebug(KMediaSessionLog) << "KMediaSession::setSkipSilence(" << skip << ")";
+    if (d->m_player) {
+        d->m_player->setSkipSilence(skip);
+        QTimer::singleShot(0, this, [this, skip]() {
+            Q_EMIT skipSilenceChanged(skip);
         });
     }
 }

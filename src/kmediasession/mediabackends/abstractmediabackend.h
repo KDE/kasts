@@ -17,8 +17,8 @@ class AbstractMediaBackend : public QObject
 
 public:
     inline AbstractMediaBackend(QObject *parent)
-        : QObject(parent){};
-    inline ~AbstractMediaBackend(){};
+        : QObject(parent) { };
+    inline ~AbstractMediaBackend() { };
 
     virtual KMediaSession::MediaBackends backend() const = 0;
 
@@ -32,6 +32,8 @@ public:
     virtual qint64 duration() const = 0;
     virtual qint64 position() const = 0;
     virtual bool seekable() const = 0;
+    virtual bool skipSilence() const = 0;
+    virtual bool canSkipSilence() const = 0;
 
 Q_SIGNALS:
     /* In the derived class, make sure to only emit the signals from this
@@ -48,6 +50,7 @@ Q_SIGNALS:
     void durationChanged(qint64 duration);
     void positionChanged(qint64 position);
     void seekableChanged(bool seekable);
+    void skipSilenceChanged(bool skip);
 
 public Q_SLOTS:
     virtual void setMuted(bool muted) = 0;
@@ -55,6 +58,7 @@ public Q_SLOTS:
     virtual void setSource(const QUrl &source) = 0;
     virtual void setPosition(qint64 position) = 0;
     virtual void setPlaybackRate(qreal rate) = 0;
+    virtual void setSkipSilence(bool skip) = 0;
 
     virtual void play() = 0;
     virtual void pause() = 0;

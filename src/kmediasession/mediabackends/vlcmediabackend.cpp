@@ -240,6 +240,18 @@ bool VlcMediaBackend::seekable() const
     return d->mIsSeekable;
 }
 
+bool VlcMediaBackend::canSkipSilence() const
+{
+    qCDebug(VlcMediaBackendLog) << "VlcMediaBackend::canSkipSilence()";
+    return false;
+}
+
+bool VlcMediaBackend::skipSilence() const
+{
+    qCDebug(VlcMediaBackendLog) << "VlcMediaBackend::skipSilence()";
+    return false;
+}
+
 KMediaSession::PlaybackState VlcMediaBackend::playbackState() const
 {
     qCDebug(VlcMediaBackendLog) << "VlcMediaBackend::playbackState()";
@@ -361,6 +373,13 @@ void VlcMediaBackend::setPlaybackRate(qreal rate)
             });
         }
     }
+}
+
+void VlcMediaBackend::setSkipSilence(bool skip)
+{
+    qCDebug(VlcMediaBackendLog) << "VlcMediaBackend::setSkipSilence(" << skip << ")";
+    // not implemented for Vlc backend
+    return;
 }
 
 void VlcMediaBackend::play()

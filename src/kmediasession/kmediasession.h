@@ -40,6 +40,8 @@ class KMEDIASESSION_EXPORT KMediaSession : public QObject
     Q_PROPERTY(qint64 position READ position WRITE setPosition NOTIFY positionChanged)
     Q_PROPERTY(qint64 duration READ duration NOTIFY durationChanged)
     Q_PROPERTY(bool seekable READ seekable NOTIFY seekableChanged)
+    Q_PROPERTY(bool canSkipSilence READ canSkipSilence CONSTANT)
+    Q_PROPERTY(bool skipSilence READ skipSilence WRITE setSkipSilence NOTIFY skipSilenceChanged)
 
     Q_PROPERTY(MetaData *metaData READ metaData WRITE setMetaData NOTIFY metaDataChanged)
 
@@ -89,7 +91,10 @@ public:
     };
     Q_ENUM(Error)
 
-    explicit KMediaSession(const QString &playerName = QLatin1String(""), const QString &desktopEntryName = QLatin1String(""), KMediaSession::MediaBackends mediaBackend = KMediaSession::MediaBackends::Vlc, QObject *parent = nullptr);
+    explicit KMediaSession(const QString &playerName = QLatin1String(""),
+                           const QString &desktopEntryName = QLatin1String(""),
+                           KMediaSession::MediaBackends mediaBackend = KMediaSession::MediaBackends::Vlc,
+                           QObject *parent = nullptr);
     ~KMediaSession();
 
     [[nodiscard]] Q_INVOKABLE QString backendName(KMediaSession::MediaBackends backend) const;
@@ -112,6 +117,8 @@ public:
     [[nodiscard]] qint64 duration() const;
     [[nodiscard]] qint64 position() const;
     [[nodiscard]] bool seekable() const;
+    [[nodiscard]] bool canSkipSilence() const;
+    [[nodiscard]] bool skipSilence() const;
 
     [[nodiscard]] MetaData *metaData() const;
 
@@ -138,6 +145,7 @@ Q_SIGNALS:
     void positionChanged(qint64 position); // emitted constantly while playing
     void positionJumped(qint64 position); // emitted only if position jumps after explicit seek operation
     void seekableChanged(bool seekable);
+    void skipSilenceChanged(bool skip);
 
     void metaDataChanged(MetaData *metadata);
 
@@ -164,6 +172,7 @@ public Q_SLOTS:
     void setSource(const QUrl &source);
     void setPosition(qint64 position);
     void setPlaybackRate(qreal rate);
+    void setSkipSilence(bool skip);
 
     void setMetaData(MetaData *metaData);
 

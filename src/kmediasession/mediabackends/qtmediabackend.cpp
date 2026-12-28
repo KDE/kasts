@@ -10,9 +10,11 @@
 #include <memory>
 
 #include <QAudio>
+#include <QAudioBufferOutput>
 #include <QAudioDevice>
 #include <QAudioOutput>
 #include <QDir>
+#include <QElapsedTimer>
 #include <QFile>
 #include <QFileInfo>
 #include <QImage>
@@ -41,6 +43,18 @@ private:
     KMediaSession::PlaybackState translatePlaybackStateEnum(QMediaPlayer::PlaybackState playbackStateEnum);
 
     void parseMetaData();
+
+    // stuff related to silence skipping
+    bool m_skipSilence = false;
+    QAudioBufferOutput *m_bufferOutput = nullptr;
+    QElapsedTimer m_silenceTimer;
+    bool m_inSilence = false;
+    bool m_isSkippingSilence = false;
+
+    const double m_silenceThresholdDb = -35.0;
+    const qint64 m_minSilenceDurationMs = 200;
+    const qreal m_skipRate = 10;
+    qreal m_normalRate = 1.0;
 };
 
 QtMediaBackend::QtMediaBackend(QObject *parent)
@@ -149,6 +163,18 @@ bool QtMediaBackend::seekable() const
     return d->m_player.isSeekable();
 }
 
+bool QtMediaBackend::canSkipSilence() const
+{
+    qCDebug(QtMediaBackendLog) << "QtMediaBackend::canSkipSilence()";
+    return true;
+}
+
+bool QtMediaBackend::skipSilence() const
+{
+    qCDebug(QtMediaBackendLog) << "QtMediaBackend::skipSilence()";
+    return d->m_skipSilence;
+}
+
 void QtMediaBackend::setMuted(bool muted)
 {
     qCDebug(QtMediaBackendLog) << "QtMediaBackend::setMuted(" << muted << ")";
@@ -179,6 +205,33 @@ void QtMediaBackend::setPlaybackRate(qreal rate)
 {
     qCDebug(QtMediaBackendLog) << "QtMediaBackend::setPlaybackRate(" << rate << ")";
     d->m_player.setPlaybackRate(rate);
+}
+
+void QtMediaBackend::setSkipSilence(bool skip)
+{
+    qCDebug(QtMediaBackendLog) << "QtMediaBackend::setSkipSilence(" << skip << ")";
+    if (d->m_skipSilence != skip) {
+        if (skip) {
+            // set up and connect output buffer used for silence skipping
+            QAudioFormat format;
+            format.setSampleRate(44100);
+            format.setChannelCount(1);
+            format.setSampleFormat(QAudioFormat::Int16);
+
+            d->m_bufferOutput = new QAudioBufferOutput(format, this);
+            d->m_player.setAudioBufferOutput(d->m_bufferOutput);
+
+            connect(d->m_bufferOutput, &QAudioBufferOutput::audioBufferReceived, this, &QtMediaBackend::checkSilence);
+        } else {
+            delete d->m_bufferOutput;
+            // this will also disconnect the signal
+        }
+
+        d->m_skipSilence = skip;
+        QTimer::singleShot(0, this, [this, skip]() {
+            Q_EMIT skipSilenceChanged(skip);
+        });
+    }
 }
 
 void QtMediaBackend::pause()
@@ -245,9 +298,12 @@ void QtMediaBackend::playerStateSignalChanges(const QMediaPlayer::PlaybackState 
 
 void QtMediaBackend::playerPlaybackRateSignalChanges(const qreal &playbackRate)
 {
-    QTimer::singleShot(0, this, [this, playbackRate]() {
-        Q_EMIT playbackRateChanged(playbackRate);
-    });
+    // only emit if we're not skipping silence
+    if (!d->m_isSkippingSilence) {
+        QTimer::singleShot(0, this, [this, playbackRate]() {
+            Q_EMIT playbackRateChanged(playbackRate);
+        });
+    }
 }
 
 void QtMediaBackend::playerErrorSignalChanges(const QMediaPlayer::Error &error)
@@ -283,6 +339,49 @@ void QtMediaBackend::playerSeekableSignalChanges(bool seekable)
 void QtMediaBackend::playerMetaDataSignalChanges()
 {
     d->parseMetaData();
+}
+
+void QtMediaBackend::checkSilence(const QAudioBuffer &buffer)
+{
+    if (!buffer.isValid() || buffer.frameCount() == 0) {
+        return;
+    }
+
+    qCDebug(QtMediaBackendLog) << "QtMediaBackend::checkSilence()";
+
+    // RMS value of 16-bit PCM samples
+    const qint16 *data = buffer.constData<qint16>();
+    const int sampleCount = buffer.sampleCount();
+    double sumSquares = 0.0;
+
+    for (int i = 0; i < sampleCount; i++) {
+        double normalized = data[i] / 32768.0;
+        sumSquares += normalized * normalized;
+    }
+
+    double rms = qSqrt(sumSquares / sampleCount);
+    double db = (rms > 0.0) ? 20.0 * std::log10(rms) : -100.0;
+
+    if (db < d->m_silenceThresholdDb) {
+        if (!d->m_inSilence) {
+            qCDebug(QtMediaBackendLog) << "QtMediaBackend::checkSilence: beginning of silence detected";
+            d->m_inSilence = true;
+            d->m_silenceTimer.start();
+            d->m_normalRate = d->m_player.playbackRate();
+        } else if (d->m_silenceTimer.elapsed() > d->m_minSilenceDurationMs && !d->m_isSkippingSilence) {
+            qCDebug(QtMediaBackendLog) << "QtMediaBackend::checkSilence: start skipping silence";
+            d->m_isSkippingSilence = true;
+            d->m_player.setPlaybackRate(d->m_skipRate);
+        }
+    } else {
+        d->m_inSilence = false;
+        if (d->m_isSkippingSilence) {
+            qCDebug(QtMediaBackendLog) << "QtMediaBackend::checkSilence: stop skipping silence";
+            d->m_player.setPlaybackRate(d->m_normalRate);
+            // we only reset m_isSkippingSilence now to avoid the rate changed signal to be emitted
+            d->m_isSkippingSilence = false;
+        }
+    }
 }
 
 KMediaSession::Error QtMediaBackendPrivate::translateErrorEnum(QMediaPlayer::Error errorEnum)

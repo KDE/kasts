@@ -8,6 +8,7 @@
 
 #include <memory>
 
+#include <QAudioBuffer>
 #include <QMediaPlayer>
 #include <QObject>
 #include <QString>
@@ -38,6 +39,8 @@ public:
     qint64 duration() const override;
     qint64 position() const override;
     bool seekable() const override;
+    bool canSkipSilence() const override;
+    bool skipSilence() const override;
 
 public Q_SLOTS:
     void setMuted(bool muted) override;
@@ -45,6 +48,7 @@ public Q_SLOTS:
     void setSource(const QUrl &source) override;
     void setPosition(qint64 position) override;
     void setPlaybackRate(qreal rate) override;
+    void setSkipSilence(bool skip) override;
 
     void play() override;
     void pause() override;
@@ -65,4 +69,6 @@ private:
     void playerPositionSignalChanges(qint64 newPosition);
     void playerSeekableSignalChanges(bool isSeekable);
     void playerMetaDataSignalChanges();
+
+    void checkSilence(const QAudioBuffer &buffer);
 };

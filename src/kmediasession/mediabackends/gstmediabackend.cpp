@@ -279,6 +279,18 @@ bool GstMediaBackend::seekable() const
     return d->m_seekable;
 }
 
+bool GstMediaBackend::canSkipSilence() const
+{
+    qCDebug(GstMediaBackendLog) << "GstMediaBackend::canSkipSilence()";
+    return false;
+}
+
+bool GstMediaBackend::skipSilence() const
+{
+    qCDebug(GstMediaBackendLog) << "GstMediaBackend::skipSilence()";
+    return false;
+}
+
 void GstMediaBackend::setMuted(bool muted)
 {
     qCDebug(GstMediaBackendLog) << "GstMediaBackend::setMuted(" << muted << ")";
@@ -390,6 +402,13 @@ void GstMediaBackend::setPlaybackRate(qreal rate)
             Q_EMIT playbackRateChanged(d->m_rate);
         });
     }
+}
+
+void GstMediaBackend::setSkipSilence(bool skip)
+{
+    qCDebug(GstMediaBackendLog) << "GstMediaBackend::setSkipSilence(" << skip << ")";
+    // not implemented for Gst backend
+    return;
 }
 
 void GstMediaBackend::pause()
