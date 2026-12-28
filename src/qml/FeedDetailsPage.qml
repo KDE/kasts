@@ -128,7 +128,7 @@ Kirigami.ScrollablePage {
             // because we're looking at only one podcast right now
             showFeedImage: false
             showFeedTitle: false
-            enableActions: root.feed.archived
+            enableActions: root.feed.isSubscribed && !root.feed.archived
         }
 
         header: ColumnLayout {
