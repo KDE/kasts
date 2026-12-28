@@ -915,18 +915,16 @@ msgid "Show Details"
 msgstr "Tafsilotlarni körsatiş"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Podkastni olib taşlaş"
+msgstr "Podkastni arxivlaş"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Podkastni olib taşlaş"
+msgstr "Podkastni qayta tiklaş"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -983,26 +981,20 @@ msgid "Deselect All"
 msgstr "Tanlovni bekor qiliş"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastlarni olib taşlaş"
+msgstr[0] "Podkastni arxivlaş"
+msgstr[1] "Podkastlarni arxivlaş"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastlarni olib taşlaş"
+msgstr[0] "Podkastni qayta tiklaş"
+msgstr[1] "Podkastlarni qayta tiklaş"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1017,11 +1009,10 @@ msgid "Enter Selection Mode"
 msgstr "Tanlaş rejimiga kiriş"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Podkastni olib taşlaş"
+msgstr "Arxivlangan podkastlar"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1046,7 +1037,7 @@ msgstr "Podkast qöşiş…"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr ""
+msgstr "Arxivlangan podkastlar"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1491,13 +1482,12 @@ msgid "Queue is empty"
 msgstr "Navbat böş"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastni olib taşlaş"
+msgstr[0] "Podkastni olib taşlaş / arxivlaş"
+msgstr[1] "Podkastlarni olib taşlaş / arxivlaş"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1506,6 +1496,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"Öçiriş podkastga oid barça epizodlar, yuklanmalar, tarix va statistikani "
+"butunlay olib taşlaydi."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1515,33 +1507,33 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Arxivlaş podkast va uning epizodlarini asosiy röyxatlardan yaşiradi hamda "
+"yangilanişlarni olişni töxtatadi. Mavjud yuklanmalar, ijro holatlari va "
+"statistika saqlanib qoladi."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastni olib taşlaş"
+msgstr[1] "Podkastlarni olib taşlaş"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastni olib taşlaş"
+msgstr[0] "Podkastni arxivlaş"
+msgstr[1] "Podkastlarni arxivlaş"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastni olib taşlaş"
+msgstr[0] "Podkastni qayta tiklaş"
+msgstr[1] "Podkastlarni qayta tiklaş"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format

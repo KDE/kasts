@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:02+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -916,18 +916,16 @@ msgid "Show Details"
 msgstr "Rādīt informāciju"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Noņemt raidierakstu"
+msgstr "Arhivēt raidierakstu"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Noņemt raidierakstu"
+msgstr "Atjaunot raidierakstu"
 
 #: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
 #, kde-format
@@ -987,28 +985,22 @@ msgid "Deselect All"
 msgstr "Noņemt atlasi visam"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstus"
-msgstr[2] "Noņemt raidierakstus"
+msgstr[0] "Arhivēt raidierakstu"
+msgstr[1] "Arhivēt raidierakstus"
+msgstr[2] "Arhivēt raidierakstus"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstus"
-msgstr[2] "Noņemt raidierakstus"
+msgstr[0] "Atjaunot raidierakstu"
+msgstr[1] "Atjaunot raidierakstus"
+msgstr[2] "Atjaunot raidierakstus"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1023,11 +1015,10 @@ msgid "Enter Selection Mode"
 msgstr "Ieslēgt atlases režīmu"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Noņemt raidierakstu"
+msgstr "Arhivētie raidieraksti"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1052,7 +1043,7 @@ msgstr "Pievienot raidierakstu…"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr ""
+msgstr "Arhivētie raidieraksti"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1501,14 +1492,13 @@ msgid "Queue is empty"
 msgstr "Rinda ir tukša"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:43
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstu"
-msgstr[2] "Noņemt raidierakstu"
+msgstr[0] "Noņemt / arhivēt raidierakstu"
+msgstr[1] "Noņemt / arhivēt raidierakstus"
+msgstr[2] "Noņemt / arhivēt raidierakstus"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:49
 #, kde-format
@@ -1517,6 +1507,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"Noņemot raidierakstu, tiks pilnībā dzēstas visas ar to saistītās epizodes, "
+"lejupielādes, vēsture un statistika."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:56
 #, kde-format
@@ -1526,36 +1518,36 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Arhivēts raidieraksts un tā epizodes vairs nav redzamas galvenajos "
+"sarakstos, un atjauninājumi tam vairs netiek saņemti. Esošās lejupielādes, "
+"atskaņošanas statusi un statistika tiek saglabāti."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstu"
-msgstr[2] "Noņemt raidierakstu"
+msgstr[1] "Noņemt raidierakstus"
+msgstr[2] "Noņemt raidierakstus"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstu"
-msgstr[2] "Noņemt raidierakstu"
+msgstr[0] "Arhivēt raidierakstu"
+msgstr[1] "Arhivēt raidierakstus"
+msgstr[2] "Arhivēt raidierakstus"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstu"
-msgstr[2] "Noņemt raidierakstu"
+msgstr[0] "Atjaunot raidierakstu"
+msgstr[1] "Atjaunot raidierakstus"
+msgstr[2] "Atjaunot raidierakstus"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
