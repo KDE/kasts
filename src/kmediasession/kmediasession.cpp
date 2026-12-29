@@ -370,6 +370,7 @@ void KMediaSession::setCurrentBackend(KMediaSession::MediaBackends backend)
         Q_EMIT mutedChanged(muted());
         Q_EMIT volumeChanged(volume());
         Q_EMIT sourceChanged(source());
+        Q_EMIT canSkipSilenceChanged(canSkipSilence());
     });
 }
 

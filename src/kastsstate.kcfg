@@ -35,4 +35,12 @@
         </entry>
     </group>
 
+    <group name="Audio">
+        <entry type="Int" key="playbackRate">
+            <default>100</default>
+        </entry>
+        <entry type="Bool" key="skipSilence">
+          <default>false</default>
+        </entry>
+    </group>
 </kcfg>

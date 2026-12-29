@@ -10,79 +10,91 @@ import QtQuick
 import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
+import org.kde.kirigamiaddons.components as Addons
+
 import org.kde.ki18n
 
 import org.kde.kasts
 
-Controls.Menu {
+Addons.ConvergentContextMenu {
     id: root
 
-    title: KI18n.i18nc("@title:window", "Select Playback Rate")
+    headerContentItem: Kirigami.Heading {
+        level: 2
+        text: KI18n.i18nc("@title:window", "Select Playback Rate")
+    }
 
-    Controls.ButtonGroup {
-        id: playbackRateGroup
+    function resetModel(): void {
+        actions = [];
+        playbackRateModel.clear();
+        for (let rate in SettingsManager.playbackRates) {
+            playbackRateModel.append({
+                value: (SettingsManager.playbackRates[rate] / 100.0).toFixed(2),
+                name: (SettingsManager.playbackRates[rate] / 100.0).toFixed(2) + "x"
+            });
+        }
+        actions.push(separator);
+        actions.push(customizeAction);
+        actions.push(separator);
+        actions.push(skipSilenceAction);
     }
 
     // Using instantiator because using Repeater made the separator show up in
     // the wrong place
-    Instantiator {
-        model: playbackRateModel
+    readonly property Instantiator instantiator: Instantiator {
+        model: root.playbackRateModel
 
-        delegate: Controls.MenuItem {
+        delegate: Kirigami.Action {
             required property string value
             text: value
             checkable: true
             checked: value === AudioManager.playbackRate.toFixed(2)
-            Controls.ButtonGroup.group: playbackRateGroup
+            autoExclusive: true
 
             onTriggered: {
                 if (checked) {
                     AudioManager.playbackRate = value;
                 }
-                root.dismiss();
+                root.close();
             }
         }
 
-        onObjectAdded: (index, object) => root.insertItem(index, object)
-        onObjectRemoved: (index, object) => root.removeItem(object)
+        onObjectAdded: (index, object) => root.actions.push(object)
     }
 
-    Controls.MenuSeparator {
-        padding: Kirigami.Units.smallSpacing
+    readonly property Kirigami.Action separator: Kirigami.Action {
+        separator: true
     }
 
-    Kirigami.Action {
+    readonly property Kirigami.Action customizeAction: Kirigami.Action {
         text: KI18n.i18nc("@action:button", "Customize")
         icon.name: "settings-configure"
-        onTriggered: (customizeDialog.createObject(parent) as PlaybackRateCustomizerDialog).open()
+        onTriggered: (root.customizeDialog.createObject(parent) as PlaybackRateCustomizerDialog).open()
     }
 
-    ListModel {
-        id: playbackRateModel
-
-        function resetModel(): void {
-            playbackRateModel.clear();
-            for (let rate in SettingsManager.playbackRates) {
-                playbackRateModel.append({
-                    value: (SettingsManager.playbackRates[rate] / 100.0).toFixed(2),
-                    name: (SettingsManager.playbackRates[rate] / 100.0).toFixed(2) + "x"
-                });
-            }
+    readonly property Kirigami.Action skipSilenceAction: Kirigami.Action {
+        text: KI18n.i18nc("@action:button", "Skip Silence")
+        checkable: true
+        checked: AudioManager.canSkipSilence ? AudioManager.skipSilence : false
+        enabled: AudioManager.canSkipSilence
+        onTriggered: {
+            AudioManager.skipSilence = checked;
         }
+    }
 
+    readonly property ListModel playbackRateModel: ListModel {
         Component.onCompleted: {
-            resetModel();
+            root.resetModel();
         }
     }
 
-    Component {
-        id: customizeDialog
+    readonly property Component customizeDialog: Component {
         PlaybackRateCustomizerDialog {
             onAccepted: {
                 var newRates = getRateList();
                 SettingsManager.playbackRates = newRates;
                 SettingsManager.save();
-                playbackRateModel.resetModel();
+                root.resetModel();
             }
         }
     }

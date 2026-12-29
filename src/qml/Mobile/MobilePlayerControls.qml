@@ -456,12 +456,19 @@ Kirigami.Page {
                         id: playbackRateButton
                         text: AudioManager.playbackRate.toFixed(2) + "x"
                         checkable: true
-                        checked: playbackRateMenu.visible
+                        checked: playbackRateMenu?.opened ?? false
+
+                        property PlaybackRateMenu playbackRateMenu: null
+
                         onClicked: {
-                            if (playbackRateMenu.visible) {
-                                playbackRateMenu.dismiss();
+                            if (!playbackRateMenu) {
+                                playbackRateMenu = Qt.createComponent("org.kde.kasts", "PlaybackRateMenu").createObject(root.Controls.Overlay.overlay) as PlaybackRateMenu;
+                            }
+
+                            if (playbackRateMenu.opened) {
+                                playbackRateMenu.close();
                             } else {
-                                playbackRateMenu.popup(playbackRateButton, 0, -playbackRateMenu.height);
+                                playbackRateMenu.popup(playbackRateButton);
                             }
                         }
                         flat: true
@@ -521,9 +528,5 @@ Kirigami.Page {
                 }
             }
         }
-    }
-
-    PlaybackRateMenu {
-        id: playbackRateMenu
     }
 }

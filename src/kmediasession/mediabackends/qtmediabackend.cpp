@@ -166,7 +166,10 @@ bool QtMediaBackend::seekable() const
 bool QtMediaBackend::canSkipSilence() const
 {
     qCDebug(QtMediaBackendLog) << "QtMediaBackend::canSkipSilence()";
-    return true;
+    // HACK: skip silence only works with the ffmpeg backend, but there
+    // currently is no API to check the backend, so we use a "proxy" flag, even
+    // though these don't fully overlap.
+    return d->m_player.pitchCompensationAvailability() != QMediaPlayer::PitchCompensationAvailability::Unavailable;
 }
 
 bool QtMediaBackend::skipSilence() const
@@ -223,8 +226,19 @@ void QtMediaBackend::setSkipSilence(bool skip)
 
             connect(d->m_bufferOutput, &QAudioBufferOutput::audioBufferReceived, this, &QtMediaBackend::checkSilence);
         } else {
+            // make sure to align this with checkSilence when silence ends
+            // reset everything
+            d->m_inSilence = false;
+            if (d->m_isSkippingSilence) {
+                qCDebug(QtMediaBackendLog) << "QtMediaBackend::checkSilence: stop skipping silence";
+                d->m_silenceTimer.invalidate();
+                d->m_player.setPlaybackRate(d->m_normalRate);
+                // we only reset m_isSkippingSilence now to avoid the rate changed signal to be emitted
+                d->m_isSkippingSilence = false;
+            }
+
+            // this should also disconnect the signal
             delete d->m_bufferOutput;
-            // this will also disconnect the signal
         }
 
         d->m_skipSilence = skip;
@@ -377,6 +391,7 @@ void QtMediaBackend::checkSilence(const QAudioBuffer &buffer)
         d->m_inSilence = false;
         if (d->m_isSkippingSilence) {
             qCDebug(QtMediaBackendLog) << "QtMediaBackend::checkSilence: stop skipping silence";
+            d->m_silenceTimer.invalidate();
             d->m_player.setPlaybackRate(d->m_normalRate);
             // we only reset m_isSkippingSilence now to avoid the rate changed signal to be emitted
             d->m_isSkippingSilence = false;

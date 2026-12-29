@@ -40,7 +40,7 @@ class KMEDIASESSION_EXPORT KMediaSession : public QObject
     Q_PROPERTY(qint64 position READ position WRITE setPosition NOTIFY positionChanged)
     Q_PROPERTY(qint64 duration READ duration NOTIFY durationChanged)
     Q_PROPERTY(bool seekable READ seekable NOTIFY seekableChanged)
-    Q_PROPERTY(bool canSkipSilence READ canSkipSilence CONSTANT)
+    Q_PROPERTY(bool canSkipSilence READ canSkipSilence NOTIFY canSkipSilenceChanged)
     Q_PROPERTY(bool skipSilence READ skipSilence WRITE setSkipSilence NOTIFY skipSilenceChanged)
 
     Q_PROPERTY(MetaData *metaData READ metaData WRITE setMetaData NOTIFY metaDataChanged)
@@ -145,6 +145,7 @@ Q_SIGNALS:
     void positionChanged(qint64 position); // emitted constantly while playing
     void positionJumped(qint64 position); // emitted only if position jumps after explicit seek operation
     void seekableChanged(bool seekable);
+    void canSkipSilenceChanged(bool skip);
     void skipSilenceChanged(bool skip);
 
     void metaDataChanged(MetaData *metadata);

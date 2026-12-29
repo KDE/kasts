@@ -18,6 +18,7 @@
 #include "audiologging.h"
 #include "datamanager.h"
 #include "fetcher.h"
+#include "kastsstate.h"
 #include "models/errorlogmodel.h"
 #include "objectslogging.h"
 #include "queuemodel.h"
@@ -77,6 +78,13 @@ AudioManager::AudioManager(QObject *parent)
 {
     d->m_player.setMpris2PauseInsteadOfStop(true);
 
+    // restore state
+    if (d->m_player.canSkipSilence()) {
+        d->m_player.setSkipSilence(KastsState::self()->skipSilence());
+    }
+
+    d->m_player.setPlaybackRate(KastsState::self()->playbackRate() / 100.0);
+
     // create object that will log playback statistics
     new Statistics(this);
 
@@ -100,6 +108,8 @@ AudioManager::AudioManager(QObject *parent)
             Q_EMIT positionChanged(position, d->m_entryuid);
         }
     });
+    connect(&d->m_player, &KMediaSession::canSkipSilenceChanged, this, &AudioManager::canSkipSilenceChanged);
+    connect(&d->m_player, &KMediaSession::skipSilenceChanged, this, &AudioManager::skipSilenceChanged);
 
     // connect signals for MPRIS2
     connect(this, &AudioManager::canSkipForwardChanged, this, [this]() {
@@ -316,6 +326,16 @@ bool AudioManager::canSkipBackward() const
     return (d->m_readyToPlay);
 }
 
+bool AudioManager::canSkipSilence() const
+{
+    return (d->m_player.canSkipSilence());
+}
+
+bool AudioManager::skipSilence() const
+{
+    return (d->m_player.skipSilence());
+}
+
 KMediaSession::PlaybackState AudioManager::playbackState() const
 {
     return d->m_player.playbackState();
@@ -480,6 +500,21 @@ void AudioManager::setPlaybackRate(const qreal rate)
     qCDebug(kastsAudio) << "AudioManager::setPlaybackRate" << rate;
 
     d->m_player.setPlaybackRate(rate);
+
+    // Save state
+    KastsState::self()->setPlaybackRate(int(rate * 100));
+    KastsState::self()->save();
+}
+
+void AudioManager::setSkipSilence(bool skip)
+{
+    qCDebug(kastsAudio) << "AudioManager::setSkipSilence" << skip;
+
+    d->m_player.setSkipSilence(skip);
+
+    // Save state
+    KastsState::self()->setSkipSilence(skip);
+    KastsState::self()->save();
 }
 
 void AudioManager::play()

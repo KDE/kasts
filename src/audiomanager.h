@@ -54,9 +54,12 @@ class AudioManager : public QObject
     Q_PROPERTY(bool canSkipForward READ canSkipForward NOTIFY canSkipForwardChanged)
     Q_PROPERTY(bool canSkipBackward READ canSkipBackward NOTIFY canSkipBackwardChanged)
     Q_PROPERTY(bool canGoNext READ canGoNext NOTIFY canGoNextChanged)
+    Q_PROPERTY(bool isStreaming READ isStreaming NOTIFY isStreamingChanged)
+    Q_PROPERTY(bool canSkipSilence READ canSkipSilence NOTIFY canSkipSilenceChanged)
+    Q_PROPERTY(bool skipSilence READ skipSilence WRITE setSkipSilence NOTIFY skipSilenceChanged)
+
     Q_PROPERTY(qint64 sleepTime READ sleepTime WRITE setSleepTimer RESET stopSleepTimer NOTIFY sleepTimerChanged)
     Q_PROPERTY(qint64 remainingSleepTime READ remainingSleepTime NOTIFY remainingSleepTimeChanged)
-    Q_PROPERTY(bool isStreaming READ isStreaming NOTIFY isStreamingChanged)
 
 public:
     static AudioManager &instance()
@@ -103,6 +106,8 @@ public:
     [[nodiscard]] bool canSkipForward() const;
     [[nodiscard]] bool canSkipBackward() const;
     [[nodiscard]] bool canGoNext() const;
+    [[nodiscard]] bool canSkipSilence() const;
+    [[nodiscard]] bool skipSilence() const;
 
     qint64 sleepTime() const; // returns originally set sleep time
     qint64 remainingSleepTime() const; // returns remaining sleep time
@@ -130,6 +135,8 @@ Q_SIGNALS:
     void canSkipForwardChanged();
     void canSkipBackwardChanged();
     void canGoNextChanged();
+    void canSkipSilenceChanged();
+    void skipSilenceChanged();
 
     void sleepTimerChanged(const qint64 duration);
     void remainingSleepTimeChanged(const qint64 duration);
@@ -150,6 +157,7 @@ public Q_SLOTS:
     void setVolume(const qreal volume);
     void setPosition(const qint64 position);
     void setPlaybackRate(const qreal rate);
+    void setSkipSilence(bool skip);
     void play();
     void pause();
     void playPause();
