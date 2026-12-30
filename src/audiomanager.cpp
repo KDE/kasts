@@ -437,8 +437,7 @@ void AudioManager::setEntryuid(const qint64 entryuid)
     DataTypes::EntryFeedDetails entry = DataManager::instance().getEntry(entryuid);
 
     // do some checks on the new entry to see whether it's valid and not corrupted
-    if (entry.hasEnclosure && entry.enclosure.enclosureuid > 0
-        && (entry.enclosure.status == DataTypes::Downloaded || NetworkConnectionManager::instance().streamingAllowed())) {
+    if (entry.hasEnclosure && entry.enclosure.enclosureuid > 0) {
         qCDebug(kastsAudio) << "Going to change source";
         setEntryInfo(entry);
 
@@ -459,7 +458,19 @@ void AudioManager::setEntryuid(const qint64 entryuid)
             }
 
             d->m_tryingRedirectedUrl = false;
-            prepareAudio(QUrl(entry.enclosure.url));
+
+            // if there is currently no track loaded (which usually happens
+            // when the app has just been started up), then wait for the
+            // networkAccessDelay before attempting to load the track
+            std::chrono::duration waitPeriod = std::chrono::seconds(oldEntry.entryuid > 0 ? 0 : SettingsManager::self()->networkAccessDelay());
+
+            QTimer::singleShot(waitPeriod, this, [this, entry]() {
+                if (NetworkConnectionManager::instance().streamingAllowed()) {
+                    prepareAudio(QUrl(entry.enclosure.url));
+                } else {
+                    setEntryuid(0);
+                }
+            });
         }
 
     } else {
