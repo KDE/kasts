@@ -72,6 +72,10 @@
             <label>Reset play position when episode is marked as played</label>
             <default>true</default>
         </entry>
+        <entry name="removePlayedFromQueue" type="Bool">
+            <label>Remove episode from queue after it finishes</label>
+            <default>true</default>
+        </entry>
         <entry name="markUnreadOnNewFeed" type="Enum">
             <label>How many episodes to mark as unread when adding a new feed</label>
             <choices>

@@ -531,7 +531,9 @@ void DataManager::setRead(bool state, const QList<qint64> &entryuids) const
     // Follow-up actions in case entry is marked as read
     if (state) {
         // 1) Remove item from queue (will also automatically 2) unset the new status)
-        setQueueStatus(false, entryuids);
+        if (SettingsManager::self()->removePlayedFromQueue()) {
+            setQueueStatus(false, entryuids);
+        }
 
         // 5) Delete episode if that setting is set
         if (SettingsManager::self()->autoDeleteOnPlayed() == 1) {

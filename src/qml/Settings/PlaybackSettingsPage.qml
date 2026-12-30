@@ -104,10 +104,7 @@ FormCard.FormCardPage {
             }
         }
 
-        FormCard.FormDelegateSeparator {
-            above: continuePlayingNextEntry
-            below: resetPositionOnPlayed
-        }
+        FormCard.FormDelegateSeparator {}
 
         FormCard.FormSwitchDelegate {
             id: resetPositionOnPlayed
@@ -115,6 +112,18 @@ FormCard.FormCardPage {
             text: KI18n.i18nc("@option:check", "Reset play position after an episode is played")
             onToggled: {
                 SettingsManager.resetPositionOnPlayed = checked;
+                SettingsManager.save();
+            }
+        }
+
+        FormCard.FormDelegateSeparator {}
+
+        FormCard.FormSwitchDelegate {
+            id: removePlayedFromQueue
+            checked: SettingsManager.removePlayedFromQueue
+            text: KI18n.i18nc("@option:check", "Remove episode from queue after it finishes")
+            onToggled: {
+                SettingsManager.removePlayedFromQueue = checked;
                 SettingsManager.save();
             }
         }
