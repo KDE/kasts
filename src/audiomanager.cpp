@@ -62,6 +62,7 @@ private:
     //     still pending
     qint64 m_pendingSeek = -1;
     qreal m_pendingRate = -1.0;
+    qreal m_pendingVolume = -1.0;
 
     QTimer *m_sleepTimer = nullptr;
     qint64 m_sleepTime = -1;
@@ -79,12 +80,17 @@ AudioManager::AudioManager(QObject *parent)
 {
     d->m_player.setMpris2PauseInsteadOfStop(true);
 
-    // restore state
+    // restore state; also setting pending variables to make sure that the
+    // correct value gets applied
+    d->m_pendingRate = KastsState::self()->playbackRate() / 100.0;
+    d->m_player.setPlaybackRate(KastsState::self()->playbackRate() / 100.0);
+
+    d->m_pendingVolume = KastsState::self()->volume();
+    d->m_player.setVolume(qRound(KastsState::self()->volume()));
+
     if (d->m_player.canSkipSilence()) {
         d->m_player.setSkipSilence(KastsState::self()->skipSilence());
     }
-
-    d->m_player.setPlaybackRate(KastsState::self()->playbackRate() / 100.0);
 
     // create object that will log playback statistics
     new Statistics(this);
@@ -248,7 +254,12 @@ bool AudioManager::muted() const
 
 qreal AudioManager::volume() const
 {
-    return d->m_player.volume();
+    // we fake the volume in case there is still a pending operation
+    if (d->m_pendingVolume >= 0.0) {
+        return d->m_pendingVolume;
+    } else {
+        return d->m_player.volume();
+    }
 }
 
 QUrl AudioManager::source() const
@@ -378,6 +389,7 @@ void AudioManager::setCurrentBackend(const KMediaSession::MediaBackends backend)
 
     KMediaSession::PlaybackState currentState = playbackState();
     qint64 currentRate = playbackRate();
+    qreal currentVolume = volume();
 
     if (!availableBackends().contains(backend)) {
         return;
@@ -389,8 +401,10 @@ void AudioManager::setCurrentBackend(const KMediaSession::MediaBackends backend)
     if (currentState == KMediaSession::PlaybackState::PlayingState) {
         play();
     }
-    // TODO: Fix restoring the current playback rate
+
+    // restoring the current playback rate and volume
     setPlaybackRate(currentRate);
+    setVolume(currentVolume);
 
     SettingsManager::self()->setMediabackend(static_cast<int>(backend));
 }
@@ -503,6 +517,17 @@ void AudioManager::setVolume(const qreal volume)
     qCDebug(kastsAudio) << "AudioManager::setVolume" << volume;
 
     d->m_player.setVolume(qRound(volume));
+
+    if (d->m_pendingVolume >= 0.0 || !d->m_readyToPlay) {
+        d->m_pendingVolume = volume;
+        Q_EMIT volumeChanged();
+    } else if (d->m_pendingVolume < 0.0 && d->m_readyToPlay) {
+        d->m_player.setVolume(qRound(volume));
+    }
+
+    // Save state
+    KastsState::self()->setVolume(volume);
+    KastsState::self()->save();
 }
 
 void AudioManager::setPosition(const qint64 position)
@@ -929,6 +954,21 @@ void AudioManager::checkForPendingOperations()
             } else {
                 qCDebug(kastsAudio) << "Pending playback rate has been executed; to" << d->m_pendingRate;
                 d->m_pendingRate = -1.0;
+            }
+        }
+
+        // check for pending volume changes
+        if (d->m_pendingVolume > 0.0 && playbackState() == KMediaSession::PlaybackState::PlayingState) {
+            if (d->m_pendingVolume != d->m_player.volume()) {
+                qCDebug(kastsAudio) << "Volume change still pending to" << d->m_pendingVolume;
+                qreal volume = d->m_pendingVolume;
+                // using QTimer::singleShot to avoid loop
+                QTimer::singleShot(0, this, [this, volume]() {
+                    d->m_player.setVolume(volume);
+                });
+            } else {
+                qCDebug(kastsAudio) << "Pending volume change has been executed; to" << d->m_pendingVolume;
+                d->m_pendingVolume = -1.0;
             }
         }
     }

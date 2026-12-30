@@ -42,5 +42,8 @@
         <entry type="Bool" key="skipSilence">
           <default>false</default>
         </entry>
+        <entry type="Double" key="volume">
+          <default>100.0</default>
+        </entry>
     </group>
 </kcfg>
