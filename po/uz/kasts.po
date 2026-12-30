@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-12-12 12:38+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -26,19 +26,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "idiyevmh@gmail.com"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "Tariflangan ulanişda epizodni strim qilişga ruxsat berilmagan: %1"
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "Epizodni strim qilişga urinişda tarmoq ulanişi yöq: %1"
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -414,7 +414,7 @@ msgstr "iTunes"
 #, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search iTunes…"
-msgstr "iTunesʼdan qidiriş…"
+msgstr "iTunesdan qidiriş…"
 
 #: models/podcastindexsearchmodel.cpp:55
 #, kde-format
@@ -426,7 +426,7 @@ msgstr "Podcastindex"
 #, kde-format
 msgctxt "@label:textbox Placeholder text for search field"
 msgid "Search podcastindex.org…"
-msgstr "podcastindex.orgʼdan qidiriş…"
+msgstr "podcastindex.orgdan qidiriş…"
 
 #: qml/AddFeedSheet.qml:22
 #, kde-format
@@ -512,7 +512,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr "'Bekor qiliş' ilovani yopadi."
+msgstr "«Bekor qiliş» ilovani yopadi."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -524,7 +524,7 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
-"'MB zaxirasini qayta tiklaş' avvalgi maʼlumotlar bazasi yangilanişidan oldin "
+"«MB zaxirasini qayta tiklaş» avvalgi maʼlumotlar bazasi yangilanişidan oldin "
 "saqlangan nusxaga qaytarişga urinib köradi. Bu uşbu zaxira nusxasi "
 "yaratilgandan keyin qilingan barça özgarişlarni öçirib yuboradi."
 
@@ -601,76 +601,76 @@ msgstr "Oldinga suriş"
 #: qml/Desktop/DesktopPlayerControls.qml:159
 #, kde-format
 msgid "Skip forward"
-msgstr "Oldinga ötkaşiş"
+msgstr "Oldinga ötkaziş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, kde-format
 msgid "Playback rate:"
 msgstr "Ijro tezligi:"
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr "Boblar röyxatini körsatiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, kde-format
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "Epizod maʼlumotini körsatiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, kde-format
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "Uyqu taymeri sozlamalarini oçiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "Ovoz balandligi sozlamalarini oçiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr "Ovozni öçiriş/yoqiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "Köproq körsatiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "Boblar"
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr "Maʼlumotni körsatiş"
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr "Uyqu taymeri"
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, kde-format
 msgid "No Episode Title"
 msgstr "Epizod sarlavhasi yöq"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, kde-format
 msgid "No episode loaded"
@@ -689,15 +689,19 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Qidiruv provayderini tanlaş"
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, kde-format
-msgid "Subscribe"
-msgstr "Obuna böliş"
-
 #: qml/DiscoverPage.qml:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Podkastni olib taşlaş"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+#| msgid "Subscribe"
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "Obuna böliş"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -909,6 +913,11 @@ msgstr "muallif: %1"
 msgid "Refresh Podcast"
 msgstr "Podkastni yangilaş"
 
+#: qml/FeedDetailsPage.qml:187
+#, kde-format
+msgid "Subscribe"
+msgstr "Obuna böliş"
+
 #: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
@@ -926,13 +935,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "Podkastni qayta tiklaş"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
-#, kde-format
-msgctxt "@action:intoolbar"
+#: qml/FeedDetailsPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastlarni olib taşlaş"
+msgstr "Podkastni olib taşlaş"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -995,6 +1003,15 @@ msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "Podkastni qayta tiklaş"
 msgstr[1] "Podkastlarni qayta tiklaş"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Podkastni olib taşlaş"
+msgstr[1] "Podkastni olib taşlaş"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1449,17 +1466,23 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr "Joriy andozalar:"
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr "Ijro tezligini tanlaş"
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
 msgstr "Moslaştiriş"
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
+msgstr ""
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1512,28 +1535,33 @@ msgstr ""
 "statistika saqlanib qoladi."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Podkastni olib taşlaş"
-msgstr[1] "Podkastlarni olib taşlaş"
+msgstr[1] "Podkastni olib taşlaş"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Action to archive a podcast"
+#| msgid "Archive Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "Podkastni arxivlaş"
-msgstr[1] "Podkastlarni arxivlaş"
+msgstr[1] "Podkastni arxivlaş"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Action to restore an archived podcast"
+#| msgid "Restore Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "Podkastni qayta tiklaş"
-msgstr[1] "Podkastlarni qayta tiklaş"
+msgstr[1] "Podkastni qayta tiklaş"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -1773,7 +1801,7 @@ msgid ""
 "subscription feed has changed since last update"
 msgstr ""
 "Öçirilganda (standart), obunalar faqat oxirgi yangilanişdan beri obuna "
-"tasmasi özgaran bölsa qayta işlanadi"
+"tasmasi özgargan bölsa qayta işlanadi"
 
 #: qml/Settings/DownloadSettingsPage.qml:138
 #, kde-format
@@ -2030,13 +2058,13 @@ msgstr "Audio ijro backendini tanlaş"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Skip forward interval (in seconds)"
-msgstr "Oldinga ötkaşiş oraliği (soniyada)"
+msgstr "Oldinga ötkaziş oraliği (soniyada)"
 
 #: qml/Settings/PlaybackSettingsPage.qml:76
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Skip backward interval (in seconds)"
-msgstr "Orqaga ötkaşiş oraliği (soniyada)"
+msgstr "Orqaga ötkaziş oraliği (soniyada)"
 
 #: qml/Settings/PlaybackSettingsPage.qml:90
 #, kde-format
@@ -2828,7 +2856,7 @@ msgstr "Oldinga suriş"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Skip Forward"
-msgstr "Oldinga ötkaşiş"
+msgstr "Oldinga ötkaziş"
 
 #: utils/systrayicon.cpp:119
 #, kde-format
@@ -2841,6 +2869,30 @@ msgstr "Çiqiş"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Podkastni olişda xato: %1; xato: %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Podkastni olib taşlaş"
+#~ msgstr[1] "Podkastlarni olib taşlaş"
+
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Podkastni olib taşlaş"
+#~ msgstr[1] "Podkastlarni olib taşlaş"
+
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "Podkastni arxivlaş"
+#~ msgstr[1] "Podkastlarni arxivlaş"
+
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "Podkastni qayta tiklaş"
+#~ msgstr[1] "Podkastlarni qayta tiklaş"
 
 #~ msgid "Subscribed"
 #~ msgstr "Obuna bölingan"

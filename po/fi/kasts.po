@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-11-05 17:15+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -27,19 +27,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "translator@legisign.org"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "Suoratoistoa ei sallita maksullisessa yhteydessä, jakso: %1"
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "Ei verkkoyhteyttä yritettäessä suoratoistaa jaksoa: %1"
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -612,74 +612,74 @@ msgstr "Kelaa eteenpäin"
 msgid "Skip forward"
 msgstr "Hyppää eteenpäin"
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, kde-format
 msgid "Playback rate:"
 msgstr "Soittonopeus:"
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr "Näytä lukujen luettelo"
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, kde-format
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "Näytä jaksotiedot"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, kde-format
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "Ajaa uniajastimen asetukset"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "Avaa äänenvoimakkuusasetukset"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr "Vaimenna/lopeta vaimennus"
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "Näytä lisää"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "Luvut"
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr "Näytä tiedot"
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr "Uniajastin"
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, kde-format
 msgid "No Episode Title"
 msgstr "Ei jakson otsikkoa"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, kde-format
 msgid "No episode loaded"
@@ -701,15 +701,19 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Valitse tahdistuksen tarjoaja"
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, kde-format
-msgid "Subscribe"
-msgstr "Tilaa"
-
 #: qml/DiscoverPage.qml:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Poista podcast"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+#| msgid "Subscribe"
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "Tilaa"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -919,6 +923,11 @@ msgstr "tekijältä %1"
 msgid "Refresh Podcast"
 msgstr "Virkistä podcast"
 
+#: qml/FeedDetailsPage.qml:187
+#, kde-format
+msgid "Subscribe"
+msgstr "Tilaa"
+
 #: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
@@ -938,13 +947,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "Poista podcast"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
-#, kde-format
-msgctxt "@action:intoolbar"
+#: qml/FeedDetailsPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "Poista podcast"
-msgstr[1] "Poista podcast"
+msgstr "Poista podcast"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -1009,6 +1017,15 @@ msgstr[1] "Lisää podcast"
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
+msgstr[0] "Poista podcast"
+msgstr[1] "Poista podcast"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
 msgstr[0] "Poista podcast"
 msgstr[1] "Poista podcast"
 
@@ -1469,17 +1486,23 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr "Nykyiset esiasetukset:"
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr "Valitse soittonopeus"
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
 msgstr "Mukauta"
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
+msgstr ""
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1530,7 +1553,7 @@ msgstr ""
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Poista podcast"
@@ -1539,7 +1562,7 @@ msgstr[1] "Poista podcast"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
 #, fuzzy, kde-format
 #| msgid "Add Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "Lisää podcast"
@@ -1548,7 +1571,7 @@ msgstr[1] "Lisää podcast"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "Poista podcast"
@@ -2864,6 +2887,36 @@ msgstr "Lopeta"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Virhe noudettaessa podcastia: %1; virhe: %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Poista podcast"
+#~ msgstr[1] "Poista podcast"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Poista podcast"
+#~ msgstr[1] "Poista podcast"
+
+#, fuzzy
+#~| msgid "Add Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "Lisää podcast"
+#~ msgstr[1] "Lisää podcast"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "Poista podcast"
+#~ msgstr[1] "Poista podcast"
 
 #~ msgid "Subscribed"
 #~ msgstr "Tilattu"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-12-25 14:27+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -28,7 +28,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "yurchor@ukr.net"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
@@ -36,14 +36,14 @@ msgstr ""
 "Потокове передавання даних на з'єднанні з обліком передавання даних "
 "заборонено для епізоду: %1"
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr ""
 "Немає з'єднання з мережею під час спроби потокового надсилання епізоду %1"
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -610,74 +610,74 @@ msgstr "Перемотати вперед"
 msgid "Skip forward"
 msgstr "Гортати вперед"
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, kde-format
 msgid "Playback rate:"
 msgstr "Швидкість відтворення: "
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr "Показати список глав"
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, kde-format
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "Показати відомості щодо епізоду"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, kde-format
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "Відкрити параметри таймера приспляння"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "Відкрити параметри гучності"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr "Увімкнути або вимкнути звук"
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "Докладніше"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "Глави"
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr "Показати відомості"
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr "Таймер присипляння"
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, kde-format
 msgid "No Episode Title"
 msgstr "Немає заголовка епізоду"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, kde-format
 msgid "No episode loaded"
@@ -696,15 +696,19 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Виберіть надавача послуг пошуку"
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, kde-format
-msgid "Subscribe"
-msgstr "Підписатися"
-
 #: qml/DiscoverPage.qml:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Вилучити трансляцію"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+#| msgid "Subscribe"
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "Підписатися"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -916,6 +920,11 @@ msgstr "%1"
 msgid "Refresh Podcast"
 msgstr "Оновити трансляцію"
 
+#: qml/FeedDetailsPage.qml:187
+#, kde-format
+msgid "Subscribe"
+msgstr "Підписатися"
+
 #: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
@@ -933,15 +942,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "Відновити трансляцію"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
-#, kde-format
-msgctxt "@action:intoolbar"
+#: qml/FeedDetailsPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "Вилучити трансляції"
-msgstr[1] "Вилучити трансляції"
-msgstr[2] "Вилучити трансляції"
-msgstr[3] "Вилучити трансляцію"
+msgstr "Вилучити трансляцію"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -1012,6 +1018,17 @@ msgstr[0] "Відновити трансляції"
 msgstr[1] "Відновити трансляції"
 msgstr[2] "Відновити трансляції"
 msgstr[3] "Відновити трансляцію"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Вилучити трансляцію"
+msgstr[1] "Вилучити трансляцію"
+msgstr[2] "Вилучити трансляцію"
+msgstr[3] "Вилучити трансляцію"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1475,17 +1492,23 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr "Поточні набори налаштувань:"
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr "Виберіть швидкість відтворення"
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
 msgstr "Налаштувати"
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
+msgstr ""
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1542,33 +1565,38 @@ msgstr ""
 "дані будуть збережені."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Вилучити трансляції"
-msgstr[1] "Вилучити трансляції"
-msgstr[2] "Вилучити трансляції"
+msgstr[0] "Вилучити трансляцію"
+msgstr[1] "Вилучити трансляцію"
+msgstr[2] "Вилучити трансляцію"
 msgstr[3] "Вилучити трансляцію"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Action to archive a podcast"
+#| msgid "Archive Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Архівувати трансляції"
-msgstr[1] "Архівувати трансляції"
-msgstr[2] "Архівувати трансляції"
+msgstr[0] "Архівувати трансляцію"
+msgstr[1] "Архівувати трансляцію"
+msgstr[2] "Архівувати трансляцію"
 msgstr[3] "Архівувати трансляцію"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Action to restore an archived podcast"
+#| msgid "Restore Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Відновити трансляції"
-msgstr[1] "Відновити трансляції"
-msgstr[2] "Відновити трансляції"
+msgstr[0] "Відновити трансляцію"
+msgstr[1] "Відновити трансляцію"
+msgstr[2] "Відновити трансляцію"
 msgstr[3] "Відновити трансляцію"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
@@ -2892,6 +2920,38 @@ msgstr "Вийти"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Помилка під час спроби отримати трансляцію: %1; помилка: %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Вилучити трансляції"
+#~ msgstr[1] "Вилучити трансляції"
+#~ msgstr[2] "Вилучити трансляції"
+#~ msgstr[3] "Вилучити трансляцію"
+
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Вилучити трансляції"
+#~ msgstr[1] "Вилучити трансляції"
+#~ msgstr[2] "Вилучити трансляції"
+#~ msgstr[3] "Вилучити трансляцію"
+
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "Архівувати трансляції"
+#~ msgstr[1] "Архівувати трансляції"
+#~ msgstr[2] "Архівувати трансляції"
+#~ msgstr[3] "Архівувати трансляцію"
+
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "Відновити трансляції"
+#~ msgstr[1] "Відновити трансляції"
+#~ msgstr[2] "Відновити трансляції"
+#~ msgstr[3] "Відновити трансляцію"
 
 #~ msgid "Subscribed"
 #~ msgstr "Підписаний"

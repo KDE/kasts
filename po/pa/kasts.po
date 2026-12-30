@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2021-06-21 09:28-0700\n"
 "Last-Translator: A S Alam <aalam@satluj.org>\n"
 "Language-Team: Punjabi <punjabi-users@lists.sf.net>\n"
@@ -27,19 +27,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "alam yellow @gmail.com"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr ""
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr ""
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -619,33 +619,33 @@ msgstr ""
 msgid "Skip forward"
 msgstr ""
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, fuzzy, kde-format
 #| msgid "Play Settings"
 msgid "Playback rate:"
 msgstr "ਚਲਾਉਣ ਸੈਟਿੰਗਾਂ"
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr ""
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, fuzzy, kde-format
 #| msgid "New Episodes"
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "ਨਵੇਂ ਐਪੀਸੋਡ"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, fuzzy, kde-format
 #| msgid "Play Settings"
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "ਚਲਾਉਣ ਸੈਟਿੰਗਾਂ"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, fuzzy, kde-format
 #| msgid "Play Settings"
@@ -653,46 +653,46 @@ msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "ਚਲਾਉਣ ਸੈਟਿੰਗਾਂ"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr ""
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, fuzzy, kde-format
 #| msgid "Error Log"
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "ਗਲਤੀ ਦਾ ਲਾਗ"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr ""
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr ""
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr ""
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, fuzzy, kde-format
 #| msgid "No Episodes Available"
 msgid "No Episode Title"
 msgstr "ਕੋਈ ਐਪੀਸੋਡ ਮੌਜੂਦ ਨਹੀਂ ਹੈ"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, fuzzy, kde-format
 #| msgid "No Episodes Available"
@@ -712,16 +712,18 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr ""
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, fuzzy, kde-format
-msgid "Subscribe"
-msgstr "ਮੈਂਬਰ ਹੋ: %1"
-
 #: qml/DiscoverPage.qml:147
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "ਮੈਂਬਰ ਹੋ: %1"
 
 #: qml/EntryPage.qml:41
 #, fuzzy, kde-format
@@ -952,6 +954,11 @@ msgstr "%1 ਵਲੋਂ"
 msgid "Refresh Podcast"
 msgstr "ਪੋਡਕਾਸਟ ਤਾਜ਼ਾ ਕਰੋ"
 
+#: qml/FeedDetailsPage.qml:187
+#, fuzzy, kde-format
+msgid "Subscribe"
+msgstr "ਮੈਂਬਰ ਹੋ: %1"
+
 #: qml/FeedDetailsPage.qml:194
 #, fuzzy, kde-format
 #| msgid "Details"
@@ -972,14 +979,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "ਪੋਡਕਾਸਟ ਹਟਾਓ"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
+#: qml/FeedDetailsPage.qml:243
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:intoolbar"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
-msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+msgstr "ਪੋਡਕਾਸਟ ਹਟਾਓ"
 
 #: qml/FeedDetailsPage.qml:307
 #, fuzzy, kde-format
@@ -1044,6 +1049,15 @@ msgstr[1] "ਪੋਡਕਾਸਟ ਜੋੜੋ"
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
+msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
 msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
 msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
 
@@ -1526,16 +1540,22 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr ""
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr ""
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
+msgstr ""
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
 msgstr ""
 
 #: qml/QueuePage.qml:81
@@ -1589,7 +1609,7 @@ msgstr ""
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
@@ -1598,7 +1618,7 @@ msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
 #, fuzzy, kde-format
 #| msgid "Add Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "ਪੋਡਕਾਸਟ ਜੋੜੋ"
@@ -1607,7 +1627,7 @@ msgstr[1] "ਪੋਡਕਾਸਟ ਜੋੜੋ"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
@@ -2936,6 +2956,38 @@ msgstr ""
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+#~ msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+#~ msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+
+#, fuzzy
+#~| msgid "Add Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "ਪੋਡਕਾਸਟ ਜੋੜੋ"
+#~ msgstr[1] "ਪੋਡਕਾਸਟ ਜੋੜੋ"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
+#~ msgstr[1] "ਪੋਡਕਾਸਟ ਹਟਾਓ"
 
 #, fuzzy
 #~ msgid "Subscribed"

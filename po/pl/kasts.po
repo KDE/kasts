@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-11-22 09:24+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -29,20 +29,20 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "lukasz.wojnilowicz@gmail.com, ignacy.kajdan@gmail.com"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "Strumieniowanie w sieci taryfowej jest niedozwolone dla odcinka: %1"
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr ""
 "Podczas próby strumieniowania odcinka %1 nie było połączenia sieciowego"
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -611,74 +611,74 @@ msgstr "Szukaj w przód"
 msgid "Skip forward"
 msgstr "Przejdź naprzód"
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, kde-format
 msgid "Playback rate:"
 msgstr "Szybkość odtwarzania:"
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr "Pokaż spis rozdziałów"
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, kde-format
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "Pokaż szczegóły o odcinku"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, kde-format
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "Otwórz ustawienia odliczania do uśpienia"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "Otwórz ustawienia głośności"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr "Przełącz wyciszenie"
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "Pokaż więcej"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "Rozdziały"
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr "Pokaż informacje"
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr "Odliczanie do uśpienia"
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, kde-format
 msgid "No Episode Title"
 msgstr "Brak tytułu odcinka"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, kde-format
 msgid "No episode loaded"
@@ -697,15 +697,19 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Wybierz dostawcę wyszukiwania"
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, kde-format
-msgid "Subscribe"
-msgstr "Śledź"
-
 #: qml/DiscoverPage.qml:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Usuń podkast"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+#| msgid "Subscribe"
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "Śledź"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -915,6 +919,11 @@ msgstr "przez %1"
 msgid "Refresh Podcast"
 msgstr "Odśwież podkast"
 
+#: qml/FeedDetailsPage.qml:187
+#, kde-format
+msgid "Subscribe"
+msgstr "Śledź"
+
 #: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
@@ -934,14 +943,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "Usuń podkast"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
-#, kde-format
-msgctxt "@action:intoolbar"
+#: qml/FeedDetailsPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "Usuń podkast"
-msgstr[1] "Usuń podkast"
-msgstr[2] "Usuń podkast"
+msgstr "Usuń podkast"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -1009,6 +1016,16 @@ msgstr[2] "Dodaj podkast"
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
+msgstr[0] "Usuń podkast"
+msgstr[1] "Usuń podkast"
+msgstr[2] "Usuń podkast"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
 msgstr[0] "Usuń podkast"
 msgstr[1] "Usuń podkast"
 msgstr[2] "Usuń podkast"
@@ -1472,17 +1489,23 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr "Bieżące nastawy:"
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr "Wybierz szybkość odtwarzania"
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
 msgstr "Dostosuj"
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
+msgstr ""
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1535,7 +1558,7 @@ msgstr ""
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Usuń podkast"
@@ -1545,7 +1568,7 @@ msgstr[2] "Usuń podkast"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
 #, fuzzy, kde-format
 #| msgid "Add Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "Dodaj podkast"
@@ -1555,7 +1578,7 @@ msgstr[2] "Dodaj podkast"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "Usuń podkast"
@@ -2877,6 +2900,40 @@ msgstr "Zakończ"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Błąd przy pobieraniu podkastu: %1; błąd: %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Usuń podkast"
+#~ msgstr[1] "Usuń podkast"
+#~ msgstr[2] "Usuń podkast"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Usuń podkast"
+#~ msgstr[1] "Usuń podkast"
+#~ msgstr[2] "Usuń podkast"
+
+#, fuzzy
+#~| msgid "Add Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "Dodaj podkast"
+#~ msgstr[1] "Dodaj podkast"
+#~ msgstr[2] "Dodaj podkast"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "Usuń podkast"
+#~ msgstr[1] "Usuń podkast"
+#~ msgstr[2] "Usuń podkast"
 
 #~ msgid "Subscribed"
 #~ msgstr "Śledzone"

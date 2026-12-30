@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-11-22 00:20+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -27,19 +27,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "kde@peremen.name"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "종량제 연결에서 에피소드에 대한 스트리밍이 허용되지 않음: %1"
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "에피소드를 스트림하려고 시도했지만 네트워크에 연결되지 않았음: %1"
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -607,74 +607,74 @@ msgstr "빨리 감기"
 msgid "Skip forward"
 msgstr "앞으로 건너뛰기"
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, kde-format
 msgid "Playback rate:"
 msgstr "재생 속도:"
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr "챕터 목록 표시"
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, kde-format
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "에피소드 정보 표시"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, kde-format
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "수면 타이머 설정 열기"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "음량 설정 열기"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr "음소거 전환"
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "더 보기"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "챕터"
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr "정보 표시"
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr "수면 타이머"
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, kde-format
 msgid "No Episode Title"
 msgstr "에피소드 제목 없음"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, kde-format
 msgid "No episode loaded"
@@ -693,15 +693,19 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "검색 공급자 선택"
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, kde-format
-msgid "Subscribe"
-msgstr "구독"
-
 #: qml/DiscoverPage.qml:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "팟캐스트 삭제"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+#| msgid "Subscribe"
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "구독"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -911,6 +915,11 @@ msgstr "제작: %1"
 msgid "Refresh Podcast"
 msgstr "팟캐스트 새로 고침"
 
+#: qml/FeedDetailsPage.qml:187
+#, kde-format
+msgid "Subscribe"
+msgstr "구독"
+
 #: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
@@ -930,12 +939,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "팟캐스트 삭제"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
-#, kde-format
-msgctxt "@action:intoolbar"
+#: qml/FeedDetailsPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "팟캐스트 삭제"
+msgstr "팟캐스트 삭제"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -997,6 +1006,14 @@ msgstr[0] "팟캐스트 추가"
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
+msgstr[0] "팟캐스트 삭제"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
 msgstr[0] "팟캐스트 삭제"
 
 #: qml/FeedListGridView.qml:224
@@ -1449,17 +1466,23 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr "현재 사전 설정:"
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr "재생 속도 설정"
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
 msgstr "사용자 정의"
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
+msgstr ""
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1508,7 +1531,7 @@ msgstr ""
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "팟캐스트 삭제"
@@ -1516,7 +1539,7 @@ msgstr[0] "팟캐스트 삭제"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
 #, fuzzy, kde-format
 #| msgid "Add Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "팟캐스트 추가"
@@ -1524,7 +1547,7 @@ msgstr[0] "팟캐스트 추가"
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
-msgctxt "@action:button"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "팟캐스트 삭제"
@@ -2829,6 +2852,32 @@ msgstr "끝내기"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "%1 팟캐스트를 가져오는 중 오류 발생. 오류: %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "팟캐스트 삭제"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "팟캐스트 삭제"
+
+#, fuzzy
+#~| msgid "Add Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "팟캐스트 추가"
+
+#, fuzzy
+#~| msgid "Remove Podcast"
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "팟캐스트 삭제"
 
 #~ msgid "Subscribed"
 #~ msgstr "구독 중"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:07+0000\n"
 "PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -28,19 +28,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "rprieditis@gmail.com"
 
-#: audiomanager.cpp:500
+#: audiomanager.cpp:535
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "Straumēt mērītā savienojumā nav atļauts epizodei: %1"
 
-#: audiomanager.cpp:509
+#: audiomanager.cpp:544
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "Mēģinot straumēt epizodi, nav tīkla savienojuma: %1"
 
-#: audiomanager.cpp:668
+#: audiomanager.cpp:703
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -604,74 +604,74 @@ msgstr "Pārtīt uz priekšu"
 msgid "Skip forward"
 msgstr "Pārlēkt uz priekšu"
 
-#: qml/Desktop/DesktopPlayerControls.qml:179
+#: qml/Desktop/DesktopPlayerControls.qml:186
 #, kde-format
 msgid "Playback rate:"
 msgstr "Atskaņošanas ātrums:"
 
-#: qml/Desktop/DesktopPlayerControls.qml:234
+#: qml/Desktop/DesktopPlayerControls.qml:241
 #, kde-format
 msgctxt "@action:button"
 msgid "Show chapter list"
 msgstr "Rādīt nodaļu sarakstu"
 
-#: qml/Desktop/DesktopPlayerControls.qml:245
+#: qml/Desktop/DesktopPlayerControls.qml:252
 #, kde-format
 msgctxt "@action:button"
 msgid "Show episode info"
 msgstr "Rādīt epizodes informāciju"
 
-#: qml/Desktop/DesktopPlayerControls.qml:256
+#: qml/Desktop/DesktopPlayerControls.qml:263
 #, kde-format
 msgctxt "@action:button"
 msgid "Open sleep timer settings"
 msgstr "Atvērt miega taimera iestatījumus"
 
-#: qml/Desktop/DesktopPlayerControls.qml:270
+#: qml/Desktop/DesktopPlayerControls.qml:277
 #: qml/Mobile/MobilePlayerControls.qml:352
 #, kde-format
 msgctxt "@action:button"
 msgid "Open volume settings"
 msgstr "Atvērt skaļuma iestatījumus"
 
-#: qml/Desktop/DesktopPlayerControls.qml:302
+#: qml/Desktop/DesktopPlayerControls.qml:309
 #: qml/Mobile/MobilePlayerControls.qml:382
 #, kde-format
 msgctxt "@action:button"
 msgid "Toggle mute"
 msgstr "Pārslēgt apklusināšanu"
 
-#: qml/Desktop/DesktopPlayerControls.qml:318
+#: qml/Desktop/DesktopPlayerControls.qml:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Show more"
 msgstr "Rādīt vairāk"
 
-#: qml/Desktop/DesktopPlayerControls.qml:347 qml/EntryPage.qml:141
+#: qml/Desktop/DesktopPlayerControls.qml:354 qml/EntryPage.qml:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Chapters"
 msgstr "Nodaļas"
 
-#: qml/Desktop/DesktopPlayerControls.qml:355
+#: qml/Desktop/DesktopPlayerControls.qml:362
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Info"
 msgstr "Rādīt informāciju"
 
-#: qml/Desktop/DesktopPlayerControls.qml:365
+#: qml/Desktop/DesktopPlayerControls.qml:372
 #, kde-format
 msgctxt "@action:button"
 msgid "Sleep Timer"
 msgstr "Miega taimeris"
 
-#: qml/Desktop/DesktopPlayerControls.qml:396 qml/Desktop/HeaderBar.qml:33
+#: qml/Desktop/DesktopPlayerControls.qml:403 qml/Desktop/HeaderBar.qml:33
 #: qml/Mobile/MobilePlayerControls.qml:188
 #, kde-format
 msgid "No Episode Title"
 msgstr "Nav epizodes nosaukuma"
 
-#: qml/Desktop/DesktopPlayerControls.qml:401 qml/Desktop/HeaderBar.qml:137
+#: qml/Desktop/DesktopPlayerControls.qml:408 qml/Desktop/HeaderBar.qml:137
 #: qml/Mobile/MobilePlayerControls.qml:198
 #, kde-format
 msgid "No episode loaded"
@@ -690,15 +690,19 @@ msgctxt "@action:intoolbar"
 msgid "Select Search Provider"
 msgstr "Izvēlēties meklēšanas nodrošinātāju"
 
-#: qml/DiscoverPage.qml:147 qml/FeedDetailsPage.qml:187
-#, kde-format
-msgid "Subscribe"
-msgstr "Abonēt"
-
 #: qml/DiscoverPage.qml:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Noņemt raidierakstu"
+
+#: qml/DiscoverPage.qml:147
+#, fuzzy, kde-format
+#| msgid "Subscribe"
+msgctxt "@action:button on discover page delegate"
+msgid "Subscribe"
+msgstr "Abonēt"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -910,6 +914,11 @@ msgstr "autors: %1"
 msgid "Refresh Podcast"
 msgstr "Atsvaidzināt raidierakstu"
 
+#: qml/FeedDetailsPage.qml:187
+#, kde-format
+msgid "Subscribe"
+msgstr "Abonēt"
+
 #: qml/FeedDetailsPage.qml:194
 #, kde-format
 msgid "Show Details"
@@ -927,14 +936,12 @@ msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
 msgstr "Atjaunot raidierakstu"
 
-#: qml/FeedDetailsPage.qml:243 qml/FeedListGridView.qml:208
-#, kde-format
-msgctxt "@action:intoolbar"
+#: qml/FeedDetailsPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgid_plural "Remove Podcasts"
-msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstus"
-msgstr[2] "Noņemt raidierakstus"
+msgstr "Noņemt raidierakstu"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -1001,6 +1008,16 @@ msgid_plural "Restore Podcasts"
 msgstr[0] "Atjaunot raidierakstu"
 msgstr[1] "Atjaunot raidierakstus"
 msgstr[2] "Atjaunot raidierakstus"
+
+#: qml/FeedListGridView.qml:208
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:intoolbar on podcast subscription list"
+msgid "Remove Podcast"
+msgid_plural "Remove Podcasts"
+msgstr[0] "Noņemt raidierakstu"
+msgstr[1] "Noņemt raidierakstu"
+msgstr[2] "Noņemt raidierakstu"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1458,17 +1475,23 @@ msgctxt "@title:group List of custom playback rates"
 msgid "Current Presets:"
 msgstr "Pašreizējās sagataves:"
 
-#: qml/PlaybackRateMenu.qml:20
+#: qml/PlaybackRateMenu.qml:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Playback Rate"
 msgstr "Izvēlieties atskaņošanas ātrumu"
 
-#: qml/PlaybackRateMenu.qml:55
+#: qml/PlaybackRateMenu.qml:70
 #, kde-format
 msgctxt "@action:button"
 msgid "Customize"
 msgstr "Pielāgot"
+
+#: qml/PlaybackRateMenu.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Skip Silence"
+msgstr ""
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1523,31 +1546,36 @@ msgstr ""
 "atskaņošanas statusi un statistika tiek saglabāti."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgid "Remove Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Noņemt raidierakstu"
-msgstr[1] "Noņemt raidierakstus"
-msgstr[2] "Noņemt raidierakstus"
+msgstr[1] "Noņemt raidierakstu"
+msgstr[2] "Noņemt raidierakstu"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Action to archive a podcast"
+#| msgid "Archive Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "Arhivēt raidierakstu"
-msgstr[1] "Arhivēt raidierakstus"
-msgstr[2] "Arhivēt raidierakstus"
+msgstr[1] "Arhivēt raidierakstu"
+msgstr[2] "Arhivēt raidierakstu"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, kde-format
-msgctxt "@action:button"
+#, fuzzy, kde-format
+#| msgctxt "@action:intoolbar Action to restore an archived podcast"
+#| msgid "Restore Podcast"
+msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "Atjaunot raidierakstu"
-msgstr[1] "Atjaunot raidierakstus"
-msgstr[2] "Atjaunot raidierakstus"
+msgstr[1] "Atjaunot raidierakstu"
+msgstr[2] "Atjaunot raidierakstu"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2857,3 +2885,31 @@ msgstr "Iziet"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Kļūda, iegūstot raidierakstu: %1; kļūda: %2"
+
+#~ msgctxt "@action:intoolbar"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Noņemt raidierakstu"
+#~ msgstr[1] "Noņemt raidierakstus"
+#~ msgstr[2] "Noņemt raidierakstus"
+
+#~ msgctxt "@action:button"
+#~ msgid "Remove Podcast"
+#~ msgid_plural "Remove Podcasts"
+#~ msgstr[0] "Noņemt raidierakstu"
+#~ msgstr[1] "Noņemt raidierakstus"
+#~ msgstr[2] "Noņemt raidierakstus"
+
+#~ msgctxt "@action:button"
+#~ msgid "Archive Podcast"
+#~ msgid_plural "Archive Podcasts"
+#~ msgstr[0] "Arhivēt raidierakstu"
+#~ msgstr[1] "Arhivēt raidierakstus"
+#~ msgstr[2] "Arhivēt raidierakstus"
+
+#~ msgctxt "@action:button"
+#~ msgid "Restore Podcast"
+#~ msgid_plural "Restore Podcasts"
+#~ msgstr[0] "Atjaunot raidierakstu"
+#~ msgstr[1] "Atjaunot raidierakstus"
+#~ msgstr[2] "Atjaunot raidierakstus"
