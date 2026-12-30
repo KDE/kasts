@@ -22,42 +22,11 @@ Kirigami.ScrollablePage {
 
     title: KI18n.i18nc("@title of page allowing to search for new podcasts online", "Discover")
 
-    readonly property list<AbstractPodcastSearchModel> searchModels: [
-        PodcastIndexSearchModel {},
-        ItunesSearchModel {}
-    ]
+    required property list<AbstractPodcastSearchModel> searchModels
+    required property AbstractPodcastSearchModel podcastSearchModel
+    required property Component searchProviderMenuComponent
 
-    property AbstractPodcastSearchModel podcastSearchModel: searchModels[0]
-
-    readonly property Component searchProviderMenuComponent: Component {
-        Addons.ConvergentContextMenu {
-            id: searchProviderMenu
-
-            // property Controls.ActionGroup searchProviderGroup: Controls.ActionGroup {}
-
-            readonly property Instantiator instantiator: Instantiator {
-                model: root.searchModels
-
-                delegate: Kirigami.Action {
-                    required property AbstractPodcastSearchModel modelData
-
-                    text: modelData.name
-                    checkable: true
-                    autoExclusive: true
-                    checked: modelData.name == root.podcastSearchModel.name
-                    onTriggered: {
-                        root.podcastSearchModel = Qt.binding(() => {
-                            return modelData;
-                        });
-                    }
-                }
-
-                onObjectAdded: (index, object) => {
-                    searchProviderMenu.actions.push(object as Kirigami.Action);
-                }
-            }
-        }
-    }
+    property alias searchText: textField.text
 
     header: Controls.Control {
         padding: Kirigami.Units.largeSpacing

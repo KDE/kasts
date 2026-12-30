@@ -149,6 +149,22 @@ GridView {
         }
     }
 
+    Addons.FloatingButton {
+        anchors {
+            right: root.right
+            rightMargin: Kirigami.Units.largeSpacing
+            bottom: root.bottom
+            bottomMargin: Kirigami.Units.largeSpacing
+        }
+
+        visible: Kirigami.Settings.isMobile && !root.model.archived && root.count > 0
+        action: Kirigami.Action {
+            text: KI18n.i18nc("@title of page to add new podcasts", "Add Podcasts")
+            icon.name: "list-add"
+            onTriggered: (root.Controls.ApplicationWindow.window as Main).pushPage("AddFeedPage")
+        }
+    }
+
     // For lack of a better place, we put generic entry list actions here so
     // they can be re-used across the different ListViews.
     property Kirigami.Action selectAllAction: Kirigami.Action {

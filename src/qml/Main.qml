@@ -11,6 +11,7 @@ import QtQuick
 import QtQuick.Controls as Controls
 
 import org.kde.kirigami as Kirigami
+import org.kde.kirigamiaddons.settings as KirigamiSettings
 import org.kde.config as KConfig
 import org.kde.ki18n
 
@@ -70,6 +71,52 @@ Kirigami.ApplicationWindow {
         }
     }
     property string currentPage: ""
+
+    readonly property bool mobileSettingsOpened: Kirigami.Settings.isMobile && root.pageStack.layers.depth >= 2 && (root.pageStack.layers.get(1, Controls.StackView.DontLoad)?.title === "Settings")
+    readonly property Kirigami.Action queuePageAction: Kirigami.Action {
+        icon.name: "view-media-playlist"
+        text: KI18n.i18nc("@title of page showing the list queued items; this is the noun 'the queue', not the verb", "Queue")
+        checkable: false
+        checked: "QueuePage" === root.currentPage && !root.mobileSettingsOpened
+        onTriggered: {
+            root.pushPage("QueuePage");
+        }
+    }
+    readonly property Kirigami.Action feedListPageAction: Kirigami.Action {
+        icon.name: "bookmarks"
+        text: KI18n.i18nc("@title of page with list of podcast subscriptions", "Subscriptions")
+        checkable: false
+        checked: "FeedListPage" === root.currentPage && !root.mobileSettingsOpened
+        onTriggered: {
+            root.pushPage("FeedListPage");
+        }
+    }
+    readonly property Kirigami.Action episodeListPageAction: Kirigami.Action {
+        icon.name: "rss"
+        text: KI18n.i18nc("@title of page with list of podcast episodes", "Episodes")
+        checkable: false
+        checked: "EpisodeListPage" === root.currentPage && !root.mobileSettingsOpened
+        onTriggered: {
+            root.pushPage("EpisodeListPage");
+        }
+    }
+    readonly property Kirigami.Action addFeedPageAction: Kirigami.Action {
+        text: KI18n.i18nc("@title of page to add new podcasts", "Add Podcasts")
+        icon.name: "list-add"
+        checked: "AddFeedPage" === root.currentPage && !root.mobileSettingsOpened
+        onTriggered: {
+            root.pushPage("AddFeedPage");
+        }
+    }
+    readonly property Kirigami.Action settingsPageAction: Kirigami.Action {
+        icon.name: "settings-configure"
+        text: KI18n.i18nc("@title of dialog with app settings", "Settings")
+        checkable: false
+        checked: root.mobileSettingsOpened
+        onTriggered: {
+            root.pushPage("SettingsView");
+        }
+    }
 
     function pushPage(page: string): void {
         if (page === "SettingsView") {
@@ -179,6 +226,7 @@ Kirigami.ApplicationWindow {
         height: visible ? implicitHeight : 0
         active: Kirigami.Settings.isMobile && !root.isWidescreen
         sourceComponent: BottomToolbar {
+            actions: [root.queuePageAction, root.feedListPageAction, root.episodeListPageAction, root.settingsPageAction]
             visible: opacity > 0
             opacity: (!footerLoader.item || (footerLoader.item as Flickable).contentY === 0) ? 1 : 0
             Behavior on opacity {

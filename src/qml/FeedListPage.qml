@@ -139,14 +139,6 @@ Kirigami.ScrollablePage {
 
     property list<Kirigami.Action> pageActions: [
         Kirigami.Action {
-            visible: Kirigami.Settings.isMobile
-            text: KI18n.i18nc("@title of page allowing to search for new podcasts online", "Discover")
-            icon.name: "search"
-            onTriggered: {
-                ((root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow).pageStack as Kirigami.PageRow).push(Qt.createComponent("org.kde.kasts", "DiscoverPage"));
-            }
-        },
-        Kirigami.Action {
             visible: !root.archived
             text: KI18n.i18nc("@action:intoolbar", "Refresh All Podcasts")
             icon.name: "view-refresh"
@@ -318,8 +310,8 @@ Kirigami.ScrollablePage {
                     Layout.topMargin: Kirigami.Units.gridUnit
                     action: Kirigami.Action {
                         icon.name: "search"
-                        text: KI18n.i18nc("@action:button", "Search Online")
-                        onTriggered: (root.Controls.ApplicationWindow.window as Main).pushPage("DiscoverPage")
+                        text: KI18n.i18nc("@action:button to open page to discover new podcasts online", "Discover Online")
+                        onTriggered: (root.Controls.ApplicationWindow.window as Main).pushPage("AddFeedPage")
                     }
                 }
 

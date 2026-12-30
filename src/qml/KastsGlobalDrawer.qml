@@ -9,7 +9,6 @@ import QtQuick.Controls as Controls
 import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
-import org.kde.kirigamiaddons.settings as KirigamiSettings
 import org.kde.ki18n
 
 import org.kde.kasts
@@ -20,13 +19,11 @@ Kirigami.OverlayDrawer {
     closePolicy: Controls.Popup.NoAutoClose
     edge: Application.layoutDirection === Qt.RightToLeft ? Qt.RightEdge : Qt.LeftEdge
 
+    readonly property Main main: root.Controls.ApplicationWindow.window as Main
     readonly property real pinnedWidth: Kirigami.Units.gridUnit * 3
     readonly property real widescreenBigWidth: Kirigami.Units.gridUnit * 10
-    readonly property int isWidescreen: (root.Controls.ApplicationWindow.window as Main).isWidescreen
+    readonly property int isWidescreen: root.main.isWidescreen
     readonly property int buttonDisplayMode: isWidescreen && !Kirigami.Settings.isMobile ? Kirigami.NavigationTabButton.TextBesideIcon : Kirigami.NavigationTabButton.IconOnly
-
-    // Keep track of the settings page being opened on the layer stack for mobile
-    readonly property bool settingsOpened: Kirigami.Settings.isMobile && (Controls.ApplicationWindow.window as Main).pageStack.layers.depth >= 2 && ((Controls.ApplicationWindow.window as Main).pageStack.layers.currentItem as KirigamiSettings.ConfigurationView).title === "Settings"
 
     width: leftPadding + rightPadding + ((Controls.ApplicationWindow.window as Main).showGlobalDrawer ? (isWidescreen && !Kirigami.Settings.isMobile ? widescreenBigWidth : pinnedWidth) : 0)
 
@@ -40,14 +37,14 @@ Kirigami.OverlayDrawer {
 
     contentItem: Loader {
         id: sidebarColumn
-        active: (root.Controls.ApplicationWindow.window as Main).showGlobalDrawer
+        active: root.main.showGlobalDrawer
 
         sourceComponent: ColumnLayout {
             spacing: 0
 
             Controls.ToolBar {
                 Layout.fillWidth: true
-                Layout.preferredHeight: (root.Controls.ApplicationWindow.window as Main).pageStack.globalToolBar.preferredHeight
+                Layout.preferredHeight: root.main.pageStack.globalToolBar.preferredHeight
 
                 leftPadding: Kirigami.Units.smallSpacing
                 rightPadding: Kirigami.Units.smallSpacing
@@ -74,42 +71,25 @@ Kirigami.OverlayDrawer {
                     Kirigami.NavigationTabButton {
                         Layout.fillWidth: true
                         display: root.buttonDisplayMode
-                        text: KI18n.i18nc("@title of page showing the list queued items; this is the noun 'the queue', not the verb", "Queue")
-                        icon.name: "source-playlist"
-                        checked: (root.Controls.ApplicationWindow.window as Main).currentPage == "QueuePage" && !root.settingsOpened
-                        onClicked: {
-                            (root.Controls.ApplicationWindow.window as Main).pushPage("QueuePage");
-                        }
+                        action: root.main.queuePageAction
                     }
+
                     Kirigami.NavigationTabButton {
                         Layout.fillWidth: true
                         display: root.buttonDisplayMode
-                        text: KI18n.i18nc("@title of page allowing to search for new podcasts online", "Discover")
-                        icon.name: "search"
-                        checked: (root.Controls.ApplicationWindow.window as Main).currentPage == "DiscoverPage" && !root.settingsOpened
-                        onClicked: {
-                            (root.Controls.ApplicationWindow.window as Main).pushPage("DiscoverPage");
-                        }
+                        action: root.main.feedListPageAction
                     }
+
                     Kirigami.NavigationTabButton {
                         Layout.fillWidth: true
                         display: root.buttonDisplayMode
-                        text: KI18n.i18nc("@title of page with list of podcast subscriptions", "Subscriptions")
-                        icon.name: "bookmarks"
-                        checked: (root.Controls.ApplicationWindow.window as Main).currentPage == "FeedListPage" && !root.settingsOpened
-                        onClicked: {
-                            (root.Controls.ApplicationWindow.window as Main).pushPage("FeedListPage");
-                        }
+                        action: root.main.episodeListPageAction
                     }
+
                     Kirigami.NavigationTabButton {
                         Layout.fillWidth: true
                         display: root.buttonDisplayMode
-                        text: KI18n.i18nc("@title of page with list of podcast episodes", "Episodes")
-                        icon.name: "rss"
-                        checked: (root.Controls.ApplicationWindow.window as Main).currentPage == "EpisodeListPage" && !root.settingsOpened
-                        onClicked: {
-                            (root.Controls.ApplicationWindow.window as Main).pushPage("EpisodeListPage");
-                        }
+                        action: root.main.addFeedPageAction
                     }
                 }
             }
@@ -123,14 +103,7 @@ Kirigami.OverlayDrawer {
             Kirigami.NavigationTabButton {
                 Layout.fillWidth: true
                 display: root.buttonDisplayMode
-                text: KI18n.i18nc("@title of dialog with app settings", "Settings")
-                icon.name: "settings-configure"
-                checked: root.settingsOpened
-                onClicked: {
-                    if (!Kirigami.Settings.isMobile)
-                        checked = false;
-                    (root.Controls.ApplicationWindow.window as Main).pushPage("SettingsView");
-                }
+                action: root.main.settingsPageAction
             }
         }
     }

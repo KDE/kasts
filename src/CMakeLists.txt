@@ -89,6 +89,7 @@ qt_add_qml_module(kasts URI org.kde.kasts
         qml/FeedListGridView.qml
         qml/EntryPage.qml
         qml/FeedDetailsPage.qml
+        qml/AddFeedPage.qml
         qml/AddFeedSheet.qml
         qml/FeedListDelegate.qml
         qml/Mobile/MinimizedPlayerControls.qml
