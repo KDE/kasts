@@ -179,7 +179,7 @@ private Q_SLOTS:
     void savePlayPositionToDB(const qint64 position, const qint64 entryuid);
     void setEntryInfo(DataTypes::EntryFeedDetails entry);
     void prepareAudio(const QUrl &loadUrl);
-    void checkForPendingSeek();
+    void checkForPendingOperations();
     void updateMetaData();
 
 private:

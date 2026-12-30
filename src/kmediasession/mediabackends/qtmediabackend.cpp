@@ -136,7 +136,11 @@ KMediaSession::PlaybackState QtMediaBackend::playbackState() const
 qreal QtMediaBackend::playbackRate() const
 {
     qCDebug(QtMediaBackendLog) << "QtMediaBackend::playbackRate()";
-    return d->m_player.playbackRate();
+    if (d->m_isSkippingSilence) {
+        return d->m_normalRate;
+    } else {
+        return d->m_player.playbackRate();
+    }
 }
 
 KMediaSession::Error QtMediaBackend::error() const
@@ -207,7 +211,12 @@ void QtMediaBackend::setPosition(qint64 position)
 void QtMediaBackend::setPlaybackRate(qreal rate)
 {
     qCDebug(QtMediaBackendLog) << "QtMediaBackend::setPlaybackRate(" << rate << ")";
-    d->m_player.setPlaybackRate(rate);
+    if (d->m_isSkippingSilence) {
+        d->m_normalRate = rate;
+        Q_EMIT playbackRateChanged(rate);
+    } else {
+        d->m_player.setPlaybackRate(rate);
+    }
 }
 
 void QtMediaBackend::setSkipSilence(bool skip)

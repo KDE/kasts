@@ -61,6 +61,7 @@ private:
     //   * any positive value indicates that a seek to position=m_pendingSeek is
     //     still pending
     qint64 m_pendingSeek = -1;
+    qreal m_pendingRate = -1.0;
 
     QTimer *m_sleepTimer = nullptr;
     qint64 m_sleepTime = -1;
@@ -343,7 +344,12 @@ KMediaSession::PlaybackState AudioManager::playbackState() const
 
 qreal AudioManager::playbackRate() const
 {
-    return d->m_player.playbackRate();
+    // we fake the player rate in case there is still a pending operation
+    if (d->m_pendingRate > 0.0) {
+        return d->m_pendingRate;
+    } else {
+        return d->m_player.playbackRate();
+    }
 }
 
 qreal AudioManager::minimumPlaybackRate() const
@@ -499,7 +505,12 @@ void AudioManager::setPlaybackRate(const qreal rate)
 {
     qCDebug(kastsAudio) << "AudioManager::setPlaybackRate" << rate;
 
-    d->m_player.setPlaybackRate(rate);
+    if (d->m_pendingRate > 0.0 || !d->m_readyToPlay) {
+        d->m_pendingRate = rate;
+        Q_EMIT playbackRateChanged(rate);
+    } else if (d->m_pendingRate <= 0.0 && d->m_readyToPlay) {
+        d->m_player.setPlaybackRate(rate);
+    }
 
     // Save state
     KastsState::self()->setPlaybackRate(int(rate * 100));
@@ -753,8 +764,8 @@ void AudioManager::savePlayPositionToDB(const qint64 position, const qint64 entr
 {
     qCDebug(kastsAudio) << "AudioManager::savePlayPositionToDB";
 
-    // First check if there is still a pending seek
-    checkForPendingSeek();
+    // First check if there are still pending operations
+    checkForPendingOperations();
 
     if (!d->m_lockPositionSaving && entryuid != 0) {
         if (abs(position - d->m_lastSignificantPosition) > d->m_significantInterval || position == 0) {
@@ -861,7 +872,7 @@ void AudioManager::prepareAudio(const QUrl &loadUrl)
     updateMetaData();
 }
 
-void AudioManager::checkForPendingSeek()
+void AudioManager::checkForPendingOperations()
 {
     qint64 position = d->m_player.position();
     qCDebug(kastsAudio) << "Seek pending?" << d->m_pendingSeek;
@@ -872,26 +883,42 @@ void AudioManager::checkForPendingSeek()
     // PlayingState according to docs.  Remove this when upstream is fixed.
 
     // Check if we're supposed to skip to a new position
-    if (d->m_pendingSeek != -1
-        && (d->m_player.mediaStatus() == KMediaSession::BufferedMedia
-            || (d->m_player.mediaStatus() == KMediaSession::LoadedMedia && d->m_player.playbackState() == KMediaSession::PlayingState))
+    if ((d->m_player.mediaStatus() == KMediaSession::BufferedMedia
+         || (d->m_player.mediaStatus() == KMediaSession::LoadedMedia && d->m_player.playbackState() == KMediaSession::PlayingState))
         && d->m_player.duration() > 0) {
-        if (abs(d->m_pendingSeek - position) > 2000) {
-            qCDebug(kastsAudio) << "Position seek still pending to position" << d->m_pendingSeek;
-            qCDebug(kastsAudio) << "Current reported position and duration" << d->m_player.position() << d->m_player.duration();
-            // be very careful because this setPosition call will trigger
-            // a positionChanged signal, which will be nested, so we call it in
-            // a QTimer::singleShot
-            if (playbackState() == KMediaSession::PlaybackState::PlayingState) {
-                qint64 seekPosition = d->m_pendingSeek;
-                QTimer::singleShot(0, this, [this, seekPosition]() {
-                    d->m_player.setPosition(seekPosition);
-                });
+        // check for pending position changes
+        if (d->m_pendingSeek != -1) {
+            if (abs(d->m_pendingSeek - position) > 2000) {
+                qCDebug(kastsAudio) << "Position seek still pending to position" << d->m_pendingSeek;
+                qCDebug(kastsAudio) << "Current reported position and duration" << d->m_player.position() << d->m_player.duration();
+                // be very careful because this setPosition call will trigger
+                // a positionChanged signal, which will be nested, so we call it in
+                // a QTimer::singleShot
+                if (playbackState() == KMediaSession::PlaybackState::PlayingState) {
+                    qint64 seekPosition = d->m_pendingSeek;
+                    QTimer::singleShot(0, this, [this, seekPosition]() {
+                        d->m_player.setPosition(seekPosition);
+                    });
+                }
+            } else {
+                qCDebug(kastsAudio) << "Pending position seek has been executed; to position" << d->m_pendingSeek;
+                d->m_pendingSeek = -1;
             }
-        } else {
-            qCDebug(kastsAudio) << "Pending position seek has been executed; to position" << d->m_pendingSeek;
-            d->m_pendingSeek = -1;
-            // d->m_player.setNotifyInterval(1000);
+        }
+
+        // check for pending rate changes
+        if (d->m_pendingRate > 0.0 && playbackState() == KMediaSession::PlaybackState::PlayingState) {
+            if (d->m_pendingRate != d->m_player.playbackRate()) {
+                qCDebug(kastsAudio) << "Playback rate still pending to" << d->m_pendingRate;
+                qreal rate = d->m_pendingRate;
+                // using QTimer::singleShot to avoid loop
+                QTimer::singleShot(0, this, [this, rate]() {
+                    d->m_player.setPlaybackRate(rate);
+                });
+            } else {
+                qCDebug(kastsAudio) << "Pending playback rate has been executed; to" << d->m_pendingRate;
+                d->m_pendingRate = -1.0;
+            }
         }
     }
 }
