@@ -28,13 +28,16 @@ Kirigami.PromptDialog {
         const pageStack = (root.Controls.ApplicationWindow.window as Main).pageStack;
         while (pageStack.depth > (archived ? 2 : 1)) {
             if (pageStack.lastItem instanceof FeedDetailsPage) {
-                for (let feeduid in root.feeduids) {
+                for (const feeduid of root.feeduids) {
                     if ((pageStack.lastItem as FeedDetailsPage).feed?.feeduid === feeduid) {
                         // We've arrived at this page and popped it, so we stop popping
                         pageStack.pop();
-                        break;
+                        return;
                     }
                 }
+            }
+            if (pageStack.lastItem instanceof FeedListPage || pageStack.lastItem instanceof DiscoverPage) {
+                return;
             }
             pageStack.pop();
         }
