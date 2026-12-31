@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
-"PO-Revision-Date: 2026-12-25 20:32+0100\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"PO-Revision-Date: 2026-12-30 17:49+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -30,7 +30,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "antonibella5@yahoo.com"
 
-#: audiomanager.cpp:535
+#: audiomanager.cpp:582
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
@@ -38,7 +38,7 @@ msgstr ""
 "No es permet la transmissió en continu amb una connexió d'ús mesurat per "
 "episodi: %1"
 
-#: audiomanager.cpp:544
+#: audiomanager.cpp:591
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
@@ -46,7 +46,7 @@ msgstr ""
 "No hi ha cap connexió de xarxa en intentar la transmissió en continu de "
 "l'episodi: %1"
 
-#: audiomanager.cpp:703
+#: audiomanager.cpp:750
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -699,15 +699,13 @@ msgid "Select Search Provider"
 msgstr "Selecció del proveïdor de cerca"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Elimina el pòdcast"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
 msgstr "Subscriu"
@@ -945,8 +943,7 @@ msgid "Restore Podcast"
 msgstr "Restaura un pòdcast"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "Elimina el pòdcast"
@@ -1014,13 +1011,12 @@ msgstr[0] "Restaura un pòdcast"
 msgstr[1] "Restaura pòdcasts"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Elimina el pòdcast"
-msgstr[1] "Elimina el pòdcast"
+msgstr[1] "Elimina els pòdcasts"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1492,7 +1488,7 @@ msgstr "Personalitza"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "Omet el silenci"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1514,7 +1510,7 @@ msgctxt "@info"
 msgid "Queue is empty"
 msgstr "La cua està buida"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:46
 #, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
@@ -1522,7 +1518,7 @@ msgid_plural "Remove / Archive Podcasts"
 msgstr[0] "Elimina / Arxiva un pòdcast"
 msgstr[1] "Elimina / Arxiva pòdcasts"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1532,7 +1528,7 @@ msgstr ""
 "Suprimeix eliminarà completament tots els episodis, descàrregues, historial "
 "i estadístiques relacionades amb el podcast."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1544,34 +1540,29 @@ msgstr ""
 "deixarà de recuperar actualitzacions. Es mantindran les descàrregues "
 "existents, els estats de reproducció i les estadístiques."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:66
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Elimina el pòdcast"
-msgstr[1] "Elimina el pòdcast"
+msgstr[1] "Elimina els pòdcasts"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to archive a podcast"
-#| msgid "Archive Podcast"
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:76
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Arxiva un pòdcast"
-msgstr[1] "Arxiva un pòdcast"
+msgstr[0] "Arxiva el pòdcast"
+msgstr[1] "Arxiva els pòdcasts"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to restore an archived podcast"
-#| msgid "Restore Podcast"
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:86
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Restaura un pòdcast"
-msgstr[1] "Restaura un pòdcast"
+msgstr[0] "Restaura el pòdcast"
+msgstr[1] "Restaura els pòdcasts"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2092,13 +2083,19 @@ msgctxt "@option:check"
 msgid "Continue playing next episode after current one finishes"
 msgstr "Continua reproduint l'episodi següent una vegada finalitzi l'actual"
 
-#: qml/Settings/PlaybackSettingsPage.qml:115
+#: qml/Settings/PlaybackSettingsPage.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Reset play position after an episode is played"
 msgstr "Restableix la posició de reproducció després de reproduir un episodi"
 
-#: qml/Settings/PlaybackSettingsPage.qml:126
+#: qml/Settings/PlaybackSettingsPage.qml:124
+#, kde-format
+msgctxt "@option:check"
+msgid "Remove episode from queue after it finishes"
+msgstr ""
+
+#: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Mark episodes as played when the given time is remaining (in seconds)"

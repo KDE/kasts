@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
-"PO-Revision-Date: 2026-12-25 22:27+0100\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
+"PO-Revision-Date: 2026-12-31 00:24+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -29,19 +29,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "ecuadra@eloihr.net"
 
-#: audiomanager.cpp:535
+#: audiomanager.cpp:582
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "No se permite emitir en conexiones de uso medido para el episodio: %1"
 
-#: audiomanager.cpp:544
+#: audiomanager.cpp:591
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "No hay conexión de red al intentar emitir el episodio: %1"
 
-#: audiomanager.cpp:703
+#: audiomanager.cpp:750
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -697,15 +697,13 @@ msgid "Select Search Provider"
 msgstr "Seleccionar proveedor de búsqueda"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Eliminar pódcast"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
 msgstr "Suscribirse"
@@ -943,8 +941,7 @@ msgid "Restore Podcast"
 msgstr "Restaurar pódcast"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "Eliminar pódcast"
@@ -1012,8 +1009,7 @@ msgstr[0] "Restaurar pódcast"
 msgstr[1] "Restaurar pódcast"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
@@ -1490,7 +1486,7 @@ msgstr "Personalizar"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "Omitir silencio"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1512,7 +1508,7 @@ msgctxt "@info"
 msgid "Queue is empty"
 msgstr "La cola está vacía"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:46
 #, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
@@ -1520,7 +1516,7 @@ msgid_plural "Remove / Archive Podcasts"
 msgstr[0] "Eliminar/archivar pódcast"
 msgstr[1] "Eliminar/archivar pódcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1530,7 +1526,7 @@ msgstr ""
 "El borrado eliminará completamente todos los episodios, las descargas, el "
 "historial y las estadísticas relacionadas con el pódcast."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1542,29 +1538,24 @@ msgstr ""
 "detendrá la obtención de actualizaciones. Las descargas existentes, los "
 "estados de reproducción y las estadísticas se conservarán."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:66
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Eliminar pódcast"
 msgstr[1] "Eliminar pódcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to archive a podcast"
-#| msgid "Archive Podcast"
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:76
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "Archivar pódcast"
 msgstr[1] "Archivar pódcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to restore an archived podcast"
-#| msgid "Restore Podcast"
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:86
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
@@ -2090,13 +2081,19 @@ msgctxt "@option:check"
 msgid "Continue playing next episode after current one finishes"
 msgstr "Reproducir el siguiente episodio cuando termine el actual"
 
-#: qml/Settings/PlaybackSettingsPage.qml:115
+#: qml/Settings/PlaybackSettingsPage.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Reset play position after an episode is played"
 msgstr "Reiniciar la posición de reproducción tras reproducir un episodio"
 
-#: qml/Settings/PlaybackSettingsPage.qml:126
+#: qml/Settings/PlaybackSettingsPage.qml:124
+#, kde-format
+msgctxt "@option:check"
+msgid "Remove episode from queue after it finishes"
+msgstr ""
+
+#: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Mark episodes as played when the given time is remaining (in seconds)"
@@ -2894,27 +2891,3 @@ msgstr "Salir"
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr "Ha ocurrido un error al obtener el pódcast: %1. Error: %2"
-
-#~ msgctxt "@action:intoolbar"
-#~ msgid "Remove Podcast"
-#~ msgid_plural "Remove Podcasts"
-#~ msgstr[0] "Eliminar pódcast"
-#~ msgstr[1] "Eliminar pódcast"
-
-#~ msgctxt "@action:button"
-#~ msgid "Remove Podcast"
-#~ msgid_plural "Remove Podcasts"
-#~ msgstr[0] "Eliminar pódcast"
-#~ msgstr[1] "Eliminar pódcast"
-
-#~ msgctxt "@action:button"
-#~ msgid "Archive Podcast"
-#~ msgid_plural "Archive Podcasts"
-#~ msgstr[0] "Archivar pódcast"
-#~ msgstr[1] "Archivar pódcast"
-
-#~ msgctxt "@action:button"
-#~ msgid "Restore Podcast"
-#~ msgid_plural "Restore Podcasts"
-#~ msgstr[0] "Restaurar pódcast"
-#~ msgstr[1] "Restaurar pódcast"

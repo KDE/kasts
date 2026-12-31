@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
 "PO-Revision-Date: 2026-12-29 10:51+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -27,14 +27,14 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "smart2128vr@gmail.com"
 
-#: audiomanager.cpp:535
+#: audiomanager.cpp:582
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr ""
 "La trasmissione su connessione a consumo non è consentita per l'episodio: %1"
 
-#: audiomanager.cpp:544
+#: audiomanager.cpp:591
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
@@ -42,7 +42,7 @@ msgstr ""
 "Nessuna connessione di rete durante il tentativo di trasmissione "
 "dell'episodio: %1"
 
-#: audiomanager.cpp:703
+#: audiomanager.cpp:750
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -1513,7 +1513,7 @@ msgctxt "@info"
 msgid "Queue is empty"
 msgstr "La coda è vuota"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:46
 #, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
@@ -1521,7 +1521,7 @@ msgid_plural "Remove / Archive Podcasts"
 msgstr[0] "Rimuovi / Archivia podcast"
 msgstr[1] "Rimuovi / Archivia podcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1531,7 +1531,7 @@ msgstr ""
 "L'eliminazione rimuoverà completamente tutti gli episodi, gli scaricamenti, "
 "la cronologia e le statistiche relativi al podcast."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1544,7 +1544,7 @@ msgstr ""
 "già effettuati, gli stati di riproduzione e le statistiche saranno "
 "conservati."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:66
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
 msgctxt "@action:button on a dialog box"
@@ -1553,7 +1553,7 @@ msgid_plural "Remove Podcasts"
 msgstr[0] "Rimuovi podcast"
 msgstr[1] "Rimuovi podcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:76
 #, fuzzy, kde-format
 #| msgctxt "@action:intoolbar Action to archive a podcast"
 #| msgid "Archive Podcast"
@@ -1563,7 +1563,7 @@ msgid_plural "Archive Podcasts"
 msgstr[0] "Archivia podcast"
 msgstr[1] "Archivia podcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:86
 #, fuzzy, kde-format
 #| msgctxt "@action:intoolbar Action to restore an archived podcast"
 #| msgid "Restore Podcast"
@@ -2095,14 +2095,20 @@ msgid "Continue playing next episode after current one finishes"
 msgstr ""
 "Continua a riprodurre il prossimo episodio al termine di quello attuale"
 
-#: qml/Settings/PlaybackSettingsPage.qml:115
+#: qml/Settings/PlaybackSettingsPage.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Reset play position after an episode is played"
 msgstr ""
 "Ripristina la posizione di riproduzione dopo la riproduzione di un episodio"
 
-#: qml/Settings/PlaybackSettingsPage.qml:126
+#: qml/Settings/PlaybackSettingsPage.qml:124
+#, kde-format
+msgctxt "@option:check"
+msgid "Remove episode from queue after it finishes"
+msgstr ""
+
+#: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Mark episodes as played when the given time is remaining (in seconds)"

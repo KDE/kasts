@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
 "PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -28,19 +28,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "rprieditis@gmail.com"
 
-#: audiomanager.cpp:535
+#: audiomanager.cpp:582
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "Straumēt mērītā savienojumā nav atļauts epizodei: %1"
 
-#: audiomanager.cpp:544
+#: audiomanager.cpp:591
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "Mēģinot straumēt epizodi, nav tīkla savienojuma: %1"
 
-#: audiomanager.cpp:703
+#: audiomanager.cpp:750
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -1514,7 +1514,7 @@ msgctxt "@info"
 msgid "Queue is empty"
 msgstr "Rinda ir tukša"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:46
 #, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
@@ -1523,7 +1523,7 @@ msgstr[0] "Noņemt / arhivēt raidierakstu"
 msgstr[1] "Noņemt / arhivēt raidierakstus"
 msgstr[2] "Noņemt / arhivēt raidierakstus"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1533,7 +1533,7 @@ msgstr ""
 "Noņemot raidierakstu, tiks pilnībā dzēstas visas ar to saistītās epizodes, "
 "lejupielādes, vēsture un statistika."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1545,7 +1545,7 @@ msgstr ""
 "sarakstos, un atjauninājumi tam vairs netiek saņemti. Esošās lejupielādes, "
 "atskaņošanas statusi un statistika tiek saglabāti."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:66
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
 msgctxt "@action:button on a dialog box"
@@ -1555,7 +1555,7 @@ msgstr[0] "Noņemt raidierakstu"
 msgstr[1] "Noņemt raidierakstu"
 msgstr[2] "Noņemt raidierakstu"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:76
 #, fuzzy, kde-format
 #| msgctxt "@action:intoolbar Action to archive a podcast"
 #| msgid "Archive Podcast"
@@ -1566,7 +1566,7 @@ msgstr[0] "Arhivēt raidierakstu"
 msgstr[1] "Arhivēt raidierakstu"
 msgstr[2] "Arhivēt raidierakstu"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:86
 #, fuzzy, kde-format
 #| msgctxt "@action:intoolbar Action to restore an archived podcast"
 #| msgid "Restore Podcast"
@@ -2093,13 +2093,19 @@ msgctxt "@option:check"
 msgid "Continue playing next episode after current one finishes"
 msgstr "Pēc pašreizējās epizodes beigām turpināt ar nākamo"
 
-#: qml/Settings/PlaybackSettingsPage.qml:115
+#: qml/Settings/PlaybackSettingsPage.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Reset play position after an episode is played"
 msgstr "Pēc epizodes atskaņošanas atiestatīt atskaņošanas pozīciju"
 
-#: qml/Settings/PlaybackSettingsPage.qml:126
+#: qml/Settings/PlaybackSettingsPage.qml:124
+#, kde-format
+msgctxt "@option:check"
+msgid "Remove episode from queue after it finishes"
+msgstr ""
+
+#: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Mark episodes as played when the given time is remaining (in seconds)"

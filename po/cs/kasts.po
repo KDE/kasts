@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:07+0000\n"
+"POT-Creation-Date: 2026-12-31 00:59+0000\n"
 "PO-Revision-Date: 2026-12-25 19:50+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -28,19 +28,19 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "vit@pelcak.org,libor.filípek@gmail.com"
 
-#: audiomanager.cpp:535
+#: audiomanager.cpp:582
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Streaming on metered connection not allowed for episode: %1"
 msgstr "Streamování na měřeném připojení není pro tuto epizodu povoleno: %1"
 
-#: audiomanager.cpp:544
+#: audiomanager.cpp:591
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "No network connection while attempting to stream episode: %1"
 msgstr "Žádné síťové připojení při pokusu o přehrání epizody: %1"
 
-#: audiomanager.cpp:703
+#: audiomanager.cpp:750
 #, kde-format
 msgctxt "@info:status %1 is the episode title"
 msgid "Invalid Media for episode: %1"
@@ -1516,7 +1516,7 @@ msgctxt "@info"
 msgid "Queue is empty"
 msgstr "Fronta je prázdná"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:43
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:46
 #, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
@@ -1525,7 +1525,7 @@ msgstr[0] "Odstranit / Archivovat podcast"
 msgstr[1] "Odstranit / Archivovat podcasty"
 msgstr[2] "Odstranit / Archivovat podcasty"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:49
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1535,7 +1535,7 @@ msgstr ""
 "Smazání zcela odstraní všechny epizody, stažené soubory, historii a "
 "statistiky související s tímto podcastem."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:56
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
 msgctxt "@info inside dialog box"
 msgid ""
@@ -1547,7 +1547,7 @@ msgstr ""
 "stahovat nové díly. Stávající stažené soubory, stav přehrávání a statistiky "
 "zůstanou zachovány."
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:63
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:66
 #, fuzzy, kde-format
 #| msgid "Remove Podcast"
 msgctxt "@action:button on a dialog box"
@@ -1557,7 +1557,7 @@ msgstr[0] "Odstranit podcast"
 msgstr[1] "Odstranit podcast"
 msgstr[2] "Odstranit podcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:73
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:76
 #, fuzzy, kde-format
 #| msgctxt "@action:intoolbar Action to archive a podcast"
 #| msgid "Archive Podcast"
@@ -1568,7 +1568,7 @@ msgstr[0] "Archivovat podcast"
 msgstr[1] "Archivovat podcast"
 msgstr[2] "Archivovat podcast"
 
-#: qml/RemoveArchiveRestoreFeedsDialog.qml:83
+#: qml/RemoveArchiveRestoreFeedsDialog.qml:86
 #, fuzzy, kde-format
 #| msgctxt "@action:intoolbar Action to restore an archived podcast"
 #| msgid "Restore Podcast"
@@ -2099,13 +2099,19 @@ msgctxt "@option:check"
 msgid "Continue playing next episode after current one finishes"
 msgstr "Pokračovat v přehrávání následující epizody po přehrání současné"
 
-#: qml/Settings/PlaybackSettingsPage.qml:115
+#: qml/Settings/PlaybackSettingsPage.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Reset play position after an episode is played"
 msgstr "Resetovat pozici přehrávání poté, co je epizoda přehrána"
 
-#: qml/Settings/PlaybackSettingsPage.qml:126
+#: qml/Settings/PlaybackSettingsPage.qml:124
+#, kde-format
+msgctxt "@option:check"
+msgid "Remove episode from queue after it finishes"
+msgstr ""
+
+#: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Mark episodes as played when the given time is remaining (in seconds)"
@@ -2898,6 +2904,10 @@ msgstr "Chyba při načítání podcastu: %1; chyba: %2"
 #~ msgstr[1] "Odstranit podcasty"
 #~ msgstr[2] "Odstranit podcasty"
 
+#, fuzzy
+#~| msgctxt "@action:button"
+#~| msgid "Remove Podcast"
+#~| msgid_plural "Remove Podcasts"
 #~ msgctxt "@action:button"
 #~ msgid "Remove Podcast"
 #~ msgid_plural "Remove Podcasts"
@@ -2905,6 +2915,10 @@ msgstr "Chyba při načítání podcastu: %1; chyba: %2"
 #~ msgstr[1] "Odstranit podcasty"
 #~ msgstr[2] "Odstranit podcasty"
 
+#, fuzzy
+#~| msgctxt "@action:button"
+#~| msgid "Archive Podcast"
+#~| msgid_plural "Archive Podcasts"
 #~ msgctxt "@action:button"
 #~ msgid "Archive Podcast"
 #~ msgid_plural "Archive Podcasts"
@@ -2912,6 +2926,10 @@ msgstr "Chyba při načítání podcastu: %1; chyba: %2"
 #~ msgstr[1] "Archivovat podcasty"
 #~ msgstr[2] "Archivovat podcasty"
 
+#, fuzzy
+#~| msgctxt "@action:button"
+#~| msgid "Restore Podcast"
+#~| msgid_plural "Restore Podcasts"
 #~ msgctxt "@action:button"
 #~ msgid "Restore Podcast"
 #~ msgid_plural "Restore Podcasts"
