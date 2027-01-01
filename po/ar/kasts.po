@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-19 08:23+0400\n"
+"PO-Revision-Date: 2026-12-31 11:07+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -690,18 +690,16 @@ msgid "Select Search Provider"
 msgstr "اختر مزوّد البحث"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
-msgstr "احذف المدونة الصوتية"
+msgstr "أزل المدونة الصوتية"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
-msgstr "اشتراك"
+msgstr "اشترك"
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -922,25 +920,22 @@ msgid "Show Details"
 msgstr "عرض التفاصيل"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "أضف مدونة صوتية"
+msgstr "أرشف المدونة الصوتية"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "احذف المدونة الصوتية"
+msgstr "استعد المدونة الصوتية"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
-msgstr "احذف المدونة الصوتية"
+msgstr "أزل المدونة الصوتية"
 
 #: qml/FeedDetailsPage.qml:307
 #, kde-format
@@ -997,45 +992,40 @@ msgid "Deselect All"
 msgstr "ألغِ تحديد الكلّ"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "أضف مدونة صوتية"
-msgstr[1] "أضف مدونة صوتية"
-msgstr[2] "أضف مدونة صوتية"
-msgstr[3] "أضف مدونة صوتية"
-msgstr[4] "أضف مدونة صوتية"
-msgstr[5] "أضف مدونة صوتية"
+msgstr[0] "أرشف المدونة الصوتية"
+msgstr[1] "أرشف المدونة الصوتية"
+msgstr[2] "أرشف المدونتين الصوتين"
+msgstr[3] "أرشف مدونات الصوتية"
+msgstr[4] "أرشف مدونات الصوتية"
+msgstr[5] "أرشف مدونات الصوتية"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "احذف مدونة صوتية"
-msgstr[1] "احذف مدونة صوتية واحدة"
-msgstr[2] "احذف المدونتين الصوتيتين"
-msgstr[3] "احذف المدونات الصوتية"
-msgstr[4] "احذف المدونات الصوتية"
-msgstr[5] "احذف المدونات الصوتية"
+msgstr[0] "استعد المدونة الصوتية"
+msgstr[1] "استعد المدونة الصوتية"
+msgstr[2] "استعد المدونتين الصوتين"
+msgstr[3] "استعد المدونات الصوتية"
+msgstr[4] "استعد المدونات الصوتية"
+msgstr[5] "استعد المدونات الصوتية"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "احذف المدونة الصوتية"
-msgstr[1] "احذف المدونة الصوتية"
-msgstr[2] "احذف المدونة الصوتية"
-msgstr[3] "احذف المدونة الصوتية"
-msgstr[4] "احذف المدونة الصوتية"
-msgstr[5] "احذف المدونة الصوتية"
+msgstr[0] "أزل المدونة الصوتية"
+msgstr[1] "أزل المدونة الصوتية"
+msgstr[2] "أزل المدونتين الصوتين"
+msgstr[3] "أزل مدونات الصوتية"
+msgstr[4] "أزل مدونات الصوتية"
+msgstr[5] "أزل مدونات الصوتية"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1050,11 +1040,10 @@ msgid "Enter Selection Mode"
 msgstr "ادخل وضع التحديد"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "أضف مدونة صوتية"
+msgstr "المدونات الصوتية المؤرشفة"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1076,11 +1065,10 @@ msgid "Add Podcast…"
 msgstr "أضف مدونة صوتية…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "أضف مدونة صوتية"
+msgstr "المدونات الصوتية المؤرشفة"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1224,8 +1212,8 @@ msgid ""
 "This episode has been removed from the podcast RSS feed by the podcast "
 "author(s). Downloading and/or streaming this episode might be broken."
 msgstr ""
-"أزيلت هذه الحلقة من تغذية RSS الخاص بالبودكاست من قِبل مؤلفي البودكاست. قد "
-"يتعطل تنزيل هذه الحلقة و/أو بثها."
+"أزيلت هذه الحلقة من تغذية RSS الخاص بالمدونة الصوتية من قِبل مؤلفي المدونة "
+"الصوتية. قد يتعطل تنزيل هذه الحلقة و/أو بثها."
 
 #: qml/GenericEntryDelegate.qml:451 qml/GenericEntryListView.qml:288
 #, kde-format
@@ -1523,7 +1511,7 @@ msgstr "تخصيص"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "تخطَّ الصمت"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1550,17 +1538,16 @@ msgid "Queue is empty"
 msgstr "الطابور فارغ"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:46
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "احذف المدونة الصوتية"
-msgstr[1] "احذف المدونة الصوتية"
-msgstr[2] "احذف المدونة الصوتية"
-msgstr[3] "احذف المدونة الصوتية"
-msgstr[4] "احذف المدونة الصوتية"
-msgstr[5] "احذف المدونة الصوتية"
+msgstr[0] "أزل / أرشف المدونة الصوتية"
+msgstr[1] "أزل / أرشف المدونة الصوتية"
+msgstr[2] "أزل / أرشف المدونتين الصوتين"
+msgstr[3] "أزل / أرشف مدونات الصوتية"
+msgstr[4] "أزل / أرشف مدونات الصوتية"
+msgstr[5] "أزل / أرشف مدونات الصوتية"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
@@ -1569,6 +1556,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"سيؤدي الحذف إلى إزالة جميع الحلقات والتنزيلات والسجل والإحصاءات المتعلقة "
+"بالمدونة الصوتية إزالةً كاملة."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
@@ -1578,45 +1567,44 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"ستخفي الأرشفة المدونة الصوتية وحلقاتها من القوائم الرئيسة وستوقف جلب "
+"التحديثات. ستبقى التنزيلات الموجودة وحالات التشغيل والإحصاءات محفوظة."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "احذف المدونة الصوتية"
-msgstr[1] "احذف المدونة الصوتية"
-msgstr[2] "احذف المدونة الصوتية"
-msgstr[3] "احذف المدونة الصوتية"
-msgstr[4] "احذف المدونة الصوتية"
-msgstr[5] "احذف المدونة الصوتية"
+msgstr[0] "أزل المدونة الصوتية"
+msgstr[1] "أزل المدونة الصوتية"
+msgstr[2] "أزل المدونتين الصوتين"
+msgstr[3] "أزل مدونات الصوتية"
+msgstr[4] "أزل مدونات الصوتية"
+msgstr[5] "أزل مدونات الصوتية"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "أضف مدونة صوتية"
-msgstr[1] "أضف مدونة صوتية"
-msgstr[2] "أضف مدونة صوتية"
-msgstr[3] "أضف مدونة صوتية"
-msgstr[4] "أضف مدونة صوتية"
-msgstr[5] "أضف مدونة صوتية"
+msgstr[0] "أرشف المدونة الصوتية"
+msgstr[1] "أرشف المدونة الصوتية"
+msgstr[2] "أرشف المدونتين الصوتين"
+msgstr[3] "أرشف مدونات الصوتية"
+msgstr[4] "أرشف مدونات الصوتية"
+msgstr[5] "أرشف مدونات الصوتية"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "احذف المدونة الصوتية"
-msgstr[1] "احذف المدونة الصوتية"
-msgstr[2] "احذف المدونة الصوتية"
-msgstr[3] "احذف المدونة الصوتية"
-msgstr[4] "احذف المدونة الصوتية"
-msgstr[5] "احذف المدونة الصوتية"
+msgstr[0] "استعد المدونة الصوتية"
+msgstr[1] "استعد المدونة الصوتية"
+msgstr[2] "استعد المدونتين الصوتين"
+msgstr[3] "استعد المدونات الصوتية"
+msgstr[4] "استعد المدونات الصوتية"
+msgstr[5] "استعد المدونات الصوتية"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2581,8 +2569,8 @@ msgid ""
 "across all devices?\n"
 "If you don't know what this means, you should probably select “Ok”."
 msgstr ""
-"هل يجب مزامنة كافة اشتراكات البودكاست الموجودة على حساب gpodder.net عبر كافة "
-"الأجهزة؟\n"
+"هل يجب مزامنة كافة اشتراكات المدونة الصوتية الموجودة على حساب gpodder.net "
+"عبر كافة الأجهزة؟\n"
 "إذا كنت لا تعرف ما يعنيه هذا، فمن الأفضل أن تختار ”موافق“."
 
 #: qml/Settings/SynchronizationSettingsPage.qml:597
@@ -2937,7 +2925,7 @@ msgstr "أنهِ"
 #, kde-format
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
-msgstr "خطأ في استرجاع البودكاست: %1؛ الخطأ: %2"
+msgstr "خطأ في استرجاع المدونة الصوتية: %1؛ الخطأ: %2"
 
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Remove Podcast"

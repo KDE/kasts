@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-30 07:14+0100\n"
+"PO-Revision-Date: 2026-12-31 05:48+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -2080,7 +2080,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "ეპიზოდის წაშლა რიგიდან დასრულების შემდეგ"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

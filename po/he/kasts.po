@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-24 08:46+0200\n"
+"PO-Revision-Date: 2026-12-31 09:22+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -688,15 +688,13 @@ msgid "Select Search Provider"
 msgstr "בחירת ספק חיפוש"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "הסרת הסכת"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
 msgstr "הרשמה"
@@ -920,22 +918,19 @@ msgid "Show Details"
 msgstr "הצגת פרטים"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "הוספת הסכת"
+msgstr "העברת הסכת לארכיון"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "הסרת הסכת"
+msgstr "שחזור הסכת"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "הסרת הסכת"
@@ -991,15 +986,14 @@ msgid "Deselect All"
 msgstr "ביטול בחירה"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "הוספת הסכת"
-msgstr[1] "הוספת הסכת"
-msgstr[2] "הוספת הסכת"
-msgstr[3] "הוספת הסכת"
+msgstr[0] "העברת הסכת לארכיון"
+msgstr[1] "העברת הסכתים לארכיון"
+msgstr[2] "העברת הסכתים לארכיון"
+msgstr[3] "העברת הסכתים לארכיון"
 
 #: qml/FeedListGridView.qml:192
 #, fuzzy, kde-format
@@ -1038,11 +1032,10 @@ msgid "Enter Selection Mode"
 msgstr "כניסה למצב בחירה"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "הוספת הסכת"
+msgstr "הסכתים בארכיון"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1064,11 +1057,10 @@ msgid "Add Podcast…"
 msgstr "הוספת הסכת…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "הוספת הסכת"
+msgstr "הסכתים בארכיון"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1503,7 +1495,7 @@ msgstr "התאמה אישית"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "דילוג על שתיקה"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1556,15 +1548,14 @@ msgid ""
 msgstr ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "הסרת הסכת"
-msgstr[1] "הסרת הסכת"
-msgstr[2] "הסרת הסכת"
-msgstr[3] "הסרת הסכת"
+msgstr[1] "הסרת הסכתים"
+msgstr[2] "הסרת הסכתים"
+msgstr[3] "הסרת הסכתים"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
 #, fuzzy, kde-format
@@ -1578,15 +1569,14 @@ msgstr[2] "הוספת הסכת"
 msgstr[3] "הוספת הסכת"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "הסרת הסכת"
-msgstr[1] "הסרת הסכת"
-msgstr[2] "הסרת הסכת"
-msgstr[3] "הסרת הסכת"
+msgstr[0] "שחזור הסכת"
+msgstr[1] "שחזור הסכתים"
+msgstr[2] "שחזור הסכתים"
+msgstr[3] "שחזור הסכתים"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2115,7 +2105,7 @@ msgstr "איפוס מקום הנגינה לאחר השמעת פרק"
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "הסרת פרק מהתור לאחר סיומו"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

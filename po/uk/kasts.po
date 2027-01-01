@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-30 22:03+0200\n"
+"PO-Revision-Date: 2026-12-31 08:09+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -2119,7 +2119,7 @@ msgstr "Відновлювати початкову позицію відтво�
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "Вилучити епізод з черги після його завершення"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

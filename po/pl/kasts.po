@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-11-22 09:24+0100\n"
+"PO-Revision-Date: 2026-12-31 17:37+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -157,10 +157,9 @@ msgid "Podcast Player"
 msgstr "Odtwarzacz podkastów"
 
 #: main.cpp:113
-#, fuzzy, kde-format
-#| msgid "© 2020–2025 KDE Community"
+#, kde-format
 msgid "© 2020–2026 KDE Community"
-msgstr "© 2020–2025 Społeczność KDE"
+msgstr "© 2020–2026 Społeczność KDE"
 
 #: main.cpp:114
 #, kde-format
@@ -381,40 +380,33 @@ msgstr "Tytułu podkastu: Z → A"
 #, kde-format
 msgctxt "@label:chooser Do not show counter on podcast item"
 msgid "None"
-msgstr ""
+msgstr "Brak"
 
 #: models/feedsproxymodel.cpp:184
-#, fuzzy, kde-format
-#| msgctxt "@title Form header for settings related to automatic syncing"
-#| msgid "Automatic syncing"
+#, kde-format
 msgctxt ""
 "@label:chooser Automatically decide which quantity is shown on the counter "
 "on podcast items"
 msgid "Automatic"
-msgstr "Samosynchronizowanie"
+msgstr "Samoczynnie"
 
 #: models/feedsproxymodel.cpp:186
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser Choice of filter for episode list"
-#| msgid "Unplayed episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of unplayed episodes"
 msgid "Unplayed episodes"
 msgstr "Nieodtworzone odcinki"
 
 #: models/feedsproxymodel.cpp:188
-#, fuzzy, kde-format
-#| msgid "No new episodes"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of new episodes"
 msgid "New episodes"
-msgstr "Brak nowych odcinków"
+msgstr "Nowe odcinki"
 
 #: models/feedsproxymodel.cpp:190
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Button to add a podcast episode as favorite"
-#| msgid "Add to Favorites"
+#, kde-format
 msgctxt "@label:chooser Count podcasts by amount of favorites"
 msgid "Favorites"
-msgstr "Dodaj do ulubionych"
+msgstr "Ulubione"
 
 #: models/itunessearchmodel.cpp:52
 #, kde-format
@@ -501,11 +493,10 @@ msgid "Always Allow"
 msgstr "Zawsze pozwalaj"
 
 #: qml/DatabaseErrorDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Database error"
+#, kde-format
 msgctxt "@title of dialog box"
 msgid "Critical Database Error"
-msgstr "Błąd bazy danych"
+msgstr "Błąd krytyczny bazy danych"
 
 #: qml/DatabaseErrorDialog.qml:34
 #, kde-format
@@ -515,6 +506,9 @@ msgid ""
 "the app to an earlier version.\n"
 "Continuing will likely lead to (further) database corruption."
 msgstr ""
+"Najbardziej prawdopodobnym powodem jest niezgodność wersji bazy danych "
+"spowodowana cofnięciem aplikacji do wcześniejszej wersji.\n"
+"Kontynuowanie prawdopodobnie spowoduje (dalsze) uszkodzenie bazy danych."
 
 #: qml/DatabaseErrorDialog.qml:40
 #, kde-format
@@ -522,7 +516,7 @@ msgctxt ""
 "@info Text in a database error dialog. Abort refers to the standard 'abort' "
 "button on the dialog which should be translated the same as the button."
 msgid "'Abort' will close the app."
-msgstr ""
+msgstr "'Przerwij' zamknie aplikację."
 
 #: qml/DatabaseErrorDialog.qml:47
 #, kde-format
@@ -534,10 +528,12 @@ msgid ""
 "database upgrade. This will erase any changes made since that backup was "
 "made."
 msgstr ""
+"'Przywróć' spróbuje cofnąć do zapisanej kopii przed poprzednim "
+"uaktualnieniem bazy danych. Usunie to wszystkie zmiany wprowadzone po "
+"powstaniu tej kopii."
 
 #: qml/DatabaseErrorDialog.qml:53
-#, fuzzy, kde-format
-#| msgid "Abort"
+#, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Abort"
 msgstr "Przerwij"
@@ -546,55 +542,55 @@ msgstr "Przerwij"
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Restore DB backup"
-msgstr ""
+msgstr "Przywróć kopię BD"
 
 #: qml/DatabaseErrorDialog.qml:68
 #, kde-format
 msgctxt "@action:button on database error dialog"
 msgid "Continue anyway"
-msgstr ""
+msgstr "Kontynuuj mimo tego"
 
 #: qml/DatabaseErrorDialog.qml:85
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Are you sure you want to continue?"
-msgstr ""
+msgstr "Czy na pewno chcesz kontynuować?"
 
 #: qml/DatabaseErrorDialog.qml:86
 #, kde-format
 msgctxt "@info"
 msgid "This will likely cause database corruption."
-msgstr ""
+msgstr "To prawdopodobnie spowoduje uszkodzenie bazy danych."
 
 #: qml/DatabaseErrorDialog.qml:102
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Select a database backup to restore"
-msgstr ""
+msgstr "Wybierz, którą kopię zapasową przywrócić"
 
 #: qml/DatabaseErrorDialog.qml:110
 #, kde-format
 msgctxt "@info in a dialog box regarding picking a database backup to restore"
 msgid "The backups are sorted from newest to oldest."
-msgstr ""
+msgstr "Kopie zapasowe są szeregowane od najnowszych do najstarszych."
 
 #: qml/DatabaseErrorDialog.qml:151
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database succeeded"
-msgstr ""
+msgstr "Pomyślnie przywrócono kopię zapasową"
 
 #: qml/DatabaseErrorDialog.qml:152
 #, kde-format
 msgctxt "@info"
 msgid "Kasts will now be closed. Please restart."
-msgstr ""
+msgstr "Kast zostanie teraz zamknięty. Uruchom go ponownie."
 
 #: qml/DatabaseErrorDialog.qml:168
 #, kde-format
 msgctxt "@title of dialog box"
 msgid "Restoring backup database failed"
-msgstr ""
+msgstr "Nie udało się przywrócić kopii zapasowej"
 
 #: qml/Desktop/DesktopPlayerControls.qml:131
 #, kde-format
@@ -698,15 +694,13 @@ msgid "Select Search Provider"
 msgstr "Wybierz dostawcę wyszukiwania"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Usuń podkast"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
 msgstr "Śledź"
@@ -867,14 +861,14 @@ msgstr "Poszukaj odcinków…"
 #, kde-format
 msgctxt "@info:status"
 msgid "Selection Mode: Click on items to select or deselect them."
-msgstr ""
+msgstr "Tryb zaznaczania: Naciskaj rzeczy, aby je zaznaczać i odznaczać."
 
 #: qml/EpisodeListPage.qml:96 qml/FeedDetailsPage.qml:111
 #: qml/FeedListPage.qml:256 qml/QueuePage.qml:96
 #, kde-format
 msgctxt "@action:button to exit selection mode"
 msgid "Exit"
-msgstr ""
+msgstr "Zakończ"
 
 #: qml/EpisodeListPage.qml:114 qml/FeedDetailsPage.qml:386
 #, kde-format
@@ -930,22 +924,19 @@ msgid "Show Details"
 msgstr "Pokaż szczegóły"
 
 #: qml/FeedDetailsPage.qml:205
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to archive a podcast"
 msgid "Archive Podcast"
-msgstr "Dodaj podkast"
+msgstr "Zarchiwizuj podkast"
 
 #: qml/FeedDetailsPage.qml:224
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar Action to restore an archived podcast"
 msgid "Restore Podcast"
-msgstr "Usuń podkast"
+msgstr "Przywróć podkast"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "Usuń podkast"
@@ -999,36 +990,31 @@ msgid "Deselect All"
 msgstr "Odznacz wszystkie"
 
 #: qml/FeedListGridView.qml:176
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Dodaj podkast"
-msgstr[1] "Dodaj podkast"
-msgstr[2] "Dodaj podkast"
+msgstr[0] "Zarchiwizuj podkast"
+msgstr[1] "Zarchiwizuj podkasty"
+msgstr[2] "Zarchiwizuj podkasty"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Usuń podkast"
-msgstr[1] "Usuń podkast"
-msgstr[2] "Usuń podkast"
+msgstr[0] "Przywróć podkast"
+msgstr[1] "Przywróć podkasty"
+msgstr[2] "Przywróć podkasty"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Usuń podkast"
-msgstr[1] "Usuń podkast"
-msgstr[2] "Usuń podkast"
+msgstr[1] "Usuń podkasty"
+msgstr[2] "Usuń podkasty"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1040,14 +1026,13 @@ msgstr "Szczegóły podkastu"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Enter Selection Mode"
-msgstr ""
+msgstr "Przełącz w tryb zaznaczania"
 
 #: qml/FeedListPage.qml:27
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@title of page with list of archived podcast subscriptions"
 msgid "Archived Podcasts"
-msgstr "Dodaj podkast"
+msgstr "Zarchiwizowane podkasty"
 
 #: qml/FeedListPage.qml:27 qml/KastsGlobalDrawer.qml:97
 #: qml/Mobile/BottomToolbar.qml:35
@@ -1069,11 +1054,10 @@ msgid "Add Podcast…"
 msgstr "Dodaj podkast…"
 
 #: qml/FeedListPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Archived podcasts"
-msgstr "Dodaj podkast"
+msgstr "Zarchiwizowane podkasty"
 
 #: qml/FeedListPage.qml:178
 #, kde-format
@@ -1093,13 +1077,13 @@ msgctxt ""
 "@action:intoolbar Open menu with options to select what to count on podcast "
 "items (e.g. number of unplayed episodes)"
 msgid "Counter"
-msgstr ""
+msgstr "Licznik"
 
 #: qml/FeedListPage.qml:191
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select which number to display in counter"
-msgstr ""
+msgstr "Wybierz jaką liczbę pokazać na liczniku"
 
 #: qml/FeedListPage.qml:206
 #, kde-format
@@ -1505,7 +1489,7 @@ msgstr "Dostosuj"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "Pomiń ciszę"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1529,14 +1513,13 @@ msgid "Queue is empty"
 msgstr "Kolejka jest pusta"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:46
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "Usuń podkast"
-msgstr[1] "Usuń podkast"
-msgstr[2] "Usuń podkast"
+msgstr[0] "Usuń / zarchiwizuj podkast"
+msgstr[1] "Usuń / zarchiwizuj podkasty"
+msgstr[2] "Usuń / zarchiwizuj podkasty"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
@@ -1545,6 +1528,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"Usunięcie całkowicie usunie wszystkie odcinki, pobrane pliki, historię i "
+"statystyki związane z podkastem."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
@@ -1554,36 +1539,36 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"Archiwizacja ukryje podkast i jego odcinki na liście głównej i przestanie go "
+"uaktualniać. Pliki już pobrane, stany odtworzenia oraz statystyki zostaną "
+"zachowane."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Usuń podkast"
-msgstr[1] "Usuń podkast"
-msgstr[2] "Usuń podkast"
+msgstr[0] "Usuń podkasty"
+msgstr[1] "Usuń podkasty"
+msgstr[2] "Usuń podkasty"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Dodaj podkast"
-msgstr[1] "Dodaj podkast"
-msgstr[2] "Dodaj podkast"
+msgstr[0] "Zarchiwizuj podkast"
+msgstr[1] "Zarchiwizuj podkasty"
+msgstr[2] "Zarchiwizuj podkasty"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Usuń podkast"
-msgstr[1] "Usuń podkast"
-msgstr[2] "Usuń podkast"
+msgstr[0] "Przywróć podkast"
+msgstr[1] "Przywróć podkasty"
+msgstr[2] "Przywróć podkasty"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -1889,18 +1874,16 @@ msgid "Favorite episodes will not be deleted automatically"
 msgstr "Ulubione odcinki nie będą samoczynnie usuwane"
 
 #: qml/Settings/DownloadSettingsPage.qml:226
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Filter episodes by status"
+#, kde-format
 msgctxt "@option:check Option in settings"
 msgid "Delete episodes based on age"
-msgstr "Odfiltruj odcinki po stanie"
+msgstr "Usuń odcinki na podstawie ich wieku"
 
 #: qml/Settings/DownloadSettingsPage.qml:237
 #, kde-format
 msgctxt "@label:spinbox related to the autoDeleteOnAge setting"
 msgid "Number of days before downloads are deleted"
-msgstr ""
+msgstr "Liczba dni, po których usunąć pobrane pliki"
 
 #: qml/Settings/DownloadSettingsPage.qml:251
 #, kde-format
@@ -2115,7 +2098,7 @@ msgstr "Wyzeruj miejsce odtwarzania po odtworzeniu odcinka"
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "Usuń odcinek z kolejki, gdy już się skończy"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

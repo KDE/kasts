@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-30 03:24-0300\n"
+"PO-Revision-Date: 2026-12-31 06:40-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -2085,7 +2085,7 @@ msgstr "Repor a posição de reprodução depois de um episódio ser reproduzido
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "Remover episódio da fila após a conclusão"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

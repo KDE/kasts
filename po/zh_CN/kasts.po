@@ -684,18 +684,16 @@ msgid "Select Search Provider"
 msgstr ""
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "移除播客"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
-msgstr "订阅"
+msgstr ""
 
 #: qml/EntryPage.qml:41
 #, kde-format
@@ -928,8 +926,7 @@ msgid "Restore Podcast"
 msgstr ""
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "移除播客"
@@ -993,8 +990,7 @@ msgid_plural "Restore Podcasts"
 msgstr[0] ""
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
@@ -1508,28 +1504,25 @@ msgid ""
 msgstr ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "移除播客"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "移除播客"
+msgstr[0] ""
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2822,8 +2815,3 @@ msgstr ""
 msgctxt "@info:status %1 is the podcast url, %2 is the error message"
 msgid "Error retrieving podcast: %1; error: %2"
 msgstr ""
-
-#~ msgctxt "@action:intoolbar"
-#~ msgid "Remove Podcast"
-#~ msgid_plural "Remove Podcasts"
-#~ msgstr[0] "移除播客"
