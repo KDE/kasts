@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-25 07:48+0200\n"
+"PO-Revision-Date: 2026-12-31 07:52+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -692,15 +692,13 @@ msgid "Select Search Provider"
 msgstr "Выбрать службу поиска"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Удалить подкаст"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
 msgstr "Подписаться"
@@ -937,8 +935,7 @@ msgid "Restore Podcast"
 msgstr "Восстановить подкаст"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "Удалить подкаст"
@@ -1014,14 +1011,13 @@ msgstr[2] "Восстановить подкасты"
 msgstr[3] "Восстановить подкаст"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Удалить подкаст"
-msgstr[1] "Удалить подкаст"
-msgstr[2] "Удалить подкаст"
+msgstr[0] "Удалить подкасты"
+msgstr[1] "Удалить подкасты"
+msgstr[2] "Удалить подкасты"
 msgstr[3] "Удалить подкаст"
 
 #: qml/FeedListGridView.qml:224
@@ -1500,7 +1496,7 @@ msgstr "Настроить"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "Пропускать тишину"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1557,38 +1553,33 @@ msgstr ""
 "прослушивания и статистика сохранятся."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
-msgstr[0] "Удалить подкаст"
-msgstr[1] "Удалить подкаст"
-msgstr[2] "Удалить подкаст"
+msgstr[0] "Удалить подкасты"
+msgstr[1] "Удалить подкасты"
+msgstr[2] "Удалить подкасты"
 msgstr[3] "Удалить подкаст"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to archive a podcast"
-#| msgid "Archive Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "Архивировать подкаст"
-msgstr[1] "Архивировать подкаст"
-msgstr[2] "Архивировать подкаст"
+msgstr[0] "Архивировать подкасты"
+msgstr[1] "Архивировать подкасты"
+msgstr[2] "Архивировать подкасты"
 msgstr[3] "Архивировать подкаст"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to restore an archived podcast"
-#| msgid "Restore Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "Восстановить подкаст"
-msgstr[1] "Восстановить подкаст"
-msgstr[2] "Восстановить подкаст"
+msgstr[0] "Восстановить подкасты"
+msgstr[1] "Восстановить подкасты"
+msgstr[2] "Восстановить подкасты"
 msgstr[3] "Восстановить подкаст"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
@@ -2125,7 +2116,7 @@ msgstr "Сбрасывать позицию воспроизведения по�
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "Удалять выпуск из очереди после окончания воспроизведения"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

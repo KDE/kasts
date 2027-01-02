@@ -1,14 +1,14 @@
 # Copyright (C) 2023 This file is copyright:
 # This file is distributed under the same license as the kasts package.
 # SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2026 Vit Pelcak <vit@pelcak.org>
-# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# SPDX-FileCopyrightText: 2026-2027 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-25 19:50+0100\n"
+"PO-Revision-Date: 2027-01-01 15:50+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -693,15 +693,13 @@ msgid "Select Search Provider"
 msgstr "Zvolte poskytovatele vyhledávání"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Remove Podcast"
 msgstr "Odstranit podcast"
 
 #: qml/DiscoverPage.qml:147
-#, fuzzy, kde-format
-#| msgid "Subscribe"
+#, kde-format
 msgctxt "@action:button on discover page delegate"
 msgid "Subscribe"
 msgstr "Přihlásit se k odběru"
@@ -938,8 +936,7 @@ msgid "Restore Podcast"
 msgstr "Obnovit podcast"
 
 #: qml/FeedDetailsPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast details page"
 msgid "Remove Podcast"
 msgstr "Odstranit podcast"
@@ -1011,14 +1008,13 @@ msgstr[1] "Obnovit podcasty"
 msgstr[2] "Obnovit podcasty"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Odstranit podcast"
-msgstr[1] "Odstranit podcast"
-msgstr[2] "Odstranit podcast"
+msgstr[1] "Odstranit podcasty"
+msgstr[2] "Odstranit podcasty"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1493,7 +1489,7 @@ msgstr "Přizpůsobit"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip Silence"
-msgstr ""
+msgstr "Přeskočit ticho"
 
 #: qml/QueuePage.qml:81
 #, kde-format
@@ -1548,36 +1544,31 @@ msgstr ""
 "zůstanou zachovány."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "Odstranit podcast"
-msgstr[1] "Odstranit podcast"
-msgstr[2] "Odstranit podcast"
+msgstr[1] "Odstranit podcasty"
+msgstr[2] "Odstranit podcasty"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to archive a podcast"
-#| msgid "Archive Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
 msgstr[0] "Archivovat podcast"
-msgstr[1] "Archivovat podcast"
-msgstr[2] "Archivovat podcast"
+msgstr[1] "Archivovat podcasty"
+msgstr[2] "Archivovat podcasty"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Action to restore an archived podcast"
-#| msgid "Restore Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
 msgstr[0] "Obnovit podcast"
-msgstr[1] "Obnovit podcast"
-msgstr[2] "Obnovit podcast"
+msgstr[1] "Obnovit podcasty"
+msgstr[2] "Obnovit podcasty"
 
 #: qml/Settings/AppearanceSettingsPage.qml:21
 #, kde-format
@@ -2109,7 +2100,7 @@ msgstr "Resetovat pozici přehrávání poté, co je epizoda přehrána"
 #, kde-format
 msgctxt "@option:check"
 msgid "Remove episode from queue after it finishes"
-msgstr ""
+msgstr "Odstranit epizodu z fronty po jejím skončení"
 
 #: qml/Settings/PlaybackSettingsPage.qml:135
 #, kde-format

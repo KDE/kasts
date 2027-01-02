@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kasts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-31 00:59+0000\n"
-"PO-Revision-Date: 2026-12-31 09:22+0200\n"
+"PO-Revision-Date: 2027-01-01 09:56+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -996,28 +996,24 @@ msgstr[2] "העברת הסכתים לארכיון"
 msgstr[3] "העברת הסכתים לארכיון"
 
 #: qml/FeedListGridView.qml:192
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Remove Podcast"
-#| msgid_plural "Remove Podcasts"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Restore Podcast"
 msgid_plural "Restore Podcasts"
-msgstr[0] "הסרת הסכת"
-msgstr[1] "הסרת הסכתים"
-msgstr[2] "הסרת הסכתים"
-msgstr[3] "הסרת הסכתים"
+msgstr[0] "שחזור הסכת"
+msgstr[1] "שחזור הסכתים"
+msgstr[2] "שחזור הסכתים"
+msgstr[3] "שחזור הסכתים"
 
 #: qml/FeedListGridView.qml:208
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@action:intoolbar on podcast subscription list"
 msgid "Remove Podcast"
 msgid_plural "Remove Podcasts"
 msgstr[0] "הסרת הסכת"
-msgstr[1] "הסרת הסכת"
-msgstr[2] "הסרת הסכת"
-msgstr[3] "הסרת הסכת"
+msgstr[1] "הסרת הסכתים"
+msgstr[2] "הסרת הסכתים"
+msgstr[3] "הסרת הסכתים"
 
 #: qml/FeedListGridView.qml:224
 #, kde-format
@@ -1520,15 +1516,14 @@ msgid "Queue is empty"
 msgstr "התור ריק"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:46
-#, fuzzy, kde-format
-#| msgid "Remove Podcast"
+#, kde-format
 msgctxt "@title of dialog for deleting or archiving podcasts"
 msgid "Remove / Archive Podcast"
 msgid_plural "Remove / Archive Podcasts"
-msgstr[0] "הסרת הסכת"
-msgstr[1] "הסרת הסכת"
-msgstr[2] "הסרת הסכת"
-msgstr[3] "הסרת הסכת"
+msgstr[0] "הסרת הסכת / העברתו לארכיון"
+msgstr[1] "הסרת הסכתים / העברתם לארכיון"
+msgstr[2] "הסרת הסכתים / העברתם לארכיון"
+msgstr[3] "הסרת הסכתים / העברתם לארכיון"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:52
 #, kde-format
@@ -1537,6 +1532,8 @@ msgid ""
 "Delete will completely remove all episodes, downloads, history and "
 "statistics related to the podcast."
 msgstr ""
+"מחיקה תסיר את כל הפרקים, ההורדות, ההיסטוריה והסטטיסטיקה שקשורים להסכת "
+"לחלוטין."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:59
 #, kde-format
@@ -1546,6 +1543,8 @@ msgid ""
 "stop retrieving updates. Existing downloads, play statuses and statistics "
 "will be kept."
 msgstr ""
+"העברה לארכיון תסתיר את ההסכת ואת הפרקים שלו מהרשימות הראשיות ויפסיק את קבלת "
+"העדכונים עבורו. הורדות, מצבי נגינה וסטטיסטיקה קיימים יישארו."
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:66
 #, kde-format
@@ -1558,15 +1557,14 @@ msgstr[2] "הסרת הסכתים"
 msgstr[3] "הסרת הסכתים"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:76
-#, fuzzy, kde-format
-#| msgid "Add Podcast"
+#, kde-format
 msgctxt "@action:button on a dialog box"
 msgid "Archive Podcast"
 msgid_plural "Archive Podcasts"
-msgstr[0] "הוספת הסכת"
-msgstr[1] "הוספת הסכת"
-msgstr[2] "הוספת הסכת"
-msgstr[3] "הוספת הסכת"
+msgstr[0] "העברת הסכת לארכיון"
+msgstr[1] "העברת הסכתים לארכיון"
+msgstr[2] "העברת הסכתים לארכיון"
+msgstr[3] "העברת הסכתים לארכיון"
 
 #: qml/RemoveArchiveRestoreFeedsDialog.qml:86
 #, kde-format
